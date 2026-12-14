@@ -1,0 +1,101 @@
+name: Orbe baseline validation
+on:
+  push:
+    branches: [main, 'validation/orbe-baseline-20261214']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run existing contracts independently
+        shell: bash
+        run: |
+          status=0
+          run() {
+            echo "=== $* ==="
+            if timeout 180 "$@"; then echo "PASS: $*"; else echo "FAIL: $*"; status=1; fi
+          }
+          run node scripts/build-orbe.cjs --check
+          run node tests/config-contract.cjs
+          run node tests/snn.test.cjs
+          run node tests/snn.test.cjs versions/genesis-adaptive-20261214/index.html
+          run node tests/world-v2-and-io.cjs
+          run node tests/orbe-eleven-faces.cjs
+          run node tests/hendecahedron.cjs
+          run node tests/balanced-shell.cjs
+          run node tests/readout-invariants.cjs
+          run node tests/distributed-readout-v3.cjs
+          run node tests/portrait.cjs
+          run node tests/recruitment.cjs
+          run node tests/controlled-growth.cjs
+          run node tests/live-world.cjs
+          run node tests/orbe-ui-smoke.cjs
+          run node tests/orbe-drive.mjs
+          run node tests/orbe-self-expression.mjs
+          run node research/precision-stdp.cjs
+          exit "$status"
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: node tests/genesis-preview-browser.cjs
+        env:
+          GENESIS_BROWSER: ${{ matrix.browser }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: orbe-preview-${{ matrix.browser }}
+          path: test-results/genesis
+          if-no-files-found: warn
+  gpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: google-chrome --version
+      - run: node tests/cube-gpu.cjs
+      - run: node tests/gpu-plasticity.cjs
+        if: always()
+  python:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r spykorbe/requirements.txt
+      - run: python spykorbe/prototype.py --test
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m unittest discover -s tests -p 'test_*.py' -v
