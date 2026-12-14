@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "task_id": "spykorbe-project-plan-20261214",
+  "scope_id": "v1",
+  "base_commit": "74cd76f7460d7478e3f349fc74ce81ddbd526d86",
+  "requirements": [
+    {
+      "id": "R1",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "note": "Plan dérivé du rapport et du journal relus ; résultats négatifs conservés."
+    },
+    {
+      "id": "R2",
+      "status": "PASS",
+      "evidence_ids": [
+        "E3"
+      ],
+      "note": "Onze phases, arborescence proposée, jalons, topology.py et critères."
+    },
+    {
+      "id": "R3",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E3"
+      ],
+      "note": "CPU disponible, NPU facultatif, OEM conditionnels, limites explicites."
+    },
+    {
+      "id": "R4",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E3"
+      ],
+      "note": "Implémentation future hors périmètre du plan."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Le rapport et les journaux historiques documentent les résultats de v0.3.",
+      "status": "OBSERVED",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Le découpage en versions proposé permet de tester les modules avant le raccord.",
+      "status": "INFERRED",
+      "evidence_ids": [
+        "E3"
+      ],
+      "note": "Choix de planification, non démonstration de réussite."
+    },
+    {
+      "id": "C3",
+      "text": "Supériorité du cortex hybride sur appareil.",
+      "status": "UNVERIFIED",
+      "evidence_ids": [],
+      "note": "Aucune nouvelle expérience."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "path": "source_report.md",
+      "sha256": "a9e756f955ca70270f82cac612c9e4d3bc4c0204716b1862639b2c1854f74856",
+      "description": "Rapport v0.3 relu et comparé au ZIP"
+    },
+    {
+      "id": "E2",
+      "path": "source_test.log",
+      "sha256": "546f98ae0c0c87d84e67eb4584b5048903e9199695d15f2eb377707a1c8a6897",
+      "description": "Journal historique v0.3, aucun nouveau test moteur"
+    },
+    {
+      "id": "E3",
+      "path": "PLAN_PROJET.md",
+      "sha256": "526eee3a261eac291d064f23a7a08ea76774791cccb7b9532c7d3b3c42d185ae",
+      "description": "Plan directeur, phases et critères de validation"
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "input_state": "Sources disponibles",
+      "output_state": "Sources relues et ZIP contrôlé",
+      "expected_change": "Identifier la base de départ",
+      "affected_requirement_ids": [
+        "R1"
+      ],
+      "check_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "remaining_issue_ids": [
+        "R2",
+        "R3",
+        "R4"
+      ]
+    },
+    {
+      "id": "S2",
+      "input_state": "Sources relues",
+      "output_state": "Plan directeur écrit",
+      "expected_change": "Définir architecture, phases et jalons",
+      "affected_requirement_ids": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "check_evidence_ids": [
+        "E3"
+      ],
+      "remaining_issue_ids": [
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "input_state": "Plan directeur écrit",
+      "output_state": "Périmètre et limites contrôlés",
+      "expected_change": "Vérifier couverture P0-P10 et distinguer objectifs de résultats",
+      "affected_requirement_ids": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "check_evidence_ids": [
+        "E1",
+        "E3"
+      ],
+      "remaining_issue_ids": [
+        "R4"
+      ]
+    }
+  ]
+}

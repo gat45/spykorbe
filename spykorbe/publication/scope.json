@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "task_id": "spykorbe-publication-20261214",
+  "scope_id": "v1",
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Preserve all 17 prototype files, six plan files and the original ZIP byte for byte."
+    },
+    {
+      "id": "R2",
+      "description": "Publish only SPYKORBE, preserve the original Git parent, no force push."
+    },
+    {
+      "id": "R3",
+      "description": "Rerun CPU tests and both structural validators before publishing."
+    },
+    {
+      "id": "R4",
+      "description": "Verify published branch and read back every published blob."
+    },
+    {
+      "id": "R5",
+      "description": "Archive publication receipt in private MemLLM."
+    }
+  ],
+  "expected_step_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ]
+}

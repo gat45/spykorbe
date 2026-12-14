@@ -1,0 +1,555 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "python": "3.13.5"
+  },
+  "neurons": 100,
+  "steps_per_forecast": 12,
+  "tests": 1036,
+  "seeds": [
+    11,
+    23,
+    37,
+    51,
+    79
+  ],
+  "episodes": {
+    "train": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "validation": [
+      200,
+      201
+    ],
+    "test": [
+      300,
+      301,
+      302
+    ],
+    "ood": [
+      400,
+      401,
+      402
+    ],
+    "length": 320,
+    "washout": 32
+  },
+  "summary": {
+    "persistence": {
+      "mae_id": 0.032060502916498555,
+      "mae_ood": 0.045374369117690425,
+      "mae_id_sd_seed": 0.0,
+      "mae_ood_sd_seed": 0.0
+    },
+    "linear": {
+      "mae_id": 0.011321934331504318,
+      "mae_ood": 0.04844377469872167,
+      "mae_id_sd_seed": 0.0,
+      "mae_ood_sd_seed": 0.0
+    },
+    "lagged_linear": {
+      "mae_id": 0.002485274321210324,
+      "mae_ood": 0.031152729747118153,
+      "mae_id_sd_seed": 0.0,
+      "mae_ood_sd_seed": 0.0
+    },
+    "lif_fast": {
+      "mae_id": 0.004857166588739964,
+      "mae_ood": 0.07677478837967033,
+      "mae_id_sd_seed": 0.00047309279140402043,
+      "mae_ood_sd_seed": 0.004026831180699946
+    },
+    "lif_mid": {
+      "mae_id": 0.0032813516592196746,
+      "mae_ood": 0.07907896988039523,
+      "mae_id_sd_seed": 0.0002657514568381803,
+      "mae_ood_sd_seed": 0.002927706420699067
+    },
+    "lif_slow": {
+      "mae_id": 0.004576092091156322,
+      "mae_ood": 0.07798264375762343,
+      "mae_id_sd_seed": 0.00034827909412008,
+      "mae_ood_sd_seed": 0.00384774173810321
+    },
+    "lif_multi_tau": {
+      "mae_id": 0.003199123324496213,
+      "mae_ood": 0.08165114154823008,
+      "mae_id_sd_seed": 0.00011566199800340097,
+      "mae_ood_sd_seed": 0.0032175997376615
+    },
+    "alif": {
+      "mae_id": 0.004639623018410464,
+      "mae_ood": 0.06912477904125088,
+      "mae_id_sd_seed": 0.0002810944001902276,
+      "mae_ood_sd_seed": 0.0028895143799840145
+    },
+    "mixed": {
+      "mae_id": 0.004278183627489098,
+      "mae_ood": 0.06965332129154507,
+      "mae_id_sd_seed": 0.00021219969933449002,
+      "mae_ood_sd_seed": 0.004304396683544071
+    },
+    "mixed_no_cross": {
+      "mae_id": 0.004300458195467369,
+      "mae_ood": 0.06956451029039278,
+      "mae_id_sd_seed": 0.00040504859083046824,
+      "mae_ood_sd_seed": 0.0038640186862031575
+    },
+    "mixed_no_recurrence": {
+      "mae_id": 0.00430574417013036,
+      "mae_ood": 0.06908922757429706,
+      "mae_id_sd_seed": 0.00038877573210538554,
+      "mae_ood_sd_seed": 0.0037369584766702626
+    }
+  },
+  "runs": [
+    {
+      "seed": 11,
+      "variant": "persistence",
+      "mae_id": 0.032060502916498555,
+      "mae_ood": 0.045374369117690425,
+      "ridge": null,
+      "host_seconds": 0.011302231000627216
+    },
+    {
+      "seed": 11,
+      "variant": "linear",
+      "mae_id": 0.011321934331504318,
+      "mae_ood": 0.04844377469872167,
+      "ridge": 0.1,
+      "host_seconds": 0.027702111000508012
+    },
+    {
+      "seed": 11,
+      "variant": "lagged_linear",
+      "mae_id": 0.002485274321210324,
+      "mae_ood": 0.031152729747118153,
+      "ridge": 0.1,
+      "host_seconds": 0.03046178000022337
+    },
+    {
+      "seed": 11,
+      "variant": "lif_fast",
+      "mae_id": 0.0045862522396025954,
+      "mae_ood": 0.08214547611910104,
+      "ridge": 0.1,
+      "host_seconds": 0.25885554799970123
+    },
+    {
+      "seed": 11,
+      "variant": "lif_mid",
+      "mae_id": 0.003659869941827448,
+      "mae_ood": 0.07983354526437338,
+      "ridge": 0.1,
+      "host_seconds": 0.265875856999628
+    },
+    {
+      "seed": 11,
+      "variant": "lif_slow",
+      "mae_id": 0.004454238876589433,
+      "mae_ood": 0.08107269268348721,
+      "ridge": 0.1,
+      "host_seconds": 0.2405574610002077
+    },
+    {
+      "seed": 11,
+      "variant": "lif_multi_tau",
+      "mae_id": 0.003191086638828469,
+      "mae_ood": 0.08608833049944077,
+      "ridge": 0.1,
+      "host_seconds": 0.26166454200028966
+    },
+    {
+      "seed": 11,
+      "variant": "alif",
+      "mae_id": 0.004966298957109471,
+      "mae_ood": 0.07165761961997835,
+      "ridge": 0.1,
+      "host_seconds": 0.2470680460000949
+    },
+    {
+      "seed": 11,
+      "variant": "mixed",
+      "mae_id": 0.004294562210456689,
+      "mae_ood": 0.06862890713343425,
+      "ridge": 0.1,
+      "host_seconds": 0.28257273100007296
+    },
+    {
+      "seed": 11,
+      "variant": "mixed_no_cross",
+      "mae_id": 0.0038097447333655353,
+      "mae_ood": 0.07592403450657789,
+      "ridge": 0.1,
+      "host_seconds": 0.28574819799996476
+    },
+    {
+      "seed": 11,
+      "variant": "mixed_no_recurrence",
+      "mae_id": 0.003881415994808121,
+      "mae_ood": 0.07404466246456386,
+      "ridge": 0.1,
+      "host_seconds": 0.27480328000001464
+    },
+    {
+      "seed": 23,
+      "variant": "persistence",
+      "mae_id": 0.032060502916498555,
+      "mae_ood": 0.045374369117690425,
+      "ridge": null,
+      "host_seconds": 0.011745458999939729
+    },
+    {
+      "seed": 23,
+      "variant": "linear",
+      "mae_id": 0.011321934331504318,
+      "mae_ood": 0.04844377469872167,
+      "ridge": 0.1,
+      "host_seconds": 0.028396736000104283
+    },
+    {
+      "seed": 23,
+      "variant": "lagged_linear",
+      "mae_id": 0.002485274321210324,
+      "mae_ood": 0.031152729747118153,
+      "ridge": 0.1,
+      "host_seconds": 0.029984296000293398
+    },
+    {
+      "seed": 23,
+      "variant": "lif_fast",
+      "mae_id": 0.005394390104529729,
+      "mae_ood": 0.07255778609365242,
+      "ridge": 0.1,
+      "host_seconds": 0.24818900100035535
+    },
+    {
+      "seed": 23,
+      "variant": "lif_mid",
+      "mae_id": 0.003120975769439178,
+      "mae_ood": 0.0768954444470402,
+      "ridge": 0.1,
+      "host_seconds": 0.2623763030005648
+    },
+    {
+      "seed": 23,
+      "variant": "lif_slow",
+      "mae_id": 0.00518003034278045,
+      "mae_ood": 0.0729845162379748,
+      "ridge": 1.0,
+      "host_seconds": 0.26252786199984257
+    },
+    {
+      "seed": 23,
+      "variant": "lif_multi_tau",
+      "mae_id": 0.003112626900632164,
+      "mae_ood": 0.07830655046677182,
+      "ridge": 0.1,
+      "host_seconds": 0.2732614630003809
+    },
+    {
+      "seed": 23,
+      "variant": "alif",
+      "mae_id": 0.0043532138652142465,
+      "mae_ood": 0.06881514724215125,
+      "ridge": 10.0,
+      "host_seconds": 0.2721947749996616
+    },
+    {
+      "seed": 23,
+      "variant": "mixed",
+      "mae_id": 0.004137352739377514,
+      "mae_ood": 0.07665693071272926,
+      "ridge": 0.1,
+      "host_seconds": 0.2910046010001679
+    },
+    {
+      "seed": 23,
+      "variant": "mixed_no_cross",
+      "mae_id": 0.004483693686592857,
+      "mae_ood": 0.06806492827589455,
+      "ridge": 0.1,
+      "host_seconds": 0.2901908359999652
+    },
+    {
+      "seed": 23,
+      "variant": "mixed_no_recurrence",
+      "mae_id": 0.004352779787133326,
+      "mae_ood": 0.0678030275078212,
+      "ridge": 0.1,
+      "host_seconds": 0.290138656999261
+    },
+    {
+      "seed": 37,
+      "variant": "persistence",
+      "mae_id": 0.032060502916498555,
+      "mae_ood": 0.045374369117690425,
+      "ridge": null,
+      "host_seconds": 0.012596230999406544
+    },
+    {
+      "seed": 37,
+      "variant": "linear",
+      "mae_id": 0.011321934331504318,
+      "mae_ood": 0.04844377469872167,
+      "ridge": 0.1,
+      "host_seconds": 0.030313687000671052
+    },
+    {
+      "seed": 37,
+      "variant": "lagged_linear",
+      "mae_id": 0.002485274321210324,
+      "mae_ood": 0.031152729747118153,
+      "ridge": 0.1,
+      "host_seconds": 0.03700324700002966
+    },
+    {
+      "seed": 37,
+      "variant": "lif_fast",
+      "mae_id": 0.004283665658830853,
+      "mae_ood": 0.07968108565725182,
+      "ridge": 0.1,
+      "host_seconds": 0.26302812399990216
+    },
+    {
+      "seed": 37,
+      "variant": "lif_mid",
+      "mae_id": 0.0033215499017398933,
+      "mae_ood": 0.08104576001060533,
+      "ridge": 0.1,
+      "host_seconds": 0.26872426899990387
+    },
+    {
+      "seed": 37,
+      "variant": "lif_slow",
+      "mae_id": 0.0043420835706991885,
+      "mae_ood": 0.08003527770246659,
+      "ridge": 1.0,
+      "host_seconds": 0.28148272999987967
+    },
+    {
+      "seed": 37,
+      "variant": "lif_multi_tau",
+      "mae_id": 0.0031368955311507187,
+      "mae_ood": 0.08182178847028662,
+      "ridge": 0.1,
+      "host_seconds": 0.25575870600005146
+    },
+    {
+      "seed": 37,
+      "variant": "alif",
+      "mae_id": 0.004411517508843543,
+      "mae_ood": 0.06823474622568124,
+      "ridge": 0.1,
+      "host_seconds": 0.266484670999489
+    },
+    {
+      "seed": 37,
+      "variant": "mixed",
+      "mae_id": 0.0045918525009265,
+      "mae_ood": 0.0704988498467119,
+      "ridge": 1.0,
+      "host_seconds": 0.3408534750005856
+    },
+    {
+      "seed": 37,
+      "variant": "mixed_no_cross",
+      "mae_id": 0.004749436747881269,
+      "mae_ood": 0.06980101722304231,
+      "ridge": 0.1,
+      "host_seconds": 0.3423771260004287
+    },
+    {
+      "seed": 37,
+      "variant": "mixed_no_recurrence",
+      "mae_id": 0.004803354692445133,
+      "mae_ood": 0.07177096463611303,
+      "ridge": 0.1,
+      "host_seconds": 0.3028900319995955
+    },
+    {
+      "seed": 51,
+      "variant": "persistence",
+      "mae_id": 0.032060502916498555,
+      "mae_ood": 0.045374369117690425,
+      "ridge": null,
+      "host_seconds": 0.0114662390005833
+    },
+    {
+      "seed": 51,
+      "variant": "linear",
+      "mae_id": 0.011321934331504318,
+      "mae_ood": 0.04844377469872167,
+      "ridge": 0.1,
+      "host_seconds": 0.02981635699961771
+    },
+    {
+      "seed": 51,
+      "variant": "lagged_linear",
+      "mae_id": 0.002485274321210324,
+      "mae_ood": 0.031152729747118153,
+      "ridge": 0.1,
+      "host_seconds": 0.02923295899927325
+    },
+    {
+      "seed": 51,
+      "variant": "lif_fast",
+      "mae_id": 0.0052910986616768576,
+      "mae_ood": 0.07562394108740979,
+      "ridge": 1.0,
+      "host_seconds": 0.26639261200034525
+    },
+    {
+      "seed": 51,
+      "variant": "lif_mid",
+      "mae_id": 0.0033503138607315066,
+      "mae_ood": 0.07527905898595275,
+      "ridge": 0.1,
+      "host_seconds": 0.253435497999817
+    },
+    {
+      "seed": 51,
+      "variant": "lif_slow",
+      "mae_id": 0.004552235480972486,
+      "mae_ood": 0.07471137947463691,
+      "ridge": 0.1,
+      "host_seconds": 0.24484994599970378
+    },
+    {
+      "seed": 51,
+      "variant": "lif_multi_tau",
+      "mae_id": 0.003399580151353409,
+      "mae_ood": 0.0832229077837587,
+      "ridge": 0.1,
+      "host_seconds": 0.25638135400004103
+    },
+    {
+      "seed": 51,
+      "variant": "alif",
+      "mae_id": 0.004903299646398892,
+      "mae_ood": 0.06490817819502581,
+      "ridge": 1.0,
+      "host_seconds": 0.24463390100027027
+    },
+    {
+      "seed": 51,
+      "variant": "mixed",
+      "mae_id": 0.004331432767137092,
+      "mae_ood": 0.06617768296441345,
+      "ridge": 0.1,
+      "host_seconds": 0.2916925919998903
+    },
+    {
+      "seed": 51,
+      "variant": "mixed_no_cross",
+      "mae_id": 0.004521503679938843,
+      "mae_ood": 0.06842827629263831,
+      "ridge": 0.1,
+      "host_seconds": 0.281803671000489
+    },
+    {
+      "seed": 51,
+      "variant": "mixed_no_recurrence",
+      "mae_id": 0.004534950952960423,
+      "mae_ood": 0.06698370738985983,
+      "ridge": 0.1,
+      "host_seconds": 0.28834070500033704
+    },
+    {
+      "seed": 79,
+      "variant": "persistence",
+      "mae_id": 0.032060502916498555,
+      "mae_ood": 0.045374369117690425,
+      "ridge": null,
+      "host_seconds": 0.011405471000216494
+    },
+    {
+      "seed": 79,
+      "variant": "linear",
+      "mae_id": 0.011321934331504318,
+      "mae_ood": 0.04844377469872167,
+      "ridge": 0.1,
+      "host_seconds": 0.03190336599982402
+    },
+    {
+      "seed": 79,
+      "variant": "lagged_linear",
+      "mae_id": 0.002485274321210324,
+      "mae_ood": 0.031152729747118153,
+      "ridge": 0.1,
+      "host_seconds": 0.03043588900072791
+    },
+    {
+      "seed": 79,
+      "variant": "lif_fast",
+      "mae_id": 0.0047304262790597885,
+      "mae_ood": 0.07386565294093658,
+      "ridge": 0.1,
+      "host_seconds": 0.2847351099999287
+    },
+    {
+      "seed": 79,
+      "variant": "lif_mid",
+      "mae_id": 0.002954048822360347,
+      "mae_ood": 0.08234104069400452,
+      "ridge": 0.1,
+      "host_seconds": 0.25002082499941025
+    },
+    {
+      "seed": 79,
+      "variant": "lif_slow",
+      "mae_id": 0.004351872184740052,
+      "mae_ood": 0.08110935268955162,
+      "ridge": 0.1,
+      "host_seconds": 0.25683330800075055
+    },
+    {
+      "seed": 79,
+      "variant": "lif_multi_tau",
+      "mae_id": 0.003155427400516302,
+      "mae_ood": 0.07881613052089247,
+      "ridge": 0.1,
+      "host_seconds": 0.2589589500003058
+    },
+    {
+      "seed": 79,
+      "variant": "alif",
+      "mae_id": 0.004563785114486164,
+      "mae_ood": 0.07200820392341768,
+      "ridge": 0.1,
+      "host_seconds": 0.2572839499998736
+    },
+    {
+      "seed": 79,
+      "variant": "mixed",
+      "mae_id": 0.004035717919547692,
+      "mae_ood": 0.06630423580043647,
+      "ridge": 0.1,
+      "host_seconds": 0.3052818429996478
+    },
+    {
+      "seed": 79,
+      "variant": "mixed_no_cross",
+      "mae_id": 0.003937912129558337,
+      "mae_ood": 0.06560429515381082,
+      "ridge": 0.1,
+      "host_seconds": 0.28761498300082167
+    },
+    {
+      "seed": 79,
+      "variant": "mixed_no_recurrence",
+      "mae_id": 0.003956219423304795,
+      "mae_ood": 0.06484377587312733,
+      "ridge": 0.1,
+      "host_seconds": 0.3618140759999733
+    }
+  ],
+  "wall_host_seconds": 11.385519747999751,
+  "scope": "synthetic plant, frozen random reservoir and trained ridge readout only; no HTP, no real thermal control"
+}

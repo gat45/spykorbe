@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "task_id": "orbe-hybrid-proto-20261214",
+  "scope_id": "v1",
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Plan detaille, sources primaires et contrats Orbe existants"
+    },
+    {
+      "id": "R2",
+      "description": "Prototype CPU de plusieurs dynamiques neuronales couplees et tests negatifs"
+    },
+    {
+      "id": "R3",
+      "description": "Comparaison controlee contre references homogenes et non neuronales"
+    },
+    {
+      "id": "R4",
+      "description": "Rapport Markdown et preuves reproductibles, limites explicites"
+    },
+    {
+      "id": "R5",
+      "description": "Qualification physique Hexagon et integration Android",
+      "required": false
+    }
+  ],
+  "expected_step_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "task_id": "orbe-hybrid-proto-20261214",
+  "scope_id": "v2",
+  "base_commit": "7ce961cf24bc588d22b61f98f5bea8dab123f3fd",
+  "requirements": [
+    {
+      "id": "R1",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1"
+      ],
+      "note": "Plan et URLs, distinction preuves et hypotheses"
+    },
+    {
+      "id": "R2",
+      "status": "PASS",
+      "evidence_ids": [
+        "E2",
+        "E5"
+      ],
+      "note": "Quatre dynamiques, tests hote"
+    },
+    {
+      "id": "R3",
+      "status": "PASS",
+      "evidence_ids": [
+        "E4",
+        "E5",
+        "E7",
+        "E10"
+      ],
+      "note": "18 variantes, 90 evaluations; aucune superiorite du mix"
+    },
+    {
+      "id": "R4",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E12",
+        "E13"
+      ],
+      "note": "Rapport et reproduction documentes"
+    },
+    {
+      "id": "R5",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E1"
+      ],
+      "note": "Android et NPU facultatifs et non testes"
+    },
+    {
+      "id": "R6",
+      "status": "PASS",
+      "evidence_ids": [
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E9"
+      ],
+      "note": "Topologies a degre sortant egal et historiques conserves"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "2062 assertions hote et 90 evaluations; les 15 variantes precedentes reproduisent exactement leurs moyennes et ecarts types",
+      "status": "OBSERVED",
+      "evidence_ids": [
+        "E4",
+        "E5",
+        "E10"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Le mix peut devenir utile sur des taches temporelles et corporelles",
+      "status": "INFERRED",
+      "evidence_ids": [
+        "E1"
+      ],
+      "note": "Hypothese de recherche, pas gain demontre"
+    },
+    {
+      "id": "C3",
+      "text": "Gain physique ou cognitif du nouveau cortex",
+      "status": "UNVERIFIED",
+      "evidence_ids": [],
+      "note": "Pas de mesure physique ni de gain dans le banc synthetique"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "path": "report.md",
+      "sha256": "a9e756f955ca70270f82cac612c9e4d3bc4c0204716b1862639b2c1854f74856"
+    },
+    {
+      "id": "E2",
+      "path": "prototype.py",
+      "sha256": "291def1bc9d55477de50a2a0ead9b997c8d6ef4ee1521013766c02f4fcfd01bf"
+    },
+    {
+      "id": "E3",
+      "path": "topology.py",
+      "sha256": "90150c20c2c43490e26616a714a110ca6601f038a7641bd61db6a7435684566c"
+    },
+    {
+      "id": "E4",
+      "path": "results.json",
+      "sha256": "d0c5431ebafb4be02d41e62d0b44a43591f1f22a195d662c2cd6002c63cb6898"
+    },
+    {
+      "id": "E5",
+      "path": "test.log",
+      "sha256": "546f98ae0c0c87d84e67eb4584b5048903e9199695d15f2eb377707a1c8a6897"
+    },
+    {
+      "id": "E6",
+      "path": "v1/prototype.py",
+      "sha256": "935d1299f79b61af9e9272998b6809271e7d7b01286ab2f2ae0a3fd608cfd5f6"
+    },
+    {
+      "id": "E7",
+      "path": "v1/results.json",
+      "sha256": "c3dd521e7e2265147cfc45d6f7e735b1f1615cce93a05d68d9b1dd500248339e"
+    },
+    {
+      "id": "E8",
+      "path": "v1/test.log",
+      "sha256": "dc84a4d440b814ff948865ef537db15d3172af04305beebc4725ce94954cb2a0"
+    },
+    {
+      "id": "E9",
+      "path": "v2/prototype.py",
+      "sha256": "f8724ffe698546aa890186e7603c991ecc53516a40a537b9794a67528e952c9b"
+    },
+    {
+      "id": "E10",
+      "path": "v2/results.json",
+      "sha256": "c29197413034194d313bb94b275c37b250e8f0b8c63f84f12e2e3100f5ab85c8"
+    },
+    {
+      "id": "E11",
+      "path": "v2/test.log",
+      "sha256": "1eccf50ba27d4b1d3995d919990809c362d05a4eb135d0bbc137beaa08065ce9"
+    },
+    {
+      "id": "E12",
+      "path": "README.md",
+      "sha256": "194e2a815681f846b65c949f412d3bdec2cc1d64101165861db3e828e5ec093c"
+    },
+    {
+      "id": "E13",
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "id": "E14",
+      "path": "v1/scope.json",
+      "sha256": "169c3d3d53d3a7d6ee17ff68a0249c14a71e80071744dba31b3ef408724269f5"
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "input_state": "Archives Orbe et demande",
+      "output_state": "Sources et plan",
+      "expected_change": "Sources et contrats epingles",
+      "affected_requirement_ids": [
+        "R1"
+      ],
+      "check_evidence_ids": [
+        "E1"
+      ],
+      "remaining_issue_ids": [
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "S2",
+      "input_state": "Plan",
+      "output_state": "Prototype v1 puis v2",
+      "expected_change": "Quatre dynamiques et ablations",
+      "affected_requirement_ids": [
+        "R2",
+        "R3"
+      ],
+      "check_evidence_ids": [
+        "E6",
+        "E7",
+        "E9",
+        "E10"
+      ],
+      "remaining_issue_ids": [
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "S3",
+      "input_state": "Prototype v2",
+      "output_state": "Prototype v0.3",
+      "expected_change": "Separer topology.py, comparer et verifier non regression",
+      "affected_requirement_ids": [
+        "R2",
+        "R3",
+        "R6"
+      ],
+      "check_evidence_ids": [
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "remaining_issue_ids": [
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "input_state": "Prototype v0.3",
+      "output_state": "Rapport et preuves",
+      "expected_change": "Conserver protocole, limites et fichiers",
+      "affected_requirement_ids": [
+        "R4",
+        "R5"
+      ],
+      "check_evidence_ids": [
+        "E1",
+        "E12",
+        "E13"
+      ],
+      "remaining_issue_ids": [
+        "R5"
+      ]
+    }
+  ]
+}

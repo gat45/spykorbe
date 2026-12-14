@@ -1,0 +1,158 @@
+{
+  "repository": "gat45/spykorbe",
+  "branch": "main",
+  "version": "v0.3",
+  "original_prototype_files": 17,
+  "plan_files": 6,
+  "zip_files": 1,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 571,
+      "sha256": "194e2a815681f846b65c949f412d3bdec2cc1d64101165861db3e828e5ec093c",
+      "git_blob": "86de852e5d494ffa4ea06e4d6802489e5fa3ad86"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 5733,
+      "sha256": "a98a9189c9213d61fdeb10aaad23983a1d88ff3f8910deb178b6131988a3dd0e",
+      "git_blob": "8516f22537a9fa8ab652122a80603048e0538af0"
+    },
+    {
+      "path": "plan/PLAN_PROJET.md",
+      "bytes": 11358,
+      "sha256": "526eee3a261eac291d064f23a7a08ea76774791cccb7b9532c7d3b3c42d185ae",
+      "git_blob": "4510ae29db9e37e2613a8c579691c68c3442bac3"
+    },
+    {
+      "path": "plan/manifest.json",
+      "bytes": 3552,
+      "sha256": "6e67da96e8c9f3e71a581e3288658c489746aaf831bcf16eb300bc8b65c5df23",
+      "git_blob": "8125662e3befae7888f9d02ef9a9080eea22a468"
+    },
+    {
+      "path": "plan/scope.json",
+      "bytes": 645,
+      "sha256": "cd2a0836543ddc4d37c056d6db1221067f74054609857e9cc1e1e817f229194c",
+      "git_blob": "826741f65ede75bfc79fc6869827c5238a7fada5"
+    },
+    {
+      "path": "plan/source_report.md",
+      "bytes": 16698,
+      "sha256": "a9e756f955ca70270f82cac612c9e4d3bc4c0204716b1862639b2c1854f74856",
+      "git_blob": "5ac72baaadf71bea07ec9fdca64be2d653eb4627"
+    },
+    {
+      "path": "plan/source_test.log",
+      "bytes": 3270,
+      "sha256": "546f98ae0c0c87d84e67eb4584b5048903e9199695d15f2eb377707a1c8a6897",
+      "git_blob": "5c2a733893f60554e900dcaf970821db317a1ace"
+    },
+    {
+      "path": "plan/validation.json",
+      "bytes": 339,
+      "sha256": "b3a2b5779c272db3f50ecd410e2990088d00c27a670a0f039e8033457ddd2cad",
+      "git_blob": "c6cffd3d4745072ce246202091c7d23b35402cfd"
+    },
+    {
+      "path": "prototype.py",
+      "bytes": 12285,
+      "sha256": "291def1bc9d55477de50a2a0ead9b997c8d6ef4ee1521013766c02f4fcfd01bf",
+      "git_blob": "a5bbe81b7a3ef0d70299dfbc90e6f207ff8ad1d3"
+    },
+    {
+      "path": "releases/SPYKORBE_v0.3.zip",
+      "bytes": 41014,
+      "sha256": "8409e9697c3df5abe58d16a90d1ded4c4be5436e65652f633cb160b82c7815f2",
+      "git_blob": "ea965bd734bc99f8745968ea462df235ef363ad7"
+    },
+    {
+      "path": "report.md",
+      "bytes": 16698,
+      "sha256": "a9e756f955ca70270f82cac612c9e4d3bc4c0204716b1862639b2c1854f74856",
+      "git_blob": "5ac72baaadf71bea07ec9fdca64be2d653eb4627"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 13,
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
+      "git_blob": "d59d856f1cc6c05962ca6bd4f14dd3315acd207c"
+    },
+    {
+      "path": "results.json",
+      "bytes": 24037,
+      "sha256": "d0c5431ebafb4be02d41e62d0b44a43591f1f22a195d662c2cd6002c63cb6898",
+      "git_blob": "8d610eb7464dbfd351d40d982ebb940e0a82bdae"
+    },
+    {
+      "path": "scope.json",
+      "bytes": 931,
+      "sha256": "90caf6937e382f0967a1097beeda41503603128d52d2a88868004b2c50ddbe09",
+      "git_blob": "5b51726b6c74e09d1186f3d9f481c1a931a80991"
+    },
+    {
+      "path": "test.log",
+      "bytes": 3270,
+      "sha256": "546f98ae0c0c87d84e67eb4584b5048903e9199695d15f2eb377707a1c8a6897",
+      "git_blob": "5c2a733893f60554e900dcaf970821db317a1ace"
+    },
+    {
+      "path": "topology.py",
+      "bytes": 4987,
+      "sha256": "90150c20c2c43490e26616a714a110ca6601f038a7641bd61db6a7435684566c",
+      "git_blob": "782441ea5778adaf578f6f6391fd3800a34ea89c"
+    },
+    {
+      "path": "v1/prototype.py",
+      "bytes": 10180,
+      "sha256": "935d1299f79b61af9e9272998b6809271e7d7b01286ab2f2ae0a3fd608cfd5f6",
+      "git_blob": "a59ed5764b87724eed0e05f48912f4f8c740de01"
+    },
+    {
+      "path": "v1/results.json",
+      "bytes": 13784,
+      "sha256": "c3dd521e7e2265147cfc45d6f7e735b1f1615cce93a05d68d9b1dd500248339e",
+      "git_blob": "21fc0959ba5494a31e5555de546cb4331bde536a"
+    },
+    {
+      "path": "v1/scope.json",
+      "bytes": 798,
+      "sha256": "169c3d3d53d3a7d6ee17ff68a0249c14a71e80071744dba31b3ef408724269f5",
+      "git_blob": "fa2b8e21f9f5ae8601772fe01de001431638f6be"
+    },
+    {
+      "path": "v1/test.log",
+      "bytes": 1979,
+      "sha256": "dc84a4d440b814ff948865ef537db15d3172af04305beebc4725ce94954cb2a0",
+      "git_blob": "79c57687c21e959896896c8611485beb1d7671f8"
+    },
+    {
+      "path": "v2/prototype.py",
+      "bytes": 11142,
+      "sha256": "f8724ffe698546aa890186e7603c991ecc53516a40a537b9794a67528e952c9b",
+      "git_blob": "76b5024a08540530ef380152617fb55734e29af1"
+    },
+    {
+      "path": "v2/results.json",
+      "bytes": 18523,
+      "sha256": "c29197413034194d313bb94b275c37b250e8f0b8c63f84f12e2e3100f5ab85c8",
+      "git_blob": "0c0aa47fc7c340ab28b09e2bda92601e1fea1820"
+    },
+    {
+      "path": "v2/test.log",
+      "bytes": 2707,
+      "sha256": "1eccf50ba27d4b1d3995d919990809c362d05a4eb135d0bbc137beaa08065ce9",
+      "git_blob": "9d481994f89a3a345112f2a3b559bae4a8e07d27"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 454,
+      "sha256": "595fc159604721f4a7a5b3832c93da179b01e71ba565e8fa9dcb384c026e9c46",
+      "git_blob": "38f66b16700320154b8a9ca40a0171b85384c6c8"
+    }
+  ],
+  "notes": "Exact source bytes. Concurrent user uploads preserved; all new paths under spykorbe/. Hash paths relative to this directory. Original ZIP and extracted files are deliberately both preserved.",
+  "initial_observed_commit": "48dd7a2b8b6c31fc4647225afe9006dc21025029",
+  "base_commit": "b93200fdead036e628d0fa8200fa34679ac9a6dc",
+  "destination_prefix": "spykorbe/"
+}
