@@ -29,7 +29,7 @@ jobs:
           run node scripts/build-orbe.cjs --check
           run node tests/config-contract.cjs
           run node tests/snn.test.cjs
-          run node tests/snn.test.cjs versions/genesis-adaptive-20261214/index.html
+          run node tests/orbe-runtime-parity.cjs
           run node tests/world-v2-and-io.cjs
           run node tests/orbe-eleven-faces.cjs
           run node tests/hendecahedron.cjs
@@ -40,7 +40,6 @@ jobs:
           run node tests/recruitment.cjs
           run node tests/controlled-growth.cjs
           run node tests/live-world.cjs
-          run node tests/orbe-ui-smoke.cjs
           run node tests/orbe-drive.mjs
           run node tests/orbe-self-expression.mjs
           run node research/precision-stdp.cjs
@@ -61,6 +60,9 @@ jobs:
           node-version: '22'
       - run: npm install --ignore-scripts --no-audit --no-fund
       - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: node tests/orbe-stable-browser.cjs
+        env:
+          GENESIS_BROWSER: ${{ matrix.browser }}
       - run: node tests/genesis-preview-browser.cjs
         env:
           GENESIS_BROWSER: ${{ matrix.browser }}
