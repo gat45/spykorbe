@@ -1,0 +1,194 @@
+{
+  "cases": 12,
+  "naive": 2,
+  "checked": 12,
+  "rows": [
+    {
+      "name": "ordered",
+      "expected": [
+        "complete",
+        "redblue"
+      ],
+      "before": [
+        "complete",
+        "redblue"
+      ],
+      "after": [
+        "complete",
+        "redblue"
+      ],
+      "beforePass": true,
+      "afterPass": true
+    },
+    {
+      "name": "out_of_order",
+      "expected": [
+        "complete",
+        "redblue"
+      ],
+      "before": [
+        "complete",
+        "bluered"
+      ],
+      "after": [
+        "complete",
+        "redblue"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "exact_duplicate",
+      "expected": [
+        "complete",
+        "redblue"
+      ],
+      "before": [
+        "complete",
+        "redredblue"
+      ],
+      "after": [
+        "complete",
+        "redblue"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "interleaved",
+      "expected": [
+        "complete",
+        "redblue"
+      ],
+      "before": [
+        "complete",
+        "rednoiseblue"
+      ],
+      "after": [
+        "complete",
+        "redblue"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "missing_start",
+      "expected": [
+        "missing_start"
+      ],
+      "before": [
+        "complete",
+        "red"
+      ],
+      "after": [
+        "missing_start"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "gap",
+      "expected": [
+        "partial"
+      ],
+      "before": [
+        "complete",
+        "blue"
+      ],
+      "after": [
+        "partial"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "foreign_end",
+      "expected": [
+        "partial"
+      ],
+      "before": [
+        "complete",
+        "red"
+      ],
+      "after": [
+        "partial"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "missing_end",
+      "expected": [
+        "partial"
+      ],
+      "before": [
+        "partial"
+      ],
+      "after": [
+        "partial"
+      ],
+      "beforePass": true,
+      "afterPass": true
+    },
+    {
+      "name": "conflicting_duplicate",
+      "expected": [
+        "conflict"
+      ],
+      "before": [
+        "complete",
+        "redblue"
+      ],
+      "after": [
+        "conflict"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "out_of_range",
+      "expected": [
+        "invalid"
+      ],
+      "before": [
+        "complete",
+        "red"
+      ],
+      "after": [
+        "invalid"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "oversized_count",
+      "expected": [
+        "invalid"
+      ],
+      "before": [
+        "complete",
+        "red"
+      ],
+      "after": [
+        "invalid"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    },
+    {
+      "name": "after_end",
+      "expected": [
+        "invalid"
+      ],
+      "before": [
+        "complete",
+        "redred"
+      ],
+      "after": [
+        "invalid"
+      ],
+      "beforePass": false,
+      "afterPass": true
+    }
+  ]
+}
