@@ -1,0 +1,10 @@
+test_exact_trajectory (spykorbe.tests.test_v04.TestV04.test_exact_trajectory) ... ok
+test_input_and_budget (spykorbe.tests.test_v04.TestV04.test_input_and_budget) ... ok
+test_no_future_feature (spykorbe.tests.test_v04.TestV04.test_no_future_feature) ... ok
+test_q10_scalar_oracle (spykorbe.tests.test_v04.TestV04.test_q10_scalar_oracle) ... ok
+test_snapshot (spykorbe.tests.test_v04.TestV04.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.697s
+
+OK
