@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "task_id": "spykorbe-p72",
+  "scope_id": "world-model-body-v1",
+  "base_commit": "ae850f427df88a47f9f3bdaedb333d3948e01e78",
+  "requirements": [
+    {
+      "id": "R1",
+      "status": "PASS",
+      "evidence_ids": [
+        "E7",
+        "E8"
+      ],
+      "note": "Read source tree and refusal reports, no suitable continuous series identified."
+    },
+    {
+      "id": "R2",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E5"
+      ],
+      "note": "Causal design, disjoint sessions, forecast freshness tests."
+    },
+    {
+      "id": "R3",
+      "status": "PASS",
+      "evidence_ids": [
+        "E6",
+        "E8"
+      ],
+      "note": "Synthetic comparison only; negative SNN result retained."
+    },
+    {
+      "id": "R4",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E5"
+      ],
+      "note": "25 local test groups passed; complete remote tree preservation pending at this checkpoint."
+    },
+    {
+      "id": "R5",
+      "status": "OPEN",
+      "evidence_ids": [],
+      "note": "Publication and private archive pending."
+    },
+    {
+      "id": "R6",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E7",
+        "E8"
+      ],
+      "note": "No physical device or Nexus export validation."
+    }
+  ],
+  "claims": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "path": "spykorbe/cognition/body_world.py",
+      "sha256": "6c543e54019beb2e1f0d2e4b5ec737ec8977f5f3f284e721215b2ddcdab4b014"
+    },
+    {
+      "id": "E2",
+      "path": "spykorbe/body/capture_gate.py",
+      "sha256": "5ccde7839a8d39653d51c71ee2b8a69c2ff338f8e3a998ef5f2abf7867510c88"
+    },
+    {
+      "id": "E3",
+      "path": "spykorbe/tests/test_body_world.py",
+      "sha256": "7d93867f8e53a5e51d09aeeaaf2086dcb03cde66e39c586b2cd8fb333cda3a5b"
+    },
+    {
+      "id": "E4",
+      "path": "spykorbe/tests/test_capture_gate.py",
+      "sha256": "2341c42fa3d3ee61a44c1f00ea22e2514f92fd73a1ba0162fa7ec8bdfc2506f1"
+    },
+    {
+      "id": "E5",
+      "path": "spykorbe/reports/body-p72/test.log",
+      "sha256": "417a58f7a016f3b2f9063449cefc59574a748f71820dd419c346ef2782c3c048"
+    },
+    {
+      "id": "E6",
+      "path": "spykorbe/reports/body-p72/summary.json",
+      "sha256": "cb582a28724bc4b15dbc884cc47453646df455ea0e560bac3bdaa5f74f5cf4b2"
+    },
+    {
+      "id": "E7",
+      "path": "spykorbe/reports/body-p72/source-check.json",
+      "sha256": "bbbc15e64b066e4fbe61aa7f7176b72984df0c2c3999fd952bc5449e73701894"
+    },
+    {
+      "id": "E8",
+      "path": "spykorbe/reports/body-p72/README.md",
+      "sha256": "fbaf60ed8ce41d503a7c524fa50b593557e74ad74def003b645f8943751e8ef9"
+    }
+  ],
+  "steps": [
+    {
+      "id": "inspect",
+      "input_state": "sources unknown",
+      "output_state": "sources pinned",
+      "expected_change": "Read source and classify evidence",
+      "affected_requirement_ids": [
+        "R1",
+        "R6"
+      ],
+      "check_evidence_ids": [
+        "E7"
+      ],
+      "remaining_issue_ids": [
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "build",
+      "input_state": "no predictive body module",
+      "output_state": "model and capture written",
+      "expected_change": "Implement read-only capture and causal forecasts",
+      "affected_requirement_ids": [
+        "R2",
+        "R3"
+      ],
+      "check_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "remaining_issue_ids": [
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "test",
+      "input_state": "new code untested",
+      "output_state": "local tests passed",
+      "expected_change": "Regression and synthetic forecast benchmark",
+      "affected_requirement_ids": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "check_evidence_ids": [
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "remaining_issue_ids": [
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "publish",
+      "input_state": "pending",
+      "output_state": "pending",
+      "expected_change": "Verify remote and publish",
+      "affected_requirement_ids": [
+        "R4",
+        "R5"
+      ],
+      "check_evidence_ids": [],
+      "remaining_issue_ids": [
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "stop_note": "Not yet executed at local checkpoint."
+    },
+    {
+      "id": "archive",
+      "input_state": "pending",
+      "output_state": "pending",
+      "expected_change": "Archive verified evidence",
+      "affected_requirement_ids": [
+        "R5"
+      ],
+      "check_evidence_ids": [],
+      "remaining_issue_ids": [
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "stop_note": "Not yet executed at local checkpoint."
+    }
+  ]
+}

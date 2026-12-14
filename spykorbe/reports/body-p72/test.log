@@ -1,0 +1,30 @@
+test_failures (spykorbe.tests.test_capture_gate.TestCapture.test_failures) ... ok
+test_hash_refuses (spykorbe.tests.test_capture_gate.TestCapture.test_hash_refuses) ... ok
+test_refusal_is_measurement (spykorbe.tests.test_capture_gate.TestCapture.test_refusal_is_measurement) ... ok
+test_bad_contract (spykorbe.tests.test_body_world.TestWorld.test_bad_contract) ... ok
+test_causal (spykorbe.tests.test_body_world.TestWorld.test_causal) ... ok
+test_constant_columns (spykorbe.tests.test_body_world.TestWorld.test_constant_columns) ... ok
+test_demo (spykorbe.tests.test_body_world.TestWorld.test_demo) ... ok
+test_forecast (spykorbe.tests.test_body_world.TestWorld.test_forecast) ... ok
+test_no_session_overlap (spykorbe.tests.test_body_world.TestWorld.test_no_session_overlap) ... ok
+test_windows (spykorbe.tests.test_body_world.TestWorld.test_windows) ... ok
+test_aux (spykorbe.tests.test_body.TestBody.test_aux) ... ok
+test_bad_parse (spykorbe.tests.test_body.TestBody.test_bad_parse) ... ok
+test_freshness (spykorbe.tests.test_body.TestBody.test_freshness) ... ok
+test_missing (spykorbe.tests.test_body.TestBody.test_missing) ... ok
+test_refusal_observed_not_authorization (spykorbe.tests.test_body.TestBody.test_refusal_observed_not_authorization) ... ok
+test_report_isolation (spykorbe.tests.test_body.TestBody.test_report_isolation) ... ok
+test_shadow (spykorbe.tests.test_body.TestBody.test_shadow) ... ok
+test_stream_identity (spykorbe.tests.test_body.TestBody.test_stream_identity) ... ok
+test_units (spykorbe.tests.test_body.TestBody.test_units) ... ok
+test_wrong_units_and_bounds (spykorbe.tests.test_body.TestBody.test_wrong_units_and_bounds) ... ok
+test_exact_trajectory (spykorbe.tests.test_v04.TestV04.test_exact_trajectory) ... ok
+test_input_and_budget (spykorbe.tests.test_v04.TestV04.test_input_and_budget) ... ok
+test_no_future_feature (spykorbe.tests.test_v04.TestV04.test_no_future_feature) ... ok
+test_q10_scalar_oracle (spykorbe.tests.test_v04.TestV04.test_q10_scalar_oracle) ... ok
+test_snapshot (spykorbe.tests.test_v04.TestV04.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 4.750s
+
+OK

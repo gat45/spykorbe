@@ -1,0 +1,1 @@
+{"kind":"observed_unverified","cadence_ms":10000,"tolerance_ms":2000,"memory_scale_mib":16384,"splits":{"train":["train.jsonl"],"validation":["validation.jsonl"],"test":["test.jsonl"]}}
