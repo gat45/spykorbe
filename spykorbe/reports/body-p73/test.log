@@ -1,0 +1,17 @@
+test_bad_metadata (spykorbe.tests.test_qualify.TestQualify.test_bad_metadata) ... ok
+test_cli_writes_manifest_only_if_eligible (spykorbe.tests.test_qualify.TestQualify.test_cli_writes_manifest_only_if_eligible) ... ok
+test_dataset_and_pilot_exclusion (spykorbe.tests.test_qualify.TestQualify.test_dataset_and_pilot_exclusion) ... ok
+test_exact_windows_and_refusal (spykorbe.tests.test_qualify.TestQualify.test_exact_windows_and_refusal) ... ok
+test_gap_and_missing (spykorbe.tests.test_qualify.TestQualify.test_gap_and_missing) ... ok
+test_hidden_failure (spykorbe.tests.test_qualify.TestQualify.test_hidden_failure) ... ok
+test_horizon_jitter (spykorbe.tests.test_qualify.TestQualify.test_horizon_jitter) ... ok
+test_json_strict (spykorbe.tests.test_qualify.TestQualify.test_json_strict) ... ok
+test_mismatch_and_truncation (spykorbe.tests.test_qualify.TestQualify.test_mismatch_and_truncation) ... ok
+test_overlap_and_path (spykorbe.tests.test_qualify.TestQualify.test_overlap_and_path) ... ok
+test_pilot_only (spykorbe.tests.test_qualify.TestQualify.test_pilot_only) ... ok
+test_quality_failures (spykorbe.tests.test_qualify.TestQualify.test_quality_failures) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.210s
+
+OK

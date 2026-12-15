@@ -1,0 +1,32 @@
+{
+  "kind": "synthetic",
+  "pilot": {
+    "attempts": 30,
+    "eligible_windows": 8,
+    "eligible": true
+  },
+  "dataset": {
+    "sessions": 7,
+    "attempts": 750,
+    "eligible": true,
+    "windows_by_split": {
+      "train": 196,
+      "validation": 196,
+      "test": 196
+    },
+    "gate_refusals": 250
+  },
+  "negative": {
+    "segment_lengths": [
+      50,
+      39,
+      29
+    ],
+    "windows": 52,
+    "issues": [
+      "fewer_than_60_forecast_windows"
+    ]
+  },
+  "physical_identity_verified": false,
+  "actions": false
+}

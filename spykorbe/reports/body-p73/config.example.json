@@ -1,0 +1,12 @@
+{
+  "kind": "observed_unverified",
+  "cadence_ms": 10000,
+  "tolerance_ms": 2000,
+  "memory_scale_mib": 16384,
+  "pilot": {"file": "pilot.jsonl", "attempts": 30},
+  "splits": {
+    "train": [{"file": "train1.jsonl", "attempts": 120}, {"file": "train2.jsonl", "attempts": 120}],
+    "validation": [{"file": "validation1.jsonl", "attempts": 120}, {"file": "validation2.jsonl", "attempts": 120}],
+    "test": [{"file": "test1.jsonl", "attempts": 120}, {"file": "test2.jsonl", "attempts": 120}]
+  }
+}

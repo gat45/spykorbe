@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "task_id": "spykorbe-p73",
+  "scope_id": "capture-qualification-v1",
+  "base_commit": "23e666559818feb4203132fc3bc9a73838b9c37d",
+  "requirements": [
+    {
+      "id": "R1",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E5"
+      ],
+      "note": "Base read; post-publication tree preservation pending."
+    },
+    {
+      "id": "R2",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "note": "Offline qualification and pilot/split tests pass on synthetic fixtures."
+    },
+    {
+      "id": "R3",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "note": "Twelve local tests pass; remote publication pending; historical tests not rerun."
+    },
+    {
+      "id": "R4",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E5",
+        "E6"
+      ],
+      "note": "ADB absent; no physical capture or Nexus export."
+    },
+    {
+      "id": "R5",
+      "status": "OPEN",
+      "evidence_ids": [],
+      "note": "Private archive pending."
+    }
+  ],
+  "claims": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "path": "spykorbe/body/qualify.py",
+      "sha256": "5d74ea6ecc8b125d6ae035ef9244d089b594161186dd130cc3a46f9d4ca22516"
+    },
+    {
+      "id": "E2",
+      "path": "spykorbe/tests/test_qualify.py",
+      "sha256": "bf5cb4fba949928e83c7acd563cc809e81db2899c1fa3b29737f8b179f809050"
+    },
+    {
+      "id": "E3",
+      "path": "spykorbe/reports/body-p73/test.log",
+      "sha256": "101d99874e84c3216a1ea4f16a93126388511d8776b1fb4a792f3f893df6f1ca"
+    },
+    {
+      "id": "E4",
+      "path": "spykorbe/reports/body-p73/demo-summary.json",
+      "sha256": "3c3177d41587e09c2dc30e6c3df3596e39f66bf527be77d8a3b6416ab6747d81"
+    },
+    {
+      "id": "E5",
+      "path": "spykorbe/reports/body-p73/source-check.json",
+      "sha256": "280a86b51fa559ef33d7aacc634c771b1e8865346139061ea7863549ce58d89f"
+    },
+    {
+      "id": "E6",
+      "path": "spykorbe/reports/body-p73/README.md",
+      "sha256": "dc17d729522b0cdcdf1b50750af133296f0b1649b2cc1297b2f91a6aaf5bdfdc"
+    },
+    {
+      "id": "E7",
+      "path": "spykorbe/reports/body-p73/config.example.json",
+      "sha256": "41eda57c30af093e61e9733be6031032afde3473b588ce38a140102bbd6474f9"
+    }
+  ],
+  "steps": [
+    {
+      "id": "inspect",
+      "input_state": "unknown base",
+      "output_state": "base pinned",
+      "expected_change": "inspect",
+      "affected_requirement_ids": [
+        "R1",
+        "R4"
+      ],
+      "check_evidence_ids": [
+        "E5"
+      ],
+      "remaining_issue_ids": [
+        "R1",
+        "R3",
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "build",
+      "input_state": "no quality gate",
+      "output_state": "qualification written",
+      "expected_change": "build",
+      "affected_requirement_ids": [
+        "R2"
+      ],
+      "check_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "remaining_issue_ids": [
+        "R1",
+        "R3",
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "test",
+      "input_state": "new code untested",
+      "output_state": "12 tests passed",
+      "expected_change": "test",
+      "affected_requirement_ids": [
+        "R2",
+        "R3"
+      ],
+      "check_evidence_ids": [
+        "E3",
+        "E4"
+      ],
+      "remaining_issue_ids": [
+        "R1",
+        "R3",
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "publish",
+      "input_state": "pending",
+      "output_state": "pending",
+      "expected_change": "publish",
+      "affected_requirement_ids": [
+        "R1",
+        "R3"
+      ],
+      "check_evidence_ids": [],
+      "remaining_issue_ids": [
+        "R1",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "stop_note": "Not yet executed."
+    },
+    {
+      "id": "archive",
+      "input_state": "pending",
+      "output_state": "pending",
+      "expected_change": "archive",
+      "affected_requirement_ids": [
+        "R5"
+      ],
+      "check_evidence_ids": [],
+      "remaining_issue_ids": [
+        "R1",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "stop_note": "Not yet executed."
+    }
+  ]
+}
