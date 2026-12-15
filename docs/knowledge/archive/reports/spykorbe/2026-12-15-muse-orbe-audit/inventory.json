@@ -1,0 +1,1010 @@
+{
+  "subject": "gat45/spykorbe",
+  "subject_commit": "477ce97e44fcb7d2e8713095aadd5d2224707c16",
+  "upstream": "facebookincubator/muse-gadget-sdk",
+  "upstream_commit": "5e011153dca517d7f75ac530ab868f083f38880d",
+  "counts": {
+    "Licence / provenance": 10,
+    "Architecture / construction": 5,
+    "Rendu avatar": 9,
+    "Dépendance / BSP": 6,
+    "Interface native": 4,
+    "Capteurs": 1,
+    "WASM": 6,
+    "Transport": 3,
+    "Robustesse / identité": 4,
+    "Audio / IA embarquée": 3,
+    "Portabilité matérielle": 25,
+    "Cible prioritaire": 2,
+    "Affichage déporté": 4,
+    "Énergie": 8,
+    "Intégration produit": 4,
+    "Audio": 1,
+    "Validation": 3
+  },
+  "total": 98,
+  "matched": 98,
+  "truncated": false,
+  "documents": [
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1622,
+      "blob": "a479d145c1c58a7ae0ca6caf5ecb29315a481733",
+      "upstream_blob": "a479d145c1c58a7ae0ca6caf5ecb29315a481733",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11326,
+      "blob": "6c05926afc1216986393c614043eeed397311cd7",
+      "upstream_blob": "6c05926afc1216986393c614043eeed397311cd7",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "README.md",
+      "bytes": 20131,
+      "blob": "409897964b28539b61d6d2a967729483ef589c10",
+      "upstream_blob": "409897964b28539b61d6d2a967729483ef589c10",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Architecture / construction",
+      "action": "Contrat de build, profils et limites du SDK ; relire le profil de carte choisi."
+    },
+    {
+      "path": "avatar_pixel/README.md",
+      "bytes": 10121,
+      "blob": "4c1f815c11d19538f9172723c74f847634277098",
+      "upstream_blob": "4c1f815c11d19538f9172723c74f847634277098",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "esp32/AGENTS.md",
+      "bytes": 269064,
+      "blob": "676ad274f729b782ce7c2dd16814dff0b823e65a",
+      "upstream_blob": "676ad274f729b782ce7c2dd16814dff0b823e65a",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Architecture / construction",
+      "action": "Contrat de build, profils et limites du SDK ; relire le profil de carte choisi."
+    },
+    {
+      "path": "esp32/README.md",
+      "bytes": 54747,
+      "blob": "1e1cd3b198bc691eac6c63287975be12b994c942",
+      "upstream_blob": "1e1cd3b198bc691eac6c63287975be12b994c942",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Architecture / construction",
+      "action": "Contrat de build, profils et limites du SDK ; relire le profil de carte choisi."
+    },
+    {
+      "path": "esp32/components/esp_lcd_gc9107/CHANGELOG.md",
+      "bytes": 179,
+      "blob": "c6d006046307596ac22f4ecb778f89bd82cbc5a7",
+      "upstream_blob": "c6d006046307596ac22f4ecb778f89bd82cbc5a7",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Dépendance / BSP",
+      "action": "Conserver le pilote et les ressources utiles ; ne pas charger de composant superflu."
+    },
+    {
+      "path": "esp32/components/esp_lcd_gc9107/README.md",
+      "bytes": 3632,
+      "blob": "a1d3ddf6dad9dfc76a3c1b51ae0bbd97460c08a0",
+      "upstream_blob": "a1d3ddf6dad9dfc76a3c1b51ae0bbd97460c08a0",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Dépendance / BSP",
+      "action": "Conserver le pilote et les ressources utiles ; ne pas charger de composant superflu."
+    },
+    {
+      "path": "esp32/components/esp_lcd_gc9107/license.txt",
+      "bytes": 11358,
+      "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "upstream_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "esp32/components/minimp3/LICENSE",
+      "bytes": 6556,
+      "blob": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+      "upstream_blob": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "esp32/components/minimp3/README.md",
+      "bytes": 1554,
+      "blob": "20bd570a6ed3fcbbb6a4e94e25297eb44abb5eb3",
+      "upstream_blob": "20bd570a6ed3fcbbb6a4e94e25297eb44abb5eb3",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Dépendance / BSP",
+      "action": "Conserver le pilote et les ressources utiles ; ne pas charger de composant superflu."
+    },
+    {
+      "path": "esp32/components/muse/C6_OPTIMIZATION.md",
+      "bytes": 8349,
+      "blob": "cba5cda18e123355b5668de5ed78cd54e92809dd",
+      "upstream_blob": "cba5cda18e123355b5668de5ed78cd54e92809dd",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Interface native",
+      "action": "Conserver les modes, l'ergonomie et la propriété des couches ; tester le coût des pixels."
+    },
+    {
+      "path": "esp32/components/muse/boards/bmi270_device.md",
+      "bytes": 6621,
+      "blob": "6d11b1e465f39a2327fb03f5a76720356234886e",
+      "upstream_blob": "6d11b1e465f39a2327fb03f5a76720356234886e",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Capteurs",
+      "action": "Modèle de registre et de partage du bus ; réutiliser seulement sur matériel effectivement compatible."
+    },
+    {
+      "path": "esp32/components/muse/eink/fonts/README.md",
+      "bytes": 1429,
+      "blob": "209f59266a4431d3a790d5d25310178ba77fe989",
+      "upstream_blob": "209f59266a4431d3a790d5d25310178ba77fe989",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Dépendance / BSP",
+      "action": "Conserver le pilote et les ressources utiles ; ne pas charger de composant superflu."
+    },
+    {
+      "path": "esp32/components/muse/fonts/LICENSE-twemoji.txt",
+      "bytes": 18523,
+      "blob": "230507dedabfb19439931305ef498b827a978087",
+      "upstream_blob": "230507dedabfb19439931305ef498b827a978087",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "esp32/components/muse/fonts/README.md",
+      "bytes": 6361,
+      "blob": "16a47c800b73267ecc1e4fd1984a0b603226cb67",
+      "upstream_blob": "16a47c800b73267ecc1e4fd1984a0b603226cb67",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Dépendance / BSP",
+      "action": "Conserver le pilote et les ressources utiles ; ne pas charger de composant superflu."
+    },
+    {
+      "path": "esp32/components/muse_apps/AGENTS.md",
+      "bytes": 18804,
+      "blob": "0c3a30e944578f1e4142231b9d4b988030855a21",
+      "upstream_blob": "0c3a30e944578f1e4142231b9d4b988030855a21",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "WASM",
+      "action": "Voie de prototype séparée ; budget, permissions, cycle de vie et fermeture à conserver."
+    },
+    {
+      "path": "esp32/components/muse_apps/sdk/LVGL.md",
+      "bytes": 10698,
+      "blob": "a64417565feed3ff4f91d1610e85d0161410bead",
+      "upstream_blob": "a64417565feed3ff4f91d1610e85d0161410bead",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "WASM",
+      "action": "Voie de prototype séparée ; budget, permissions, cycle de vie et fermeture à conserver."
+    },
+    {
+      "path": "esp32/components/muse_apps/sdk/MUSE.md",
+      "bytes": 121083,
+      "blob": "ece50bf3195f2b60744f76539927d9be35afa8f2",
+      "upstream_blob": "ece50bf3195f2b60744f76539927d9be35afa8f2",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "WASM",
+      "action": "Voie de prototype séparée ; budget, permissions, cycle de vie et fermeture à conserver."
+    },
+    {
+      "path": "esp32/components/muse_apps/sdk/README.md",
+      "bytes": 11758,
+      "blob": "bf1ef46f8753ad73430d34709ab11f72a5969cb0",
+      "upstream_blob": "bf1ef46f8753ad73430d34709ab11f72a5969cb0",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "WASM",
+      "action": "Voie de prototype séparée ; budget, permissions, cycle de vie et fermeture à conserver."
+    },
+    {
+      "path": "esp32/components/muse_apps/sdk/api/README.md",
+      "bytes": 6363,
+      "blob": "62263df06c70512a27a036ae27dcdc4357c20d25",
+      "upstream_blob": "62263df06c70512a27a036ae27dcdc4357c20d25",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "WASM",
+      "action": "Voie de prototype séparée ; budget, permissions, cycle de vie et fermeture à conserver."
+    },
+    {
+      "path": "esp32/components/muse_apps/sdk/api/REFERENCE.md",
+      "bytes": 51541,
+      "blob": "4d0d6a757e5da2d346e4375033c9d42d41ff220f",
+      "upstream_blob": "4d0d6a757e5da2d346e4375033c9d42d41ff220f",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "WASM",
+      "action": "Voie de prototype séparée ; budget, permissions, cycle de vie et fermeture à conserver."
+    },
+    {
+      "path": "esp32/components/muse_gadget_ble/README.md",
+      "bytes": 123448,
+      "blob": "642534114d89161b501bb85e33a535f30cefc7cc",
+      "upstream_blob": "642534114d89161b501bb85e33a535f30cefc7cc",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Transport",
+      "action": "Préserver le transport et la coexistence ; ne pas mettre les calculs SNN dans la tâche de session."
+    },
+    {
+      "path": "esp32/components/muse_gadget_ble/haptics/VENDORED.md",
+      "bytes": 1671,
+      "blob": "f13044c375dbd56b7fcbe2493f3429dd8708e7e4",
+      "upstream_blob": "f13044c375dbd56b7fcbe2493f3429dd8708e7e4",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "esp32/components/muse_gadget_ble/smp/VENDORED.md",
+      "bytes": 8198,
+      "blob": "3ecb31d7f0231b02c86683b243eb64d382cc62df",
+      "upstream_blob": "3ecb31d7f0231b02c86683b243eb64d382cc62df",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "esp32/components/muse_image_id/README.md",
+      "bytes": 3188,
+      "blob": "f8aa29d684b62be8330dbff6bfc2989bc3597bf7",
+      "upstream_blob": "f8aa29d684b62be8330dbff6bfc2989bc3597bf7",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Robustesse / identité",
+      "action": "Préserver la récupération, l'identité, les garanties existantes et la séparation des données."
+    },
+    {
+      "path": "esp32/components/muse_restart/README.md",
+      "bytes": 5685,
+      "blob": "953fde49e08804f8ec0ccdf0e30108691f9ca8f2",
+      "upstream_blob": "953fde49e08804f8ec0ccdf0e30108691f9ca8f2",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Robustesse / identité",
+      "action": "Préserver la récupération, l'identité, les garanties existantes et la séparation des données."
+    },
+    {
+      "path": "esp32/components/muse_wakeword/README.md",
+      "bytes": 4237,
+      "blob": "ef4ed7298be38113e262fabe42741a9cb7d1c8f0",
+      "upstream_blob": "ef4ed7298be38113e262fabe42741a9cb7d1c8f0",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Audio / IA embarquée",
+      "action": "Conserver le pipeline audio ; étudier le délégué comme option mesurée, non comme accélérateur SNN acquis."
+    },
+    {
+      "path": "esp32/components/muse_wakeword/models/ATTRIBUTION.md",
+      "bytes": 27462,
+      "blob": "39633a47ed45ef42fce8671d40a2c9334c8b6413",
+      "upstream_blob": "39633a47ed45ef42fce8671d40a2c9334c8b6413",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "esp32/components/muse_wakeword/models/README.md",
+      "bytes": 5011,
+      "blob": "d5d7f5ef4ade487df5103db150aab7ccd4b521ef",
+      "upstream_blob": "d5d7f5ef4ade487df5103db150aab7ccd4b521ef",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Audio / IA embarquée",
+      "action": "Conserver le pipeline audio ; étudier le délégué comme option mesurée, non comme accélérateur SNN acquis."
+    },
+    {
+      "path": "esp32/components/secure_random/README.md",
+      "bytes": 3417,
+      "blob": "802d983c5045dcffe02eadfa6f3898f7bad0ffa2",
+      "upstream_blob": "802d983c5045dcffe02eadfa6f3898f7bad0ffa2",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Robustesse / identité",
+      "action": "Préserver la récupération, l'identité, les garanties existantes et la séparation des données."
+    },
+    {
+      "path": "esp32/devices/AGENTS.md",
+      "bytes": 46405,
+      "blob": "f6e2b1a4194c9f7721d15fe34c7339676413fecf",
+      "upstream_blob": "f6e2b1a4194c9f7721d15fe34c7339676413fecf",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Architecture / construction",
+      "action": "Contrat de build, profils et limites du SDK ; relire le profil de carte choisi."
+    },
+    {
+      "path": "esp32/devices/README.md",
+      "bytes": 123120,
+      "blob": "fc92c59337a16810463a45798d1f96f8ed4a1c98",
+      "upstream_blob": "fc92c59337a16810463a45798d1f96f8ed4a1c98",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Architecture / construction",
+      "action": "Contrat de build, profils et limites du SDK ; relire le profil de carte choisi."
+    },
+    {
+      "path": "esp32/devices/atk-dnesp32s3-box.md",
+      "bytes": 3465,
+      "blob": "f5efeb45518ce3c816becdea46edc90326d1234b",
+      "upstream_blob": "f5efeb45518ce3c816becdea46edc90326d1234b",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/atk-dnesp32s3-box2.md",
+      "bytes": 6635,
+      "blob": "7fc6dde5cccbc0cada4a794ff6e5659c106ecfdd",
+      "upstream_blob": "7fc6dde5cccbc0cada4a794ff6e5659c106ecfdd",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/dfrobot-unihiker-k10.md",
+      "bytes": 6063,
+      "blob": "8c6fff46054b0a4c1fef13598a38895717b5a512",
+      "upstream_blob": "8c6fff46054b0a4c1fef13598a38895717b5a512",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/echoear-setup.md",
+      "bytes": 13910,
+      "blob": "45fb46c712ab782b490dfa68726ccdc07f4d14d7",
+      "upstream_blob": "45fb46c712ab782b490dfa68726ccdc07f4d14d7",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/esp32-s3-box-3.md",
+      "bytes": 5430,
+      "blob": "2f55e57e2e00117a76aaf0626e00313876d86361",
+      "upstream_blob": "2f55e57e2e00117a76aaf0626e00313876d86361",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/guides/corematrix.md",
+      "bytes": 1529,
+      "blob": "27a390c9527b993ee77ae2b42951ebb7cca22bd8",
+      "upstream_blob": "27a390c9527b993ee77ae2b42951ebb7cca22bd8",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/guides/esp-vocat-1-2.md",
+      "bytes": 1970,
+      "blob": "7d6b0490e13249e898f5aa211813bf0c90a7673a",
+      "upstream_blob": "7d6b0490e13249e898f5aa211813bf0c90a7673a",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/guides/muse-waveshare-s3-175c.md",
+      "bytes": 2545,
+      "blob": "40b7f485892f25062035dec553e4b167433bc763",
+      "upstream_blob": "40b7f485892f25062035dec553e4b167433bc763",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/guides/muse.md",
+      "bytes": 2620,
+      "blob": "6772db19d11e4aba95683fb302835be5fa1992c5",
+      "upstream_blob": "6772db19d11e4aba95683fb302835be5fa1992c5",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/guides/olighker-esp32-aio-01-epd420-4c-muse.md",
+      "bytes": 1213,
+      "blob": "b53542f16b7990ab1d7e9ea80d44c8e6d238daa8",
+      "upstream_blob": "b53542f16b7990ab1d7e9ea80d44c8e6d238daa8",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/guides/opengnd-sku01.md",
+      "bytes": 1792,
+      "blob": "664bbc6fb12ddf97a50e36fee50fe40563e4a8e2",
+      "upstream_blob": "664bbc6fb12ddf97a50e36fee50fe40563e4a8e2",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/guides/voice.md",
+      "bytes": 2192,
+      "blob": "fc121c0546b3e2acfa5f3e52a6dfe5fbe37e4219",
+      "upstream_blob": "fc121c0546b3e2acfa5f3e52a6dfe5fbe37e4219",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/guides/wxm-wg1200.md",
+      "bytes": 2461,
+      "blob": "5198b4e62c9bb70bd703e41d06caa49a42dc9824",
+      "upstream_blob": "5198b4e62c9bb70bd703e41d06caa49a42dc9824",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/m5stack-corematrix.md",
+      "bytes": 2845,
+      "blob": "31b94d202f8367d24cde61bf6c9339b9aa4dd0ac",
+      "upstream_blob": "31b94d202f8367d24cde61bf6c9339b9aa4dd0ac",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/m5stack-stackchan.md",
+      "bytes": 6765,
+      "blob": "b0d452fa780ecc3b0214ca1fcc697bd8f0fcb742",
+      "upstream_blob": "b0d452fa780ecc3b0214ca1fcc697bd8f0fcb742",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/olighker-esp32-aio-01-epd420-4c-muse.md",
+      "bytes": 2362,
+      "blob": "e0dab2b7548ad0c81c57db9e5ff5e5e38487d7e5",
+      "upstream_blob": "e0dab2b7548ad0c81c57db9e5ff5e5e38487d7e5",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/seeed-respeaker-lite.md",
+      "bytes": 3397,
+      "blob": "ee7be726971569215384bd124482ae3c77645756",
+      "upstream_blob": "ee7be726971569215384bd124482ae3c77645756",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/seeed-respeaker-xvf3800.md",
+      "bytes": 6502,
+      "blob": "940da5d41e63650d35249af9ad197b10f314c4f1",
+      "upstream_blob": "940da5d41e63650d35249af9ad197b10f314c4f1",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/seeed-wio-tracker-l2.md",
+      "bytes": 5245,
+      "blob": "04fd2c1a3b4f0213f742d4863c61b55d17cf2387",
+      "upstream_blob": "04fd2c1a3b4f0213f742d4863c61b55d17cf2387",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/seeed-xiao-s3-147.md",
+      "bytes": 4664,
+      "blob": "147749d65df25683ce70645018a8390cf5a3ddaa",
+      "upstream_blob": "147749d65df25683ce70645018a8390cf5a3ddaa",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/spotpear-esp32-ai-128.md",
+      "bytes": 4802,
+      "blob": "cb0b32e4212e2bcf35df0b71e40066b9f917f876",
+      "upstream_blob": "cb0b32e4212e2bcf35df0b71e40066b9f917f876",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/viewe-smartring-plus.md",
+      "bytes": 5896,
+      "blob": "c15036e8ffda59f54f0b277edd715fed22bafc7e",
+      "upstream_blob": "c15036e8ffda59f54f0b277edd715fed22bafc7e",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/waveshare-p4-lcd35.md",
+      "bytes": 3218,
+      "blob": "bcc8e5762e157e2cb57ebbab5d8a8c6c553067f8",
+      "upstream_blob": "bcc8e5762e157e2cb57ebbab5d8a8c6c553067f8",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Cible prioritaire",
+      "action": "Utiliser le BSP, l'overlay et le protocole de qualification de cette carte ; ne pas supposer les capteurs non exposés."
+    },
+    {
+      "path": "esp32/devices/waveshare-s3-185b.md",
+      "bytes": 5635,
+      "blob": "52fd7bcf7b4641256f13ef2018f7bbf0f21245ba",
+      "upstream_blob": "52fd7bcf7b4641256f13ef2018f7bbf0f21245ba",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/waveshare-s3-206.md",
+      "bytes": 6742,
+      "blob": "2036943bd2725cdf6061dac6e8e73968c7323ea8",
+      "upstream_blob": "2036943bd2725cdf6061dac6e8e73968c7323ea8",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Cible prioritaire",
+      "action": "Utiliser le BSP, l'overlay et le protocole de qualification de cette carte ; ne pas supposer les capteurs non exposés."
+    },
+    {
+      "path": "esp32/devices/waveshare-s3-216.md",
+      "bytes": 6420,
+      "blob": "c617c6884d88f8e95a76b5f93d30b94f495a9a35",
+      "upstream_blob": "c617c6884d88f8e95a76b5f93d30b94f495a9a35",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/devices/wxm-wg1200.md",
+      "bytes": 18125,
+      "blob": "b623a28de56867d9106adb5493212b763af6711c",
+      "upstream_blob": "b623a28de56867d9106adb5493212b763af6711c",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Portabilité matérielle",
+      "action": "Comparer pilotes, mémoire et périphériques ; aucun résultat GENESIS transférable sans mesure."
+    },
+    {
+      "path": "esp32/docs/appearance.md",
+      "bytes": 2846,
+      "blob": "861eb044a769ec82c676d283c0be893ff9ee315c",
+      "upstream_blob": "861eb044a769ec82c676d283c0be893ff9ee315c",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Interface native",
+      "action": "Conserver les modes, l'ergonomie et la propriété des couches ; tester le coût des pixels."
+    },
+    {
+      "path": "esp32/docs/avatar-background.md",
+      "bytes": 5258,
+      "blob": "34ec92afeaf1858db5b0e8fbe2de9ce5156ad459",
+      "upstream_blob": "34ec92afeaf1858db5b0e8fbe2de9ce5156ad459",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "esp32/docs/avatar-rendering.md",
+      "bytes": 6471,
+      "blob": "74c769a5e0d0f7f6fb00ef9ef3ab78aecd15b6dc",
+      "upstream_blob": "74c769a5e0d0f7f6fb00ef9ef3ab78aecd15b6dc",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "esp32/docs/avatar-sources.md",
+      "bytes": 31991,
+      "blob": "75b37ae991c9749758badb743f1b7167db0b0409",
+      "upstream_blob": "75b37ae991c9749758badb743f1b7167db0b0409",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "esp32/docs/avatar-validation-s3-206.md",
+      "bytes": 6394,
+      "blob": "5f592e1c0a783692019143edef8c429a879e662a",
+      "upstream_blob": "5f592e1c0a783692019143edef8c429a879e662a",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "esp32/docs/executorch.md",
+      "bytes": 4896,
+      "blob": "7c28a2d535664a3e580cac8d0f7bcadd6d3ca44b",
+      "upstream_blob": "7c28a2d535664a3e580cac8d0f7bcadd6d3ca44b",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Audio / IA embarquée",
+      "action": "Conserver le pipeline audio ; étudier le délégué comme option mesurée, non comme accélérateur SNN acquis."
+    },
+    {
+      "path": "esp32/docs/home-link-network.md",
+      "bytes": 12721,
+      "blob": "9ef2100e0d09f1601c925d3dba5b2ab9396ee521",
+      "upstream_blob": "9ef2100e0d09f1601c925d3dba5b2ab9396ee521",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Transport",
+      "action": "Préserver le transport et la coexistence ; ne pas mettre les calculs SNN dans la tâche de session."
+    },
+    {
+      "path": "esp32/docs/mirror.md",
+      "bytes": 9151,
+      "blob": "4c58b681510d13ede85d7e21be61bd6cb666ef36",
+      "upstream_blob": "4c58b681510d13ede85d7e21be61bd6cb666ef36",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Affichage déporté",
+      "action": "Banc et secours visuel, pas preuve d'autonomie locale."
+    },
+    {
+      "path": "esp32/docs/pixel-avatars.md",
+      "bytes": 8328,
+      "blob": "212f5160188d7894a53ccd070a604da3159a6377",
+      "upstream_blob": "212f5160188d7894a53ccd070a604da3159a6377",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "esp32/docs/power/README.md",
+      "bytes": 17343,
+      "blob": "ff4ee127be355f676f6534cbea0d5ee72d5a8fed",
+      "upstream_blob": "ff4ee127be355f676f6534cbea0d5ee72d5a8fed",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Énergie",
+      "action": "Réutiliser la méthode de mesure par état, sans généraliser les chiffres d'une carte à une autre."
+    },
+    {
+      "path": "esp32/docs/power/km003c.md",
+      "bytes": 14992,
+      "blob": "e6efe9c0a56175d66c94b6d12a1ed1531e9cf114",
+      "upstream_blob": "e6efe9c0a56175d66c94b6d12a1ed1531e9cf114",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Énergie",
+      "action": "Réutiliser la méthode de mesure par état, sans généraliser les chiffres d'une carte à une autre."
+    },
+    {
+      "path": "esp32/docs/power/ppk2.md",
+      "bytes": 17735,
+      "blob": "2155de79c811a106aeb8f954f6e83866f79cd7e0",
+      "upstream_blob": "2155de79c811a106aeb8f954f6e83866f79cd7e0",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Énergie",
+      "action": "Réutiliser la méthode de mesure par état, sans généraliser les chiffres d'une carte à une autre."
+    },
+    {
+      "path": "esp32/docs/power/reterminal-e1002-wifi.md",
+      "bytes": 3038,
+      "blob": "a12073c15e2ce9c840216312860856b01a6aa9a0",
+      "upstream_blob": "a12073c15e2ce9c840216312860856b01a6aa9a0",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Énergie",
+      "action": "Réutiliser la méthode de mesure par état, sans généraliser les chiffres d'une carte à une autre."
+    },
+    {
+      "path": "esp32/docs/power/sensecap-watcher-findings.md",
+      "bytes": 12064,
+      "blob": "b8999a0b04564f9bcbb51f01ec747e3a9f2de0a2",
+      "upstream_blob": "b8999a0b04564f9bcbb51f01ec747e3a9f2de0a2",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Énergie",
+      "action": "Réutiliser la méthode de mesure par état, sans généraliser les chiffres d'une carte à une autre."
+    },
+    {
+      "path": "esp32/docs/power/sensecap-watcher-sleep-findings.md",
+      "bytes": 8841,
+      "blob": "08f0a6e15ff6c2433c5cb277969f0248a010f069",
+      "upstream_blob": "08f0a6e15ff6c2433c5cb277969f0248a010f069",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Énergie",
+      "action": "Réutiliser la méthode de mesure par état, sans généraliser les chiffres d'une carte à une autre."
+    },
+    {
+      "path": "esp32/docs/power/sensecap-watcher.md",
+      "bytes": 34034,
+      "blob": "2cd5daf57bee7e85d8e1cb9251aec6ff6a6aa235",
+      "upstream_blob": "2cd5daf57bee7e85d8e1cb9251aec6ff6a6aa235",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Énergie",
+      "action": "Réutiliser la méthode de mesure par état, sans généraliser les chiffres d'une carte à une autre."
+    },
+    {
+      "path": "esp32/docs/power/usb5v-findings.md",
+      "bytes": 13755,
+      "blob": "bf7acba2281231900800ce9735b1803bc00ed766",
+      "upstream_blob": "bf7acba2281231900800ce9735b1803bc00ed766",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Énergie",
+      "action": "Réutiliser la méthode de mesure par état, sans généraliser les chiffres d'une carte à une autre."
+    },
+    {
+      "path": "esp32/docs/product-integration.md",
+      "bytes": 12804,
+      "blob": "12087094e8d979c0e99670b658653433b83e397d",
+      "upstream_blob": "12087094e8d979c0e99670b658653433b83e397d",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Intégration produit",
+      "action": "Exposer les capacités et commandes documentées, sans modifier l'appairage ni les règles de consentement."
+    },
+    {
+      "path": "esp32/docs/reply-option-selection.md",
+      "bytes": 8002,
+      "blob": "0d0ef8ea9cb58d66b1e7c76cc56c7564307671fe",
+      "upstream_blob": "0d0ef8ea9cb58d66b1e7c76cc56c7564307671fe",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Interface native",
+      "action": "Conserver les modes, l'ergonomie et la propriété des couches ; tester le coût des pixels."
+    },
+    {
+      "path": "esp32/docs/software-aec.md",
+      "bytes": 4157,
+      "blob": "88de2ec4cd69162bf312a6f5639ad495bb0c360f",
+      "upstream_blob": "88de2ec4cd69162bf312a6f5639ad495bb0c360f",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Audio",
+      "action": "Conserver l'AEC et le repli half-duplex ; mesurer les interruptions et la marge DMA."
+    },
+    {
+      "path": "esp32/docs/speaking-animations.md",
+      "bytes": 4555,
+      "blob": "840eede3958428a5e7655fe25e4ab32ecf5e73bf",
+      "upstream_blob": "840eede3958428a5e7655fe25e4ab32ecf5e73bf",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Interface native",
+      "action": "Conserver les modes, l'ergonomie et la propriété des couches ; tester le coût des pixels."
+    },
+    {
+      "path": "esp32/licenses/LICENSE-noto-sans-sc.txt",
+      "bytes": 4387,
+      "blob": "79a917be1f4b42e688a75c35f372b83a0f4ba11c",
+      "upstream_blob": "79a917be1f4b42e688a75c35f372b83a0f4ba11c",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "esp32/main/fonts/README.md",
+      "bytes": 1248,
+      "blob": "be11c68064f181c2a7607054bfc62680ad136ec9",
+      "upstream_blob": "be11c68064f181c2a7607054bfc62680ad136ec9",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Dépendance / BSP",
+      "action": "Conserver le pilote et les ressources utiles ; ne pas charger de composant superflu."
+    },
+    {
+      "path": "esp32/main/guide.md",
+      "bytes": 2380,
+      "blob": "38715c10f0fb01a919958cf8b986cfc67ad39035",
+      "upstream_blob": "38715c10f0fb01a919958cf8b986cfc67ad39035",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Intégration produit",
+      "action": "Exposer les capacités et commandes documentées, sans modifier l'appairage ni les règles de consentement."
+    },
+    {
+      "path": "esp32/simulator/README.md",
+      "bytes": 10087,
+      "blob": "ae60ee49dc94553eab8e67e7be6e242bd2c21e34",
+      "upstream_blob": "ae60ee49dc94553eab8e67e7be6e242bd2c21e34",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Validation",
+      "action": "Réutiliser le principe de scénarios déterministes et contrôles négatifs ; tests existants non équivalents à des tests SNN."
+    },
+    {
+      "path": "esp32/simulator/THIRD_PARTY.md",
+      "bytes": 1171,
+      "blob": "fa40be9e26a6f88d7c9709305ac4d133bfb44297",
+      "upstream_blob": "fa40be9e26a6f88d7c9709305ac4d133bfb44297",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Licence / provenance",
+      "action": "Conserver les notices et contrôler les dépendances avant redistribution."
+    },
+    {
+      "path": "esp32/tests/vectors/h264/regress/README.md",
+      "bytes": 2325,
+      "blob": "f9fafd6a48749c8f292a237fc0e66b8c9bb56269",
+      "upstream_blob": "f9fafd6a48749c8f292a237fc0e66b8c9bb56269",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Validation",
+      "action": "Réutiliser le principe de scénarios déterministes et contrôles négatifs ; tests existants non équivalents à des tests SNN."
+    },
+    {
+      "path": "esp32/tools/coexist/README.md",
+      "bytes": 12156,
+      "blob": "2bbec1de62122b27d999bec6320f7f51fb333d25",
+      "upstream_blob": "2bbec1de62122b27d999bec6320f7f51fb333d25",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Transport",
+      "action": "Préserver le transport et la coexistence ; ne pas mettre les calculs SNN dans la tâche de session."
+    },
+    {
+      "path": "esp32/tools/muse/AVATAR_RECIPE.md",
+      "bytes": 9413,
+      "blob": "21efb199aa676bc3012ddcbbc483e14b06c045f1",
+      "upstream_blob": "21efb199aa676bc3012ddcbbc483e14b06c045f1",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "esp32/tools/muse/avatar_prompt.md",
+      "bytes": 8214,
+      "blob": "51b0604d76134f396dbea6fbb5f6e6b4974dbdce",
+      "upstream_blob": "51b0604d76134f396dbea6fbb5f6e6b4974dbdce",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "protocols/DEVICE.md",
+      "bytes": 8288,
+      "blob": "07820869fd462a40ac42081c8593ab611cb5e8f5",
+      "upstream_blob": "07820869fd462a40ac42081c8593ab611cb5e8f5",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Intégration produit",
+      "action": "Exposer les capacités et commandes documentées, sans modifier l'appairage ni les règles de consentement."
+    },
+    {
+      "path": "protocols/ERROR_REPORT.md",
+      "bytes": 5809,
+      "blob": "74f5b6bf6f0d7e932c2d916d3e9bfa953748b0b3",
+      "upstream_blob": "74f5b6bf6f0d7e932c2d916d3e9bfa953748b0b3",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Robustesse / identité",
+      "action": "Préserver la récupération, l'identité, les garanties existantes et la séparation des données."
+    },
+    {
+      "path": "protocols/MIRROR.md",
+      "bytes": 14825,
+      "blob": "c7d4284a545873b73a4dba824d6efc4da9ba1f1a",
+      "upstream_blob": "c7d4284a545873b73a4dba824d6efc4da9ba1f1a",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Affichage déporté",
+      "action": "Banc et secours visuel, pas preuve d'autonomie locale."
+    },
+    {
+      "path": "protocols/PIXEL_AVATAR.md",
+      "bytes": 4738,
+      "blob": "094212c2fdba3aa5c1c3c272dbc7c3910f466fde",
+      "upstream_blob": "094212c2fdba3aa5c1c3c272dbc7c3910f466fde",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Rendu avatar",
+      "action": "Rendu C natif pour Orbe dynamique ; packs statiques et vidéo seulement pour variantes ou secours."
+    },
+    {
+      "path": "protocols/README.md",
+      "bytes": 30717,
+      "blob": "8531fbd387060d2ea9ec14287e734f98aab953fd",
+      "upstream_blob": "8531fbd387060d2ea9ec14287e734f98aab953fd",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Intégration produit",
+      "action": "Exposer les capacités et commandes documentées, sans modifier l'appairage ni les règles de consentement."
+    },
+    {
+      "path": "protocols/UI.md",
+      "bytes": 20548,
+      "blob": "c7febed7ecb8d541069aaaff0c68c83f943f909c",
+      "upstream_blob": "c7febed7ecb8d541069aaaff0c68c83f943f909c",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Affichage déporté",
+      "action": "Banc et secours visuel, pas preuve d'autonomie locale."
+    },
+    {
+      "path": "protocols/VIDEO.md",
+      "bytes": 33521,
+      "blob": "d64bc67a0ca0ba9db2a169a7b3411549cecbbeff",
+      "upstream_blob": "d64bc67a0ca0ba9db2a169a7b3411549cecbbeff",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Affichage déporté",
+      "action": "Banc et secours visuel, pas preuve d'autonomie locale."
+    },
+    {
+      "path": "protocols/test-vectors/README.md",
+      "bytes": 3198,
+      "blob": "248c40ee4dd36cf84cf77f24c9010e6a6775a087",
+      "upstream_blob": "248c40ee4dd36cf84cf77f24c9010e6a6775a087",
+      "match": true,
+      "review": "content retrieved; thematic extraction; focused review for priority sources",
+      "category": "Validation",
+      "action": "Réutiliser le principe de scénarios déterministes et contrôles négatifs ; tests existants non équivalents à des tests SNN."
+    }
+  ]
+}

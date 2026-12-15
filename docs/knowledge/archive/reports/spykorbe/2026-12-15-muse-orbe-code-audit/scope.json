@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "task_id": "muse-orbe-code-audit-20261215",
+  "scope_id": "compatibility-v1",
+  "description": "Audit de compatibilite complet demande, sans modification du firmware",
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Inventaire distant et versions"
+    },
+    {
+      "id": "R2",
+      "description": "Identifier les interfaces ESP32 et les dependances Orbe"
+    },
+    {
+      "id": "R3",
+      "description": "Verifier la semantique numerique et calculer les budgets"
+    },
+    {
+      "id": "R4",
+      "description": "Revue exhaustive des sources pertinentes et dependances transitives"
+    },
+    {
+      "id": "R5",
+      "description": "Compilation ESP-IDF et mesures sur S3 de la combinaison"
+    },
+    {
+      "id": "R6",
+      "description": "Rapport et sauvegarde privee, sans modification des projets"
+    }
+  ],
+  "expected_step_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "task_id": "spykorbe-p7-body",
+  "scope_id": "hexora-passive-v1",
+  "base_commit": "50c01956ad2aa2e297e9a3b3b8d31c8b49a31a2c",
+  "requirements": [
+    {
+      "id": "R1",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E7"
+      ],
+      "note": "Scripts inspected and six signatures checked."
+    },
+    {
+      "id": "R2",
+      "status": "PASS",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E6"
+      ],
+      "note": "Synthetic gate and auxiliary fixtures pass."
+    },
+    {
+      "id": "R3",
+      "status": "PASS",
+      "evidence_ids": [
+        "E3",
+        "E4"
+      ],
+      "note": "Shadow simulation only, not trained."
+    },
+    {
+      "id": "R4",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "note": "Catalog isolation and noncausal classification."
+    },
+    {
+      "id": "R5",
+      "status": "PASS",
+      "evidence_ids": [
+        "E3",
+        "E5"
+      ],
+      "note": "15 groups local; prior files unchanged; legacy local transcriptions."
+    },
+    {
+      "id": "R6",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E5"
+      ],
+      "note": "Public commit read back; private archive pending at this checkpoint."
+    },
+    {
+      "id": "R7",
+      "status": "OPEN",
+      "evidence_ids": [],
+      "note": "No live Android collection or prediction test."
+    }
+  ],
+  "claims": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "path": "spykorbe/reports/body-p7/source-check.json",
+      "sha256": "95c463feb50db8bb2526f241d77a3a1a8f458d65fb9f8981084afa4984a3a529"
+    },
+    {
+      "id": "E2",
+      "path": "spykorbe/body/telemetry.py",
+      "sha256": "32be798d4f2e3bc8812f0638386c4d6ad1ee06893bdfd4ab5e0848dc31c2730f"
+    },
+    {
+      "id": "E3",
+      "path": "spykorbe/reports/body-p7/test.log",
+      "sha256": "e8a5e0ce01b294c67cbdbbb8c4ba42725f84aa75ad2de655a56e6f73ec5f4927"
+    },
+    {
+      "id": "E4",
+      "path": "spykorbe/reports/body-p7/demo.json",
+      "sha256": "68b9b8209e47bdf497200149d9482b47ceab05637357381b7d373582adaef11e"
+    },
+    {
+      "id": "E5",
+      "path": "spykorbe/reports/body-p7/publication-receipt.json",
+      "sha256": "c595c32b8488bc87f5fd66d6ff43ce5974f0759e36e6a07e3deabbbe5f8560c9"
+    },
+    {
+      "id": "E6",
+      "path": "spykorbe/tests/test_body.py",
+      "sha256": "53dd885bfc9acb0729a2c3756d4f2a8cad0debcc033e29ddbbb32787927f4bc4"
+    },
+    {
+      "id": "E7",
+      "path": "spykorbe/reports/body-p7/README.md",
+      "sha256": "019aa7e213934eaa21ae04d95a4c1addf077dadaff16d4d210a304ab0c2d30b9"
+    }
+  ],
+  "steps": [
+    {
+      "id": "inspect",
+      "input_state": "source unknown",
+      "output_state": "source pinned",
+      "expected_change": "Inspect public sources",
+      "affected_requirement_ids": [
+        "R1",
+        "R4"
+      ],
+      "check_evidence_ids": [
+        "E1"
+      ],
+      "remaining_issue_ids": [
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "id": "build",
+      "input_state": "no body adapter",
+      "output_state": "adapter implemented",
+      "expected_change": "Implement passive import and replay",
+      "affected_requirement_ids": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "check_evidence_ids": [
+        "E2",
+        "E6"
+      ],
+      "remaining_issue_ids": [
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "id": "test",
+      "input_state": "untested adapter",
+      "output_state": "15 groups pass",
+      "expected_change": "Check units, gaps, boundaries and regression",
+      "affected_requirement_ids": [
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "check_evidence_ids": [
+        "E3",
+        "E4"
+      ],
+      "remaining_issue_ids": [
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "id": "publish",
+      "input_state": "local changes",
+      "output_state": "remote main verified",
+      "expected_change": "Compare trees and reread blobs",
+      "affected_requirement_ids": [
+        "R5",
+        "R6"
+      ],
+      "check_evidence_ids": [
+        "E5"
+      ],
+      "remaining_issue_ids": [
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "id": "archive",
+      "input_state": "archive pending",
+      "output_state": "archive pending",
+      "expected_change": "Validate checkpoint before private archive",
+      "affected_requirement_ids": [
+        "R6"
+      ],
+      "check_evidence_ids": [],
+      "remaining_issue_ids": [
+        "R6",
+        "R7"
+      ],
+      "stop_note": "Private archive not yet committed."
+    }
+  ]
+}

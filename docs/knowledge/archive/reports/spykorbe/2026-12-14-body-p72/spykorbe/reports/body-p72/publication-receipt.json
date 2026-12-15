@@ -1,0 +1,18 @@
+{
+  "repository": "gat45/spykorbe",
+  "branch": "main",
+  "base_commit": "ae850f427df88a47f9f3bdaedb333d3948e01e78",
+  "published_commit": "3492ae264d4120ea054d79ea76080fd4c1703336",
+  "old_files_preserved": 180,
+  "added_files": 12,
+  "modified_old_files": 0,
+  "reread_blobs": {
+    "spykorbe/body/capture_gate.py": "3b85958263b84562ec6245d96b70535f20092239",
+    "spykorbe/cognition/body_world.py": "961d2a90bd1369c74e8af67a0a6c2ab39a1a61db",
+    "spykorbe/reports/body-p72/summary.json": "5cf9605cb64a2ad62804b9d57aded4b62fa36231",
+    "spykorbe/reports/body-p72/test.log": "cff9f7d706c826c48b2b03dcb28229b1b87c19b1",
+    "spykorbe/reports/body-p72/validation.json": "6853638085e8d945e69498cd45a9ec585f53b3ef"
+  },
+  "results_full_sha256": "0ec06c8377933de4242da3f7be3b76903d09346a323d33b6fb2224f1fb8b1c9d",
+  "limits": "No physical Android capture. Full synthetic weights reproducible locally; not included in git."
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "source_commit": "5e011153dca517d7f75ac530ab868f083f38880d",
+  "target": "Waveshare ESP32-S3-Touch-AMOLED-1.8",
+  "method": "Source reads via connector, host C arithmetic excerpt, no firmware build",
+  "source_blobs": {
+    "esp32/devices/sdkconfig.muse-waveshare-s3-18": "32562ce2bfe1db125b41313d0fe6e5fc5a06b584",
+    "esp32/devices/sdkconfig.muse": "3604d8630cd32dd3b0f4bf445eaa4cf90b824ff1",
+    "esp32/sdkconfig.defaults": "7fd56f5ce8e4621cd1186c2fabf92a1fafdfd660",
+    "esp32/components/muse/boards/board_waveshare_s3_18.c": "69c056937453446b423e3f7d53fe3dffe32bac55",
+    "esp32/components/muse/boards/muse_lcd_bands.c": "c0306c6d9f47629c1a5a65ed79602433d5ad4176",
+    "esp32/components/muse/muse_audio_dma.c": "6a071edd4528cc45f439d25da401ed5dce702a7a",
+    "esp32/components/muse/muse_audio_dma.h": "9fd1484b659d17c7340371000c821ec07ebb5a03",
+    "esp32/components/muse/muse_audio.c": "5f3e699435d1fa8499c6870d766a72b661040aca",
+    "esp32/components/muse/muse_mem.h": "6b39dd3043797e28a5dea547c1f2dcefa923c6b2",
+    "esp32/components/muse/linker.lf": "fe5779e251b1d4bb3ded9fcede7706412e7021ec",
+    "esp32/components/muse_restart/include/muse_stack.h": "424d3410ea2db4c0aa1e226382cb48281c66ab43",
+    "esp32/docs/avatar-validation-s3-206.md": "5f592e1c0a783692019143edef8c429a879e662a",
+    "esp32/devices/sdkconfig.muse-waveshare-s3-206": "b3fa065ed588c7335c8c920698d03b516b2ff058",
+    "esp32/main/main.c": "6f337d5dbaa4d72c99ad5da2329d155db990f29b",
+    "esp32/components/muse_restart/muse_heapwatch.c": "37a03c44f17b758766fbe2ceea8b8e6386a0e7b2"
+  },
+  "local_sha256": {
+    "dma_budget_check.c": "cfd534ec3a0bff9f15512ede558619295b3f0e5e16148e62cc18450e0be8c25a",
+    "budget.json": "003d7d99db38738f4f6683cdba6640eaea1ea3e68a971e9de04928b57e8f6af0",
+    "scope.json": "4a3f73a84e4e3900566e0094e5dc38311fc896ac275674605036ac88017adcbc",
+    "observations.txt": "794ebcf437d0951ab709b3a87c97c00b975386a10d2b0b6f9e4baee6b1dcf1cf",
+    "plan.txt": "8df566cb3f82677d89757090958fedd76529f685413c8f1142e380d727f515e1",
+    "manifest.json": "450113f69459e2b6e448ee8dcdce203e5f96548d48ee694fa1bb6909711c3ff6",
+    "validation.json": "fbeacc3d8be1e064d5a58b204d91eeab69f33609bc1374e549d746e32a96bd57"
+  },
+  "validator": {
+    "status": "STRUCTURAL_CHECK_PASSED",
+    "mode": "archive",
+    "errors": [],
+    "artifact_ids_checked": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required_unresolved_ids": [
+      "R5"
+    ],
+    "optional_unresolved_ids": [
+      "R4"
+    ],
+    "unverified_claim_ids": [
+      "C2"
+    ],
+    "semantic_truth_verified": null,
+    "source_independence_verified": null
+  },
+  "limits": "budget.json exact host stdout. Other local source/manifest files referenced by hashes and supplied separately, not claimed committed. No target heap or complete build, no firmware changes."
+}

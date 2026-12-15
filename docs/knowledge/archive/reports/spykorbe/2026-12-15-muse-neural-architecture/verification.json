@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-15",
+  "source_commits": {
+    "muse": "5e011153dca517d7f75ac530ab868f083f38880d",
+    "spykorbe": "477ce97e44fcb7d2e8713095aadd5d2224707c16",
+    "esp_idf": "v5.5"
+  },
+  "source_blobs": [
+    [
+      "Muse",
+      "esp32/components/capabilities_registry/include/capabilities_registry.h",
+      "f4ab88e37f7e37e9f7b7ee952d87a0af819679b1"
+    ],
+    [
+      "Muse",
+      "esp32/components/capabilities_registry/capabilities_registry.c",
+      "246157636e05b450e7d5cdc327a415423702929f"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse/board_capabilities.c",
+      "539cc30902bb5581b19e2a52fa08aeba5659cf13"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse/muse_board.h",
+      "db1926c7c893053104f05825e149552a135adc96"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse/muse_state.h",
+      "b788c6530bf226c05ec6d5dbb7fcd3ff0801bdbe"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse/muse_input.c",
+      "b25baa5f0c00672219dd999948a55b40d28c7c86"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse/boards/board_waveshare_s3_175c.c",
+      "5219b5808f7b7e60a4ebb49dc626b0c49cca9d61"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse/boards/qmi8658_motion.c",
+      "11b61fbca61afb4b912fd4967b079270ab074a41"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse/boards/board_waveshare_s3_206.c",
+      "5cefccee733880b042a1f08d5448beff157a8398"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse/boards/board_waveshare_p4_lcd35.c",
+      "76d0dd4f61ab773faaa33defa15b99a6e226efdf"
+    ],
+    [
+      "Muse",
+      "esp32/components/muse_wakeword/README.md",
+      "ef4ed7298be38113e262fabe42741a9cb7d1c8f0"
+    ],
+    [
+      "SPYKORBE",
+      "spykorbe/core/engine.py",
+      "f13b0f3d3956fff23f157f94712f9b7f99f541a2"
+    ],
+    [
+      "SPYKORBE",
+      "spykorbe/core/neurons.py",
+      "9d21634105fcba0c68390f492076a0f9c76e1e76"
+    ],
+    [
+      "SPYKORBE",
+      "spykorbe/cognition/body_world.py",
+      "961d2a90bd1369c74e8af67a0a6c2ab39a1a61db"
+    ],
+    [
+      "SPYKORBE",
+      "src/prediction/world-v2.js.in",
+      "4eaa7cab1a259bc8523b5eeb361dc8ceb5f900f6"
+    ],
+    [
+      "SPYKORBE",
+      "spykorbe/reports/body-p73/README.md",
+      "faffe356aa573a58265cc1fabd413fe5d08cb034"
+    ],
+    [
+      "SPYKORBE",
+      "versions/genesis-adaptive-20261214/adaptive-runtime.js",
+      "1f5b15e69834e4900416aa18ab164fcd8e91ec2f"
+    ],
+    [
+      "espressif/esp-idf",
+      "docs/en/api-reference/system/sleep_modes.rst",
+      "70f43d8b4161feb169312265421e71e130c71e35"
+    ],
+    [
+      "espressif/esp-idf",
+      "docs/en/api-reference/system/ulp-risc-v.rst",
+      "230e628b2b7201f33ad7014c6f810b6c0cf60e33"
+    ],
+    [
+      "espressif/esp-idf",
+      "components/ulp/Kconfig",
+      "f4728ad83509aaba35a243c8c05bbeae5cafe990"
+    ],
+    [
+      "IGITUGraz/LSNN-official",
+      "README.md",
+      "d07939f71e7a63b4aee4d0fab164f1b3c3d3b808"
+    ],
+    [
+      "IGITUGraz/eligibility_propagation",
+      "README.md",
+      "88549a7b0d07f84454a6172daf84248389390102"
+    ],
+    [
+      "norse/norse",
+      "README.md",
+      "caeebba1db6a8a48348817e37abf37271b359ab5"
+    ],
+    [
+      "reservoirpy/reservoirpy",
+      "README.md",
+      "46c7fc7dad1178f1fe2f045967a2e10fbd71fbf5"
+    ]
+  ],
+  "local_git_blobs": {
+    "scope.json": "7f28240a14b96cff494644f674d890f54f80fb0b",
+    "source_notes.json": "5d990da151b56d42bc992b92b41c0e7dbdda6df7",
+    "design.md": "31fc4a8e2f8d5e6f6b0ef4b3d689da60c06b70b7",
+    "relay_check.py": "4b8994a1238c69f3bbbc49d1ae1bf91de3df7961",
+    "relay_results.json": "389f072a1dd8ac2ac94c337a9083bf0f0787ee9a",
+    "two_snn_check.py": "a93970a53ccbce7a5b4191341216aee5b26154a2",
+    "two_snn_results.json": "41bac96876b5ac4ea1cde4f7bf531eece3163c28",
+    "manifest.json": "9509659f45619cea5954addaa1d7061d2c8fd7fc",
+    "validation.json": "55e2d6e33b60bd447cd186c6b7c9e8a22ac6f2ef"
+  },
+  "local_bundle": {
+    "name": "preuves.zip",
+    "bytes": 11358,
+    "sha256": "9cbb6066034309aa022938e368a09d910ec1a4de4c09ba69112909c4c4c25adf",
+    "git_blob": "a4d581a0b38ea4244155ccf8608046c9151e386d",
+    "included_in_git": false
+  },
+  "local_validator": {
+    "status": "STRUCTURAL_CHECK_PASSED",
+    "mode": "archive",
+    "errors": [],
+    "artifact_ids_checked": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "required_unresolved_ids": [
+      "R6"
+    ],
+    "optional_unresolved_ids": [
+      "R7"
+    ],
+    "unverified_claim_ids": [
+      "C3"
+    ],
+    "semantic_truth_verified": null,
+    "source_independence_verified": null
+  },
+  "limitations": "Targeted source review, no exhaustive literature survey; web search schema rejected. Scope file recorded before tests after initial reads. Scripts and results exact copies; report and verification are new summary. No firmware changes or target hardware tests. No proof of energy or cognitive gain."
+}

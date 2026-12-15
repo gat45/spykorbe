@@ -1,0 +1,13 @@
+{
+  "scope": "toy recurrent LIF networks on host, not GENESIS or firmware",
+  "source_neurons": 100,
+  "destination_neurons": 8,
+  "ticks": 240,
+  "seed": 42,
+  "source_spikes": 3388,
+  "destination_spikes": 568,
+  "disconnected_destination_spikes": 0,
+  "direct_vs_relay_identical_states": true,
+  "one_tick_delay": true,
+  "queue_drops": 0
+}

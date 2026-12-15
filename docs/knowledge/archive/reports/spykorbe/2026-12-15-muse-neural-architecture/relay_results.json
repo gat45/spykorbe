@@ -1,0 +1,25 @@
+{
+  "scope": "synthetic, no ESP32, no real SNN source executed",
+  "frames": 240,
+  "seed": 42,
+  "frame_bytes": 40,
+  "queue64_bytes_payload": 2560,
+  "bytes_per_s_24Hz": 960,
+  "linked_spikes": 199,
+  "disconnected_spikes": 0,
+  "direct_vs_relay_identical": true,
+  "one_tick_delay": true,
+  "checks": [
+    "overflow_count",
+    "epoch_reject",
+    "duplicate_reject",
+    "gap_count",
+    "padding_bits_reject"
+  ],
+  "models": {
+    "rnn_fp32_bytes": 5280,
+    "gru_fp32_bytes_single_bias": 12576,
+    "linear_history8_fp32_bytes": 30816,
+    "snn_trace_readout_fp32_bytes": 13536
+  }
+}

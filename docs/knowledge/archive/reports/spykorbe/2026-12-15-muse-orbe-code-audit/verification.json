@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-15",
+  "source_commits": {
+    "gat45/spykorbe": "477ce97e44fcb7d2e8713095aadd5d2224707c16",
+    "facebookincubator/muse-gadget-sdk": "5e011153dca517d7f75ac530ab868f083f38880d"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "node": "22.16.0",
+    "cc": "GCC 14.2.0",
+    "target": "host, no ESP-IDF build"
+  },
+  "q10": {
+    "method": "Original Python blob verified locally; separately authored C sparse control; graph reconstructed from source; original JS/GPU not executed.",
+    "reference_blob": "ea62e7e9d44cd1ed730f6e450622f0c3e4269cf3",
+    "sizes": [
+      20,
+      100,
+      200,
+      300,
+      640
+    ],
+    "steps_each": 240,
+    "total_steps": 1200,
+    "mismatching_state_words": 0,
+    "seed": 42,
+    "drive_range": [
+      0,
+      499
+    ],
+    "spikes": [
+      561,
+      2785,
+      5588,
+      8412,
+      17974
+    ],
+    "graph_budgets": [
+      {
+        "n": 20,
+        "e": 49,
+        "bytes": 1098
+      },
+      {
+        "n": 100,
+        "e": 490,
+        "bytes": 6944
+      },
+      {
+        "n": 200,
+        "e": 980,
+        "bytes": 13884
+      },
+      {
+        "n": 300,
+        "e": 1470,
+        "bytes": 20824
+      },
+      {
+        "n": 640,
+        "e": 3136,
+        "bytes": 44420
+      },
+      {
+        "n": 5120,
+        "e": 25088,
+        "bytes": 355332
+      }
+    ],
+    "boundary": {
+      "python_first_state": [
+        0,
+        142,
+        1,
+        560
+      ],
+      "js_sum": 4294967296,
+      "js_spike": 1,
+      "u32_model_sum": 0,
+      "u32_model_spike": 0,
+      "actual_gpu_executed": false
+    }
+  },
+  "mixed": {
+    "method": "Six original Python blobs checked; NumPy float32 sparse arithmetic model against actual FP64 Cortex, not C or ESP32.",
+    "variants": 15,
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "sizes": [
+      100,
+      200,
+      300
+    ],
+    "steps_each": 240,
+    "cases": 135,
+    "steps": 32400,
+    "spike_comparisons": 6480000,
+    "spike_differences": 0,
+    "maximum_absolute_state_error": 0.0000035935182882695926,
+    "fp64_snapshot_roundtrips": 135,
+    "boundary": {
+      "fp64_current": 0.9999999850988388,
+      "fp64_spike": 0,
+      "fp32_current": 1,
+      "fp32_spike": 1
+    }
+  },
+  "local_artifact_sha256": {
+    "observations.json": "44c404d1f0df6600cf7a3d4b23cb3de7dd5ad52ff13c4716cbc154712f077207",
+    "q10_results.json": "6bcee5eada2050b23f9896f8d95074cd3ddba3fc361b77c12cc230156644bdc2",
+    "mixed_results.json": "025ca27e6a133c4fdb7228c71a521f6dffb874c3d8e8aeda6f286863d1a55f06",
+    "scope.json": "5f2471999f596b399a7544e8d7bae0e744cc8610bbc3be7bdc9789913edb0f3a",
+    "manifest.json": "136e4d0b62a9a745fe0d56eaff8c9116fc4dcf3719263f0be3b70e64e2dfcc7d",
+    "validation.json": "79bae14b1b712ce8b054e0c09655c8e905c828c81017bb4c04ae03d7f3c7748f",
+    "q10_audit.c": "ffbfafec07f6e301f5972420195771d6e50a3ce59bbcce75228dd9f65d08876c",
+    "run_q10_audit.py": "7b5b0174093d8ebd4695d9103219254c1945a7d03878726f7ae4d17629e47d64",
+    "run_mixed_audit.py": "71640bd3654777bb2ea568a8c778068ae7a3b69a621370af94de62e8faf1fb0d"
+  },
+  "validator": {
+    "status": "STRUCTURAL_CHECK_PASSED",
+    "mode": "archive",
+    "errors": [],
+    "artifact_ids_checked": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "required_unresolved_ids": [
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "optional_unresolved_ids": [],
+    "unverified_claim_ids": [
+      "C3"
+    ],
+    "semantic_truth_verified": null,
+    "source_independence_verified": null,
+    "note": "Contrôle local relancé avant publication; le manifeste conserve l'état initial. Ce JSON synthétise les résultats, pas un duplicata octet pour octet des artefacts."
+  },
+  "blocks": [
+    "Revue exhaustive et dépendances transitives ouvertes",
+    "DNS clone GitHub indisponible lors des essais",
+    "idf.py absent du PATH",
+    "Pas de carte S3 connectée"
+  ],
+  "firmware_changes": 0,
+  "hardware_tests": 0,
+  "scope_status": "REVISE"
+}

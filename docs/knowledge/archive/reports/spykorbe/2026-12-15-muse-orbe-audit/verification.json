@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-15",
+  "source_commits": {
+    "subject": "477ce97e44fcb7d2e8713095aadd5d2224707c16",
+    "upstream": "5e011153dca517d7f75ac530ab868f083f38880d"
+  },
+  "tree_integrity": {
+    "copies": 98,
+    "matching_blob_ids": 98,
+    "mismatches": 0,
+    "truncated": false
+  },
+  "document_fetch_batches": [
+    12,
+    18,
+    18,
+    18,
+    18,
+    14
+  ],
+  "review": "All 98 retrieved; headings and selected passages inspected; focused rereads of critical sections. No full semantic source audit.",
+  "firmware_changes": 0,
+  "hardware_tests_executed": 0,
+  "local_validation_prepublication": {
+    "status": "STRUCTURAL_CHECK_PASSED",
+    "mode": "archive",
+    "errors": [],
+    "artifact_ids_checked": [
+      "E1"
+    ],
+    "required_unresolved_ids": [
+      "R5"
+    ],
+    "optional_unresolved_ids": [
+      "R6"
+    ],
+    "unverified_claim_ids": [
+      "C4"
+    ],
+    "semantic_truth_verified": null,
+    "source_independence_verified": null
+  },
+  "local_observations_sha256": "7bd4b2ea050ba8dca5da42c90faee82ed73c5b03af93e192c548f309b6de72c2",
+  "note": "Local validator checked a locally generated observations record and prepublication manifest; the archived inventory is a fresh connector comparison, not the same local file."
+}

@@ -1,0 +1,14 @@
+{
+  "project": "gat45/spykorbe",
+  "commit": "ae850f427df88a47f9f3bdaedb333d3948e01e78",
+  "base": "50c01956ad2aa2e297e9a3b3b8d31c8b49a31a2c",
+  "branch": "main",
+  "old_files_preserved": 173,
+  "added_files": 7,
+  "modified_old_files": 0,
+  "reread_blobs": {
+    "spykorbe/body/telemetry.py": "3af5d7d43c75ec47acdbbc052f9f5ff3ec0b7800",
+    "spykorbe/tests/test_body.py": "94364c85e9cc05e19e99c09cf7b2f26d5166f8a0",
+    "spykorbe/reports/body-p7/test.log": "40a0ddf81240d4b9e8f9270e83b8f212a4d1b25a"
+  }
+}

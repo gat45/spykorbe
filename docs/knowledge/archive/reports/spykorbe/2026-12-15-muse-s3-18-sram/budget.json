@@ -1,0 +1,1 @@
+{"scope":"host arithmetic only","i2s_default_bytes":12512,"i2s_default_largest_min":960,"i2s_live_bytes":4400,"i2s_live_largest_min":640,"delta_bytes":8112,"lcd_dma_bytes":11776,"lcd_sender_stack_bytes":4096,"lcd_bands_payload_bytes":164864,"boundary_tests":3}

@@ -1,0 +1,1566 @@
+{
+  "date": "2026-12-15",
+  "source_commits": {
+    "gat45/spykorbe": "477ce97e44fcb7d2e8713095aadd5d2224707c16",
+    "facebookincubator/muse-gadget-sdk": "5e011153dca517d7f75ac530ab868f083f38880d"
+  },
+  "tree_counts": {
+    "spykorbe": 304,
+    "muse": 3049
+  },
+  "scope": "Consultations ciblées cumulées; aucune certification exhaustive ligne par ligne. Les tests existants ont été inspectés, pas tous exécutés.",
+  "reviewed_spykorbe": [
+    {
+      "path": "config/faces.json",
+      "sha": "9b7b24a3f34fc752243e5e7410cd957afa1a341e",
+      "bytes": 1393,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "config/network.json",
+      "sha": "b8f8a3e2f338956802e9c3eb2dc9f1b342245462",
+      "bytes": 1649,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "config/precision.json",
+      "sha": "c2340a94012695bff67759c3e463a87b9f27b5e2",
+      "bytes": 174,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "index.html",
+      "sha": "ffdef64faaa88162f3ef22d71f968cfdb35149dd",
+      "bytes": 206586,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "package.json",
+      "sha": "c7e3a558fab96b1d5534aed4d060ba4d7a9267d4",
+      "bytes": 407,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "research/cube.html",
+      "sha": "bbeeb85517ba2e2d35a5832a69756dbcfe267bfe",
+      "bytes": 11227,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "research/cube.js",
+      "sha": "e84f4fa393ac0a70e0e4cc550899b61f4fbfad78",
+      "bytes": 10741,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "research/distributed-readout-v3.js",
+      "sha": "aba5f534c0ec9d4936f873f98558a5206cf12db1",
+      "bytes": 3218,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "research/hendecahedron.js",
+      "sha": "cc5b3d5c6b119e5f6e1c8eeaadcbda4bebede2f0",
+      "bytes": 4901,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "research/precision-stdp.cjs",
+      "sha": "de7d9d5b84a2132cdae80091a3eca0984a4c8ee8",
+      "bytes": 3497,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "research/simplex.cjs",
+      "sha": "588c201f22a67a5f59866ef322c9bf7820bb404c",
+      "bytes": 3918,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "scripts/build-orbe.cjs",
+      "sha": "c469eba0063b962a0231592fd26da6ad164cc765",
+      "bytes": 2822,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "snn_brain_v8.py",
+      "sha": "6c9460bf8afb00a607506a61d2b4b18be62edc86",
+      "bytes": 121657,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/benchmarks/v04.py",
+      "sha": "902cf10ca6405f2e673cbaad2650a4ae7c9513f4",
+      "bytes": 6491,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/body/capture_gate.py",
+      "sha": "3b85958263b84562ec6245d96b70535f20092239",
+      "bytes": 3051,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/body/qualify.py",
+      "sha": "9a8807e0397cd32fb6454382f1d9ad9fbc29894d",
+      "bytes": 9985,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/body/telemetry.py",
+      "sha": "3af5d7d43c75ec47acdbbc052f9f5ff3ec0b7800",
+      "bytes": 9133,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/capture-qc/test-fixtures.cjs",
+      "sha": "262c661712b1d5be3cb5ebb6f40ba477e38e2b86",
+      "bytes": 2788,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "spykorbe/cognition/body_world.py",
+      "sha": "961d2a90bd1369c74e8af67a0a6c2ab39a1a61db",
+      "bytes": 10782,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/core/__init__.py",
+      "sha": "700e95704b8c1e5c5044bac53942384c3b532084",
+      "bytes": 37,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/core/engine.py",
+      "sha": "f13b0f3d3956fff23f157f94712f9b7f99f541a2",
+      "bytes": 2943,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/core/neurons.py",
+      "sha": "9d21634105fcba0c68390f492076a0f9c76e1e76",
+      "bytes": 954,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/core/orbe_q10.py",
+      "sha": "ea62e7e9d44cd1ed730f6e450622f0c3e4269cf3",
+      "bytes": 973,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/core/state.py",
+      "sha": "47dc64665e570169232cc1b763176c4dcfa85198",
+      "bytes": 1829,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/core/synapses.py",
+      "sha": "391807c2c2e3bd9513e7e982cfd4a405472e6fed",
+      "bytes": 1080,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/prototype.py",
+      "sha": "a5bbe81b7a3ef0d70299dfbc90e6f207ff8ad1d3",
+      "bytes": 12285,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/tests/test_body.py",
+      "sha": "94364c85e9cc05e19e99c09cf7b2f26d5166f8a0",
+      "bytes": 3778,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "spykorbe/tests/test_body_world.py",
+      "sha": "70c4c89ed8513f3109434648ab3919826f0476ce",
+      "bytes": 2746,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "spykorbe/tests/test_capture_gate.py",
+      "sha": "0d418591a1a7bfa849c4ad6d06da8a667df74227",
+      "bytes": 1752,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "spykorbe/tests/test_qualify.py",
+      "sha": "eec82b3ce71de63bda429f00c11c6b53e8559428",
+      "bytes": 6920,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "spykorbe/tests/test_v04.py",
+      "sha": "e8deab05ea33063ad86ab2d4c144a4a27160832a",
+      "bytes": 3567,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "spykorbe/topology.py",
+      "sha": "782441ea5778adaf578f6f6391fd3800a34ea89c",
+      "bytes": 4987,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/v1/prototype.py",
+      "sha": "a59ed5764b87724eed0e05f48912f4f8c740de01",
+      "bytes": 10180,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "spykorbe/v2/prototype.py",
+      "sha": "76b5024a08540530ef380152617fb55734e29af1",
+      "bytes": 11142,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/adaptive.html.in",
+      "sha": "978eb12840d1e1274e0c1b58a3bd1e6793798871",
+      "bytes": 28138,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/config/validate.cjs",
+      "sha": "f3b178f25a03ce8cd0d843bcd656fb1fe37cb2d8",
+      "bytes": 2885,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/geometry/equal-shell.js.in",
+      "sha": "a8017e3c47e7152d8d28611dd0a2213e74c777f0",
+      "bytes": 7183,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/geometry/hendecahedron.js.in",
+      "sha": "67b8f2430dbc3aff7767700aa9296a5e6d58305f",
+      "bytes": 4903,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/geometry/portrait.js.in",
+      "sha": "3e787328aa6785d5c9740b7a7f9993e7e5f46c99",
+      "bytes": 2665,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/geometry/readout.js.in",
+      "sha": "9d8840f324c157437cec61a16a8a8bbe4b6d7293",
+      "bytes": 1244,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/prediction/adaptive-ui.js.in",
+      "sha": "7c65183c6b1471fd35acc503c229e7ce603c9885",
+      "bytes": 4420,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/prediction/competition.js.in",
+      "sha": "9030d95c0562e05ca8ab256e721b173da8236f7d",
+      "bytes": 3963,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/prediction/live.js.in",
+      "sha": "4a63fa348eeea5ccc64fc33cd5384129c1d4cc47",
+      "bytes": 3238,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/prediction/stable-ui.js.in",
+      "sha": "7c65183c6b1471fd35acc503c229e7ce603c9885",
+      "bytes": 4420,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/prediction/world-v1.js.in",
+      "sha": "679dda17905b70a409997e8029e50a51af42e2fb",
+      "bytes": 5674,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/prediction/world-v2.js.in",
+      "sha": "4eaa7cab1a259bc8523b5eeb361dc8ceb5f900f6",
+      "bytes": 1492,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/render/adaptive-canvas.js.in",
+      "sha": "d335721bca51ff4e2f0fca4e077e059c44195c7d",
+      "bytes": 9630,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/render/stable-canvas.js.in",
+      "sha": "7c7f96bb3c9da386ef0e6c0ce662bc212f5408a5",
+      "bytes": 9521,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/snn/core-adaptive.js.in",
+      "sha": "52513ebcef7b140dce8a4241b582b2b480bb2799",
+      "bytes": 6872,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/snn/core-stable.js.in",
+      "sha": "2767b0286a87a0edf5086bd5055d333067c4e4af",
+      "bytes": 6874,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/snn/diagnostics.js.in",
+      "sha": "88eeda757f56d19a2a44bb6276d78fd7466d5fa5",
+      "bytes": 18762,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/snn/experience.js.in",
+      "sha": "4477bfcf2b54e3a10ba31709c7eea07a2ab1b9c9",
+      "bytes": 9503,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/snn/gpu-packed.js.in",
+      "sha": "92065b1e910954a4139d55ac4a867dc86a8a8ef0",
+      "bytes": 3746,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/snn/recruitment.js.in",
+      "sha": "4c64cc585902baefcc82a2b67cc355a0ec7c9acc",
+      "bytes": 4449,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/stable.html.in",
+      "sha": "8d4e245b9987ee7b39d8400fa1ea06a5035c5f83",
+      "bytes": 24694,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/telemetry/snapshot-io.js.in",
+      "sha": "9343d7d35b49cf99602c9a6d3634590ee08bbee0",
+      "bytes": 1889,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/adaptive-inspector.js.in",
+      "sha": "7482f1d4bff08febcd2528c76255fe203d834704",
+      "bytes": 8547,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/adaptive-shell.js.in",
+      "sha": "66a2ba74fe702a9ee570712653cf41fe6522b1a1",
+      "bytes": 32772,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/capacities.js.in",
+      "sha": "247e86a39a7068d715836c36c2e5463f92fab02e",
+      "bytes": 5765,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/face.css.in",
+      "sha": "4293943bcc664e01ffa922cc948f5dde1f8173c0",
+      "bytes": 1725,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/face.html.in",
+      "sha": "9671774168058038e8eead39bcb9323d210b644c",
+      "bytes": 483,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/gpu.html.in",
+      "sha": "e801a298c2340217228f264cc0bf9198cf416ae4",
+      "bytes": 1256,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/gpu.js.in",
+      "sha": "1e9a6201e56bd843336efdf3bfc0fa32607a7047",
+      "bytes": 6866,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/growth.css.in",
+      "sha": "9135ab85490801aab0ee8d2fa3dad2907e176667",
+      "bytes": 1296,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/growth.html.in",
+      "sha": "b402e3fefad003ccc43d50ca9f6290d6296e4272",
+      "bytes": 580,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/recruitment.js.in",
+      "sha": "048bdeab98bcf6aff2744a6b8e78889724ba2962",
+      "bytes": 9994,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/snapshot-controls.js.in",
+      "sha": "1eaf433417e6886ed7f922fc0daf1cdd63d946bf",
+      "bytes": 1833,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/stable-inspector.js.in",
+      "sha": "2343649dc322a66f84ac6d0bb5fbffd83964f193",
+      "bytes": 8544,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "src/ui/stable-shell.js.in",
+      "sha": "28e06f560182fd422a8b7ff4152c0c0450bdb83c",
+      "bytes": 32331,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "tests/balanced-shell.cjs",
+      "sha": "139ece090d104dbdbcbecb207a6ce1a7d2be0342",
+      "bytes": 909,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/config-contract.cjs",
+      "sha": "a707da2a14d175ebb04b4517ae2b4ff833066bff",
+      "bytes": 1218,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/controlled-growth.cjs",
+      "sha": "b47abb4cc9d0b0422d36c6c221f114ff2783e94a",
+      "bytes": 2955,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/cube-gpu.cjs",
+      "sha": "5f60c5dd3b023061e8d451a703ddc01022917ba8",
+      "bytes": 2386,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/distributed-readout-v3.cjs",
+      "sha": "cef4de151a58c7d5660094079d247a4505151aa9",
+      "bytes": 3990,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/genesis-preview-browser.cjs",
+      "sha": "19ac258891d054d868eb1376acb52c2abf05469c",
+      "bytes": 9052,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/gpu-plasticity.cjs",
+      "sha": "eb0c7837201641d1f9b8a6c2a484943142f38335",
+      "bytes": 3598,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/hendecahedron.cjs",
+      "sha": "b34b6e211734ae6552acf3589b3d11f19cbc680c",
+      "bytes": 3342,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/live-world.cjs",
+      "sha": "31b2f985637195c220688e16ca94c8d773e4f635",
+      "bytes": 2062,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/orbe-drive.mjs",
+      "sha": "f355fdd93ceb369ebcf0184f814d9cefd6d91409",
+      "bytes": 1888,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/orbe-eleven-faces.cjs",
+      "sha": "66ee1283cc62a564fc54ee644ecf7f7ea72c6f49",
+      "bytes": 17589,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/orbe-runtime-parity.cjs",
+      "sha": "8fc4eb4be04998203dfe20c349345cba8107ae66",
+      "bytes": 1900,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/orbe-self-expression.mjs",
+      "sha": "fa2077b043b27647cab893b1806a392c05dd631e",
+      "bytes": 3957,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/orbe-stable-browser.cjs",
+      "sha": "c4588bc9f546bc7811ad9bc229aab9ee8a175fe0",
+      "bytes": 3612,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/orbe-ui-smoke.cjs",
+      "sha": "b21f46d9a3d76ca66f31a38d77aa3419438affed",
+      "bytes": 6523,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/portrait.cjs",
+      "sha": "44e6ba4bac3b5294d76a5da112b4a622a5e14715",
+      "bytes": 793,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/readout-invariants.cjs",
+      "sha": "b7592b7c329c7c4c6ead0b27d180f449e92608c6",
+      "bytes": 2366,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/recruitment.cjs",
+      "sha": "0968b00283214b7f6271d41740b1d08892510602",
+      "bytes": 2288,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/snn.test.cjs",
+      "sha": "b36f22b35e55bce471852a150f3e8f15d2be7196",
+      "bytes": 17833,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/test_alif_v8.py",
+      "sha": "e2369a2d5b4785d406c7dff22853c9861e96f57e",
+      "bytes": 2147,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/test_eprop_v8.py",
+      "sha": "6ffeb51c9a61651216847861d37ee944b9baadc2",
+      "bytes": 5645,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/test_v8_runtime.py",
+      "sha": "28611b3bc1e604a7c5cff068adddce99b9a5338b",
+      "bytes": 4560,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tests/world-v2-and-io.cjs",
+      "sha": "c96f355409697aa997b3ce94f13a419c6b796db9",
+      "bytes": 2763,
+      "review": "contrat et assertions, exécution non présumée"
+    },
+    {
+      "path": "tools/orbe_d2_report.py",
+      "sha": "00f9d922bad04508930733bc4801f8bf0cca7a2f",
+      "bytes": 7695,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/adaptive/adaptive-runtime.js",
+      "sha": "1f5b15e69834e4900416aa18ab164fcd8e91ec2f",
+      "bytes": 7620,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/adaptive/adaptive-ui.js",
+      "sha": "85c8d9720eede93a48a68fc1b3064ca518417550",
+      "bytes": 8876,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/adaptive/index.html",
+      "sha": "a7927b337e992437138dc35bfa788e1eb6fc3b52",
+      "bytes": 106435,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/adaptive/llm-worker.js",
+      "sha": "ca243822873d62823c60addfebdfbacfe5839800",
+      "bytes": 1935,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/stable.html",
+      "sha": "07657e51dcbc9320ecdbbdcd79d3ce90893e2e3e",
+      "bytes": 102001,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/adaptive-runtime.js",
+      "sha": "1f5b15e69834e4900416aa18ab164fcd8e91ec2f",
+      "bytes": 7620,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/adaptive-ui-faces.js",
+      "sha": "b544e39d42935673af0ffb02ff60c33b58870098",
+      "bytes": 9207,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/adaptive-ui.js",
+      "sha": "85c8d9720eede93a48a68fc1b3064ca518417550",
+      "bytes": 8876,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/before-compact.html",
+      "sha": "ee32effcd7d8be86194a083c6ccf7251ab3992f4",
+      "bytes": 100649,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/index.html",
+      "sha": "e64085762e4103bd48e3576036cc3662f0414cd0",
+      "bytes": 210581,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/llm-worker.js",
+      "sha": "ca243822873d62823c60addfebdfbacfe5839800",
+      "bytes": 1935,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "versions/orbe-20261214-before-compact.html",
+      "sha": "2aa73d1c34e1ad7583f42b6656e29a8be112eec6",
+      "bytes": 94681,
+      "review": "inventaire des scripts et marqueurs"
+    },
+    {
+      "path": "versions/orbe-20261214-before-inspector.html",
+      "sha": "40bd27c27ec00586ac659a740fbfab1accd34f2a",
+      "bytes": 88459,
+      "review": "inventaire des scripts et marqueurs"
+    }
+  ],
+  "reviewed_muse": [
+    {
+      "path": "esp32/CMakeLists.txt",
+      "sha": "d996850ffd884a6db25b2e3dca1faa5bf7be61a9",
+      "bytes": 886,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/avatar/muse_pixel.c",
+      "sha": "d6a9ab4c07092e0fbabd68b09da248dbbe1d21e9",
+      "bytes": 45451,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/cmake/project.cmake",
+      "sha": "2658fadf56dcf2254179c5b29816c5f86542472f",
+      "bytes": 2860,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/capabilities_registry/capabilities_registry.c",
+      "sha": "246157636e05b450e7d5cdc327a415423702929f",
+      "bytes": 4367,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/capabilities_registry/include/capabilities_registry.h",
+      "sha": "f4ab88e37f7e37e9f7b7ee952d87a0af819679b1",
+      "bytes": 4467,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/CMakeLists.txt",
+      "sha": "fcf864ac47382508504a565ff0f1b4585d2b85be",
+      "bytes": 25424,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/Kconfig",
+      "sha": "75e2100e32259627dfa42eca8784881a3aece546",
+      "bytes": 53133,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/board_capabilities.c",
+      "sha": "539cc30902bb5581b19e2a52fa08aeba5659cf13",
+      "bytes": 5756,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/board_capabilities.h",
+      "sha": "48c808d33aaaf757a35804dc2b469be4f8f46ded",
+      "bytes": 1549,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/boards/board_waveshare_p4_lcd35.c",
+      "sha": "76d0dd4f61ab773faaa33defa15b99a6e226efdf",
+      "bytes": 9274,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/boards/board_waveshare_s3_175c.c",
+      "sha": "5219b5808f7b7e60a4ebb49dc626b0c49cca9d61",
+      "bytes": 17451,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/boards/board_waveshare_s3_206.c",
+      "sha": "5cefccee733880b042a1f08d5448beff157a8398",
+      "bytes": 9355,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/boards/muse_lcd_bands.c",
+      "sha": "c0306c6d9f47629c1a5a65ed79602433d5ad4176",
+      "bytes": 57650,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/idf_component.yml",
+      "sha": "c9cdb53e10779f4ded6bc466cd9dfb0336716ed5",
+      "bytes": 8399,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/linker.lf",
+      "sha": "fe5779e251b1d4bb3ded9fcede7706412e7021ec",
+      "bytes": 1855,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_aec.c",
+      "sha": "395e05c6213ef41d06b107e48bb0e98ef0d36d0c",
+      "bytes": 4264,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_app.c",
+      "sha": "cae01b9346e7b33ac88509ec3b32d6163feb6cef",
+      "bytes": 6782,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_audio.c",
+      "sha": "5f3e699435d1fa8499c6870d766a72b661040aca",
+      "bytes": 26803,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_audio_dma.c",
+      "sha": "6a071edd4528cc45f439d25da401ed5dce702a7a",
+      "bytes": 1830,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_audio_dma.h",
+      "sha": "9fd1484b659d17c7340371000c821ec07ebb5a03",
+      "bytes": 3114,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_battery.c",
+      "sha": "c70333ef89d664bec1384b7d4262cb769a5f60d4",
+      "bytes": 25865,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_board.h",
+      "sha": "db1926c7c893053104f05825e149552a135adc96",
+      "bytes": 19095,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_input.c",
+      "sha": "b25baa5f0c00672219dd999948a55b40d28c7c86",
+      "bytes": 134059,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_mem.h",
+      "sha": "6b39dd3043797e28a5dea547c1f2dcefa923c6b2",
+      "bytes": 2410,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_perf.c",
+      "sha": "2e10f7c3c0cb1607703f8c695873e75ab9c4b5d2",
+      "bytes": 23197,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_pixel.h",
+      "sha": "147881449951ac8133dd54020c8bfc10c3043b5a",
+      "bytes": 2994,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_pmu.c",
+      "sha": "66f91da1095cafdd510dab624ebdd1379a6068d0",
+      "bytes": 11925,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_settings.c",
+      "sha": "2f427861f2dd87d84ceba26cc2e111fb9bc72835",
+      "bytes": 25392,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_state.c",
+      "sha": "5f50240318bb76c417b1f85af66a2a975224103f",
+      "bytes": 12971,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_state.h",
+      "sha": "b788c6530bf226c05ec6d5dbb7fcd3ff0801bdbe",
+      "bytes": 9557,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_ui.c",
+      "sha": "7fc17c4a4de65d16d58114b488f337b00644fad0",
+      "bytes": 191571,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_ui_fb.c",
+      "sha": "1ddb778608c64a6793e5c32aa93ba98472600316",
+      "bytes": 17841,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse/muse_voice.c",
+      "sha": "fe845e72b2b37045a365f71dcd38caa42fa5d686",
+      "bytes": 119389,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse_restart/include/muse_stack.h",
+      "sha": "424d3410ea2db4c0aa1e226382cb48281c66ab43",
+      "bytes": 4365,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse_restart/include/muse_wdt.h",
+      "sha": "48a707b123a4f30e525390fe20a71c375273296c",
+      "bytes": 2661,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/components/muse_restart/muse_heapwatch.c",
+      "sha": "37a03c44f17b758766fbe2ceea8b8e6386a0e7b2",
+      "bytes": 5989,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/devices/sdkconfig.muse",
+      "sha": "3604d8630cd32dd3b0f4bf445eaa4cf90b824ff1",
+      "bytes": 6527,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/devices/sdkconfig.muse-waveshare-p4-lcd35",
+      "sha": "a3a95c0fda22deadc669260edd10af00a2a0d786",
+      "bytes": 2254,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/devices/sdkconfig.muse-waveshare-s3-175c",
+      "sha": "406068694d58dbf1d69ac118b0b603ddcdb16df0",
+      "bytes": 3856,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/devices/sdkconfig.muse-waveshare-s3-206",
+      "sha": "b3fa065ed588c7335c8c920698d03b516b2ff058",
+      "bytes": 4443,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/docs/avatar-validation-s3-206.md",
+      "sha": "5f592e1c0a783692019143edef8c429a879e662a",
+      "bytes": 6394,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/main/idf_component.yml",
+      "sha": "276161b0ac89bd5f1847e6d5e3e453a0907fd8e0",
+      "bytes": 1787,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/main/main.c",
+      "sha": "6f337d5dbaa4d72c99ad5da2329d155db990f29b",
+      "bytes": 6646,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/main/muse_glue.c",
+      "sha": "d84c5ab0ebba55af3a65d842e9d3eea6cac7b929",
+      "bytes": 48256,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/main/owner_data.c",
+      "sha": "bdd27ee869bfdc9f89af0433f90d3587320a4de9",
+      "bytes": 25944,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/partitions_muse.csv",
+      "sha": "655bdebabe41d52be7adcddbd6e840463744a001",
+      "bytes": 2450,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/sdkconfig.defaults",
+      "sha": "7fd56f5ce8e4621cd1186c2fabf92a1fafdfd660",
+      "bytes": 11411,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/simulator/CMakeLists.txt",
+      "sha": "cb2ec72fc7ac4aaad83e8e546090262a59e4c1ac",
+      "bytes": 44112,
+      "review": "contenu ou extraits ciblés"
+    },
+    {
+      "path": "esp32/version.txt",
+      "sha": "3eefcb9dd5b38e2c1dc061052455dd97bcd51e6c",
+      "bytes": 6,
+      "review": "contenu ou extraits ciblés"
+    }
+  ],
+  "spykorbe_source_filter": [
+    {
+      "path": "index.html",
+      "sha": "ffdef64faaa88162f3ef22d71f968cfdb35149dd",
+      "bytes": 206586,
+      "consulted": true
+    },
+    {
+      "path": "research/cube.html",
+      "sha": "bbeeb85517ba2e2d35a5832a69756dbcfe267bfe",
+      "bytes": 11227,
+      "consulted": true
+    },
+    {
+      "path": "research/cube.js",
+      "sha": "e84f4fa393ac0a70e0e4cc550899b61f4fbfad78",
+      "bytes": 10741,
+      "consulted": true
+    },
+    {
+      "path": "research/distributed-readout-v3.js",
+      "sha": "aba5f534c0ec9d4936f873f98558a5206cf12db1",
+      "bytes": 3218,
+      "consulted": true
+    },
+    {
+      "path": "research/hendecahedron.js",
+      "sha": "cc5b3d5c6b119e5f6e1c8eeaadcbda4bebede2f0",
+      "bytes": 4901,
+      "consulted": true
+    },
+    {
+      "path": "research/precision-stdp.cjs",
+      "sha": "de7d9d5b84a2132cdae80091a3eca0984a4c8ee8",
+      "bytes": 3497,
+      "consulted": true
+    },
+    {
+      "path": "research/simplex.cjs",
+      "sha": "588c201f22a67a5f59866ef322c9bf7820bb404c",
+      "bytes": 3918,
+      "consulted": true
+    },
+    {
+      "path": "scripts/build-orbe.cjs",
+      "sha": "c469eba0063b962a0231592fd26da6ad164cc765",
+      "bytes": 2822,
+      "consulted": true
+    },
+    {
+      "path": "snn_brain_v8.py",
+      "sha": "6c9460bf8afb00a607506a61d2b4b18be62edc86",
+      "bytes": 121657,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/benchmarks/v04.py",
+      "sha": "902cf10ca6405f2e673cbaad2650a4ae7c9513f4",
+      "bytes": 6491,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/body/capture_gate.py",
+      "sha": "3b85958263b84562ec6245d96b70535f20092239",
+      "bytes": 3051,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/body/qualify.py",
+      "sha": "9a8807e0397cd32fb6454382f1d9ad9fbc29894d",
+      "bytes": 9985,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/body/telemetry.py",
+      "sha": "3af5d7d43c75ec47acdbbc052f9f5ff3ec0b7800",
+      "bytes": 9133,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/capture-qc/test-fixtures.cjs",
+      "sha": "262c661712b1d5be3cb5ebb6f40ba477e38e2b86",
+      "bytes": 2788,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/cognition/body_world.py",
+      "sha": "961d2a90bd1369c74e8af67a0a6c2ab39a1a61db",
+      "bytes": 10782,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/core/__init__.py",
+      "sha": "700e95704b8c1e5c5044bac53942384c3b532084",
+      "bytes": 37,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/core/engine.py",
+      "sha": "f13b0f3d3956fff23f157f94712f9b7f99f541a2",
+      "bytes": 2943,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/core/neurons.py",
+      "sha": "9d21634105fcba0c68390f492076a0f9c76e1e76",
+      "bytes": 954,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/core/orbe_q10.py",
+      "sha": "ea62e7e9d44cd1ed730f6e450622f0c3e4269cf3",
+      "bytes": 973,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/core/state.py",
+      "sha": "47dc64665e570169232cc1b763176c4dcfa85198",
+      "bytes": 1829,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/core/synapses.py",
+      "sha": "391807c2c2e3bd9513e7e982cfd4a405472e6fed",
+      "bytes": 1080,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/prototype.py",
+      "sha": "a5bbe81b7a3ef0d70299dfbc90e6f207ff8ad1d3",
+      "bytes": 12285,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/tests/test_body.py",
+      "sha": "94364c85e9cc05e19e99c09cf7b2f26d5166f8a0",
+      "bytes": 3778,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/tests/test_body_world.py",
+      "sha": "70c4c89ed8513f3109434648ab3919826f0476ce",
+      "bytes": 2746,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/tests/test_capture_gate.py",
+      "sha": "0d418591a1a7bfa849c4ad6d06da8a667df74227",
+      "bytes": 1752,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/tests/test_qualify.py",
+      "sha": "eec82b3ce71de63bda429f00c11c6b53e8559428",
+      "bytes": 6920,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/tests/test_v04.py",
+      "sha": "e8deab05ea33063ad86ab2d4c144a4a27160832a",
+      "bytes": 3567,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/topology.py",
+      "sha": "782441ea5778adaf578f6f6391fd3800a34ea89c",
+      "bytes": 4987,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/v1/prototype.py",
+      "sha": "a59ed5764b87724eed0e05f48912f4f8c740de01",
+      "bytes": 10180,
+      "consulted": true
+    },
+    {
+      "path": "spykorbe/v2/prototype.py",
+      "sha": "76b5024a08540530ef380152617fb55734e29af1",
+      "bytes": 11142,
+      "consulted": true
+    },
+    {
+      "path": "src/adaptive.html.in",
+      "sha": "978eb12840d1e1274e0c1b58a3bd1e6793798871",
+      "bytes": 28138,
+      "consulted": true
+    },
+    {
+      "path": "src/config/validate.cjs",
+      "sha": "f3b178f25a03ce8cd0d843bcd656fb1fe37cb2d8",
+      "bytes": 2885,
+      "consulted": true
+    },
+    {
+      "path": "src/geometry/equal-shell.js.in",
+      "sha": "a8017e3c47e7152d8d28611dd0a2213e74c777f0",
+      "bytes": 7183,
+      "consulted": true
+    },
+    {
+      "path": "src/geometry/hendecahedron.js.in",
+      "sha": "67b8f2430dbc3aff7767700aa9296a5e6d58305f",
+      "bytes": 4903,
+      "consulted": true
+    },
+    {
+      "path": "src/geometry/portrait.js.in",
+      "sha": "3e787328aa6785d5c9740b7a7f9993e7e5f46c99",
+      "bytes": 2665,
+      "consulted": true
+    },
+    {
+      "path": "src/geometry/readout.js.in",
+      "sha": "9d8840f324c157437cec61a16a8a8bbe4b6d7293",
+      "bytes": 1244,
+      "consulted": true
+    },
+    {
+      "path": "src/prediction/adaptive-ui.js.in",
+      "sha": "7c65183c6b1471fd35acc503c229e7ce603c9885",
+      "bytes": 4420,
+      "consulted": true
+    },
+    {
+      "path": "src/prediction/competition.js.in",
+      "sha": "9030d95c0562e05ca8ab256e721b173da8236f7d",
+      "bytes": 3963,
+      "consulted": true
+    },
+    {
+      "path": "src/prediction/live.js.in",
+      "sha": "4a63fa348eeea5ccc64fc33cd5384129c1d4cc47",
+      "bytes": 3238,
+      "consulted": true
+    },
+    {
+      "path": "src/prediction/stable-ui.js.in",
+      "sha": "7c65183c6b1471fd35acc503c229e7ce603c9885",
+      "bytes": 4420,
+      "consulted": true
+    },
+    {
+      "path": "src/prediction/world-v1.js.in",
+      "sha": "679dda17905b70a409997e8029e50a51af42e2fb",
+      "bytes": 5674,
+      "consulted": true
+    },
+    {
+      "path": "src/prediction/world-v2.js.in",
+      "sha": "4eaa7cab1a259bc8523b5eeb361dc8ceb5f900f6",
+      "bytes": 1492,
+      "consulted": true
+    },
+    {
+      "path": "src/render/adaptive-canvas.js.in",
+      "sha": "d335721bca51ff4e2f0fca4e077e059c44195c7d",
+      "bytes": 9630,
+      "consulted": true
+    },
+    {
+      "path": "src/render/stable-canvas.js.in",
+      "sha": "7c7f96bb3c9da386ef0e6c0ce662bc212f5408a5",
+      "bytes": 9521,
+      "consulted": true
+    },
+    {
+      "path": "src/snn/core-adaptive.js.in",
+      "sha": "52513ebcef7b140dce8a4241b582b2b480bb2799",
+      "bytes": 6872,
+      "consulted": true
+    },
+    {
+      "path": "src/snn/core-stable.js.in",
+      "sha": "2767b0286a87a0edf5086bd5055d333067c4e4af",
+      "bytes": 6874,
+      "consulted": true
+    },
+    {
+      "path": "src/snn/diagnostics.js.in",
+      "sha": "88eeda757f56d19a2a44bb6276d78fd7466d5fa5",
+      "bytes": 18762,
+      "consulted": true
+    },
+    {
+      "path": "src/snn/experience.js.in",
+      "sha": "4477bfcf2b54e3a10ba31709c7eea07a2ab1b9c9",
+      "bytes": 9503,
+      "consulted": true
+    },
+    {
+      "path": "src/snn/gpu-packed.js.in",
+      "sha": "92065b1e910954a4139d55ac4a867dc86a8a8ef0",
+      "bytes": 3746,
+      "consulted": true
+    },
+    {
+      "path": "src/snn/recruitment.js.in",
+      "sha": "4c64cc585902baefcc82a2b67cc355a0ec7c9acc",
+      "bytes": 4449,
+      "consulted": true
+    },
+    {
+      "path": "src/stable.html.in",
+      "sha": "8d4e245b9987ee7b39d8400fa1ea06a5035c5f83",
+      "bytes": 24694,
+      "consulted": true
+    },
+    {
+      "path": "src/telemetry/snapshot-io.js.in",
+      "sha": "9343d7d35b49cf99602c9a6d3634590ee08bbee0",
+      "bytes": 1889,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/adaptive-inspector.js.in",
+      "sha": "7482f1d4bff08febcd2528c76255fe203d834704",
+      "bytes": 8547,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/adaptive-shell.js.in",
+      "sha": "66a2ba74fe702a9ee570712653cf41fe6522b1a1",
+      "bytes": 32772,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/capacities.js.in",
+      "sha": "247e86a39a7068d715836c36c2e5463f92fab02e",
+      "bytes": 5765,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/face.css.in",
+      "sha": "4293943bcc664e01ffa922cc948f5dde1f8173c0",
+      "bytes": 1725,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/face.html.in",
+      "sha": "9671774168058038e8eead39bcb9323d210b644c",
+      "bytes": 483,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/gpu.html.in",
+      "sha": "e801a298c2340217228f264cc0bf9198cf416ae4",
+      "bytes": 1256,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/gpu.js.in",
+      "sha": "1e9a6201e56bd843336efdf3bfc0fa32607a7047",
+      "bytes": 6866,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/growth.css.in",
+      "sha": "9135ab85490801aab0ee8d2fa3dad2907e176667",
+      "bytes": 1296,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/growth.html.in",
+      "sha": "b402e3fefad003ccc43d50ca9f6290d6296e4272",
+      "bytes": 580,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/recruitment.js.in",
+      "sha": "048bdeab98bcf6aff2744a6b8e78889724ba2962",
+      "bytes": 9994,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/snapshot-controls.js.in",
+      "sha": "1eaf433417e6886ed7f922fc0daf1cdd63d946bf",
+      "bytes": 1833,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/stable-inspector.js.in",
+      "sha": "2343649dc322a66f84ac6d0bb5fbffd83964f193",
+      "bytes": 8544,
+      "consulted": true
+    },
+    {
+      "path": "src/ui/stable-shell.js.in",
+      "sha": "28e06f560182fd422a8b7ff4152c0c0450bdb83c",
+      "bytes": 32331,
+      "consulted": true
+    },
+    {
+      "path": "tests/balanced-shell.cjs",
+      "sha": "139ece090d104dbdbcbecb207a6ce1a7d2be0342",
+      "bytes": 909,
+      "consulted": true
+    },
+    {
+      "path": "tests/config-contract.cjs",
+      "sha": "a707da2a14d175ebb04b4517ae2b4ff833066bff",
+      "bytes": 1218,
+      "consulted": true
+    },
+    {
+      "path": "tests/controlled-growth.cjs",
+      "sha": "b47abb4cc9d0b0422d36c6c221f114ff2783e94a",
+      "bytes": 2955,
+      "consulted": true
+    },
+    {
+      "path": "tests/cube-gpu.cjs",
+      "sha": "5f60c5dd3b023061e8d451a703ddc01022917ba8",
+      "bytes": 2386,
+      "consulted": true
+    },
+    {
+      "path": "tests/distributed-readout-v3.cjs",
+      "sha": "cef4de151a58c7d5660094079d247a4505151aa9",
+      "bytes": 3990,
+      "consulted": true
+    },
+    {
+      "path": "tests/genesis-preview-browser.cjs",
+      "sha": "19ac258891d054d868eb1376acb52c2abf05469c",
+      "bytes": 9052,
+      "consulted": true
+    },
+    {
+      "path": "tests/gpu-plasticity.cjs",
+      "sha": "eb0c7837201641d1f9b8a6c2a484943142f38335",
+      "bytes": 3598,
+      "consulted": true
+    },
+    {
+      "path": "tests/hendecahedron.cjs",
+      "sha": "b34b6e211734ae6552acf3589b3d11f19cbc680c",
+      "bytes": 3342,
+      "consulted": true
+    },
+    {
+      "path": "tests/live-world.cjs",
+      "sha": "31b2f985637195c220688e16ca94c8d773e4f635",
+      "bytes": 2062,
+      "consulted": true
+    },
+    {
+      "path": "tests/orbe-drive.mjs",
+      "sha": "f355fdd93ceb369ebcf0184f814d9cefd6d91409",
+      "bytes": 1888,
+      "consulted": true
+    },
+    {
+      "path": "tests/orbe-eleven-faces.cjs",
+      "sha": "66ee1283cc62a564fc54ee644ecf7f7ea72c6f49",
+      "bytes": 17589,
+      "consulted": true
+    },
+    {
+      "path": "tests/orbe-runtime-parity.cjs",
+      "sha": "8fc4eb4be04998203dfe20c349345cba8107ae66",
+      "bytes": 1900,
+      "consulted": true
+    },
+    {
+      "path": "tests/orbe-self-expression.mjs",
+      "sha": "fa2077b043b27647cab893b1806a392c05dd631e",
+      "bytes": 3957,
+      "consulted": true
+    },
+    {
+      "path": "tests/orbe-stable-browser.cjs",
+      "sha": "c4588bc9f546bc7811ad9bc229aab9ee8a175fe0",
+      "bytes": 3612,
+      "consulted": true
+    },
+    {
+      "path": "tests/orbe-ui-smoke.cjs",
+      "sha": "b21f46d9a3d76ca66f31a38d77aa3419438affed",
+      "bytes": 6523,
+      "consulted": true
+    },
+    {
+      "path": "tests/portrait.cjs",
+      "sha": "44e6ba4bac3b5294d76a5da112b4a622a5e14715",
+      "bytes": 793,
+      "consulted": true
+    },
+    {
+      "path": "tests/readout-invariants.cjs",
+      "sha": "b7592b7c329c7c4c6ead0b27d180f449e92608c6",
+      "bytes": 2366,
+      "consulted": true
+    },
+    {
+      "path": "tests/recruitment.cjs",
+      "sha": "0968b00283214b7f6271d41740b1d08892510602",
+      "bytes": 2288,
+      "consulted": true
+    },
+    {
+      "path": "tests/snn.test.cjs",
+      "sha": "b36f22b35e55bce471852a150f3e8f15d2be7196",
+      "bytes": 17833,
+      "consulted": true
+    },
+    {
+      "path": "tests/test_alif_v8.py",
+      "sha": "e2369a2d5b4785d406c7dff22853c9861e96f57e",
+      "bytes": 2147,
+      "consulted": true
+    },
+    {
+      "path": "tests/test_eprop_v8.py",
+      "sha": "6ffeb51c9a61651216847861d37ee944b9baadc2",
+      "bytes": 5645,
+      "consulted": true
+    },
+    {
+      "path": "tests/test_v8_runtime.py",
+      "sha": "28611b3bc1e604a7c5cff068adddce99b9a5338b",
+      "bytes": 4560,
+      "consulted": true
+    },
+    {
+      "path": "tests/world-v2-and-io.cjs",
+      "sha": "c96f355409697aa997b3ce94f13a419c6b796db9",
+      "bytes": 2763,
+      "consulted": true
+    },
+    {
+      "path": "tools/orbe_d2_report.py",
+      "sha": "00f9d922bad04508930733bc4801f8bf0cca7a2f",
+      "bytes": 7695,
+      "consulted": true
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/adaptive/adaptive-runtime.js",
+      "sha": "1f5b15e69834e4900416aa18ab164fcd8e91ec2f",
+      "bytes": 7620,
+      "consulted": true
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/adaptive/adaptive-ui.js",
+      "sha": "85c8d9720eede93a48a68fc1b3064ca518417550",
+      "bytes": 8876,
+      "consulted": true
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/adaptive/index.html",
+      "sha": "a7927b337e992437138dc35bfa788e1eb6fc3b52",
+      "bytes": 106435,
+      "consulted": true
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/adaptive/llm-worker.js",
+      "sha": "ca243822873d62823c60addfebdfbacfe5839800",
+      "bytes": 1935,
+      "consulted": true
+    },
+    {
+      "path": "versions/before-hendecahedron-20261214/stable.html",
+      "sha": "07657e51dcbc9320ecdbbdcd79d3ce90893e2e3e",
+      "bytes": 102001,
+      "consulted": true
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/adaptive-runtime.js",
+      "sha": "1f5b15e69834e4900416aa18ab164fcd8e91ec2f",
+      "bytes": 7620,
+      "consulted": true
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/adaptive-ui-faces.js",
+      "sha": "b544e39d42935673af0ffb02ff60c33b58870098",
+      "bytes": 9207,
+      "consulted": true
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/adaptive-ui.js",
+      "sha": "85c8d9720eede93a48a68fc1b3064ca518417550",
+      "bytes": 8876,
+      "consulted": true
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/before-compact.html",
+      "sha": "ee32effcd7d8be86194a083c6ccf7251ab3992f4",
+      "bytes": 100649,
+      "consulted": true
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/index.html",
+      "sha": "e64085762e4103bd48e3576036cc3662f0414cd0",
+      "bytes": 210581,
+      "consulted": true
+    },
+    {
+      "path": "versions/genesis-adaptive-20261214/llm-worker.js",
+      "sha": "ca243822873d62823c60addfebdfbacfe5839800",
+      "bytes": 1935,
+      "consulted": true
+    },
+    {
+      "path": "versions/orbe-20261214-before-compact.html",
+      "sha": "2aa73d1c34e1ad7583f42b6656e29a8be112eec6",
+      "bytes": 94681,
+      "consulted": true
+    },
+    {
+      "path": "versions/orbe-20261214-before-inspector.html",
+      "sha": "40bd27c27ec00586ac659a740fbfab1accd34f2a",
+      "bytes": 88459,
+      "consulted": true
+    }
+  ],
+  "failed_reads": [
+    {
+      "path": "esp32/devices/waveshare-s3-175c.md",
+      "reason": "404; profil sdkconfig et BSP lus à la place"
+    }
+  ]
+}

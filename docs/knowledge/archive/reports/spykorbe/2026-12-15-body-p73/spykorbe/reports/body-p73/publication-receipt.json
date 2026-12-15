@@ -1,0 +1,17 @@
+{
+  "repository": "gat45/spykorbe",
+  "branch": "main",
+  "base_commit": "23e666559818feb4203132fc3bc9a73838b9c37d",
+  "published_commit": "e3d331f09f456d5ca7db94878bfc3c4473fb2a55",
+  "old_files_preserved": 195,
+  "added_files": 10,
+  "modified_old_files": 0,
+  "reread_blobs": {
+    "spykorbe/body/qualify.py": "9a8807e0397cd32fb6454382f1d9ad9fbc29894d",
+    "spykorbe/tests/test_qualify.py": "eec82b3ce71de63bda429f00c11c6b53e8559428",
+    "spykorbe/reports/body-p73/test.log": "80490c0b34b4bb0fc3a8a864a6011ead8730612e",
+    "spykorbe/reports/body-p73/manifest.json": "530fd08713872374069bfd90d8acb54143bc148c",
+    "spykorbe/reports/body-p73/validation.json": "5071c3dbe0bd2bf32ff0539e52b7324cb442e0a3",
+    "spykorbe/reports/body-p73/demo-summary.json": "9ab867435336cd107fa0779504829114c6d5fff1"
+  }
+}

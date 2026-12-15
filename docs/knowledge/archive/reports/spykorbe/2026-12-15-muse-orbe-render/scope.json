@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "task_id": "muse-orbe-render-audit-20261215",
+  "scope_id": "renderer-v1",
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Identify exact Muse rendering and source selection"
+    },
+    {
+      "id": "R2",
+      "description": "Identify GENESIS rendering and geometry adaptation"
+    },
+    {
+      "id": "R3",
+      "description": "Validate native memory and geometry feasibility bounds"
+    },
+    {
+      "id": "R4",
+      "description": "Compile and measure on S3"
+    },
+    {
+      "id": "R5",
+      "description": "Publish private archive and reread"
+    }
+  ],
+  "expected_step_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ]
+}
