@@ -5,10 +5,10 @@
   "source_commit": "92775886f8d6d35bfcc74303fcb9b2b7c8e83fed",
   "base_commit": "477ce97e44fcb7d2e8713095aadd5d2224707c16",
   "counts": {
-    "identical": 114,
+    "identical": 115,
     "redacted": 1,
     "already_present": 32,
-    "pending": 1
+    "pending": 0
   },
   "entries": [
     {
@@ -1234,10 +1234,10 @@
       "source_path": "reports/orbe/2026-12-14-snapdragon-port-v1/code.tar.xz",
       "source_blob": "c7b270027ba60c61fe8dfd45fc9c93b9675db674",
       "bytes": 9072,
-      "destination": null,
-      "destination_blob": null,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snapdragon-port-v1/code.tar.xz",
+      "destination_blob": "c7b270027ba60c61fe8dfd45fc9c93b9675db674",
       "existing_paths": [],
-      "status": "pending"
+      "status": "identical"
     },
     {
       "group": "heritage",
@@ -1559,6 +1559,7 @@
   "notes": [
     "Un seul champ e-mail personnel masque dans la source texte; le blob original reste dans MemLLM.",
     "Les archives sont documentaires, non integrees au moteur.",
-    "Les preuves anciennes restent historiques."
+    "Les preuves anciennes restent historiques.",
+    "Archive port Snapdragon inspectee localement par tarfile sans extraction ni execution; SHA Git exact, six membres texte, aucun motif credential connu detecte. Revue statique ciblee, pas audit exhaustif."
   ]
 }

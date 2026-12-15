@@ -4,7 +4,7 @@ Le corpus technique est archivé dans ce dossier pour permettre une reprise sans
 
 - [Études Muse et cortex](archive/reports/spykorbe/) : architecture multiréseau, rendu, SRAM, audits et trois bancs synthétiques.
 - [Héritage GENESIS/JARVIX/SOSC](archive/reports/orbe/) : sources et contre-tests, portage Snapdragon, alternatives SNN, modèle du corps.
-- [Inventaire](transfer-inventory.json) : provenance, empreintes et statut de chaque fichier. 148 entrées examinées, dont 32 déjà présentes par hash. 114 copies exactes, 1 copie avec une adresse personnelle masquée, 1 archive binaire en attente de revue.
+- [Inventaire](transfer-inventory.json) : provenance, empreintes et statut de chaque fichier. 148 entrées examinées, dont 32 déjà présentes par hash. 115 copies exactes, 1 copie avec une adresse personnelle masquée, aucune entrée restante. Archive du port Snapdragon vérifiée par SHA et revue statique des six membres texte, sans exécution.
 
 Les archives ne sont pas des modules actifs. Les rapports d'origine décrivent l'état de leurs expériences, notamment les limites et résultats négatifs. Les archives dites privées ont été transférées avec l'autorisation explicite du propriétaire pour ce projet. Aucun test métier n'a été rejoué pendant cette synchronisation ; ne pas présenter une copie comme une nouvelle mesure. La mention des fichiers locaux historiques ne garantit pas leur disponibilité. Pour les preuves P7, les originaux de code et rapports principaux sont dans spykorbe/. Les manifestes de publication sont des reçus historiques.
 

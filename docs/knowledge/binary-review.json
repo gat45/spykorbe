@@ -1,0 +1,45 @@
+{
+  "blob": "c7b270027ba60c61fe8dfd45fc9c93b9675db674",
+  "sha256": "ff7af26a901da8402060a05b80ca1dcb48d6fa6771ba61ecf3b0a5dde51e90d9",
+  "size": 9072,
+  "members": [
+    {
+      "path": "kernels.cl",
+      "bytes": 1971,
+      "matches": 0,
+      "sha256": "60bae6639618c3dc247e1b028be985d5a36696f3e456df79ecc1e386e525c89f"
+    },
+    {
+      "path": "opencl_backend.py",
+      "bytes": 6780,
+      "matches": 0,
+      "sha256": "b4a1241532895f1ad5f710d1a6d10d1bfcfd4e25d5ccb8acafcc5d3575773002"
+    },
+    {
+      "path": "ofa_snapdragon.py",
+      "bytes": 6939,
+      "matches": 0,
+      "sha256": "ca46cbc052905a8a95718537471e06d3e92077d492082ce3f164c478253f8a34"
+    },
+    {
+      "path": "toposnn_snapdragon.py",
+      "bytes": 5479,
+      "matches": 0,
+      "sha256": "264caf067cd4d1268e791906c220a5a4613e3749448e1901c1bfea3726ffab9a"
+    },
+    {
+      "path": "perception_cortex.py",
+      "bytes": 1654,
+      "matches": 0,
+      "sha256": "85cc81a67b25e63a904b8b8383b5bdbacc58daf73575f6c8a29d611d8ec863c4"
+    },
+    {
+      "path": "test_port.py",
+      "bytes": 7264,
+      "matches": 0,
+      "sha256": "1def914248eabd829d2147c94a71e4e05221f0272b5da1d7b8d362b10ce3c1d9"
+    }
+  ],
+  "execution": false,
+  "scope": "static archive text inspection and credential-pattern scan only"
+}
