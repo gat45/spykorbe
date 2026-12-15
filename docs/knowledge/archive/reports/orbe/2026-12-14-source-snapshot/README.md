@@ -1,0 +1,3 @@
+# Orbe — Archive brute des sources utilisateur
+
+Date : 2026-12-14. Copie immuable privee des 37 fichiers textuels remis dans cette conversation (Python, rapports Markdown et deux textes colles). Les empreintes Git des 37 fichiers correspondent aux fichiers originaux locaux, y compris les fins de ligne CRLF. Le manifeste ne certifie pas la validite scientifique. Capture d'ecran JPEG exclue du corpus de sources. Les fichiers sont des references historiques non validees, ne pas executer aveuglement. Les branches et sources Orbe ne sont pas modifiees. Archive hors rappel automatique. Corrections et ports dans des chemins separes.

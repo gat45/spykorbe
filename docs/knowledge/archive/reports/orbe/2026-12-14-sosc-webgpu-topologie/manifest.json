@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "task_id": "orbe-topology-20261214",
+  "scope_id": "sosc-webgpu-v1",
+  "base_commit": "449c36452eafeff26eb55b83a8b17d8c81815d80",
+  "requirements": [
+    {
+      "id": "R1",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1"
+      ],
+      "note": "Source et nomenclatures separees."
+    },
+    {
+      "id": "R2",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E3"
+      ],
+      "note": "Formules et budgets verifies."
+    },
+    {
+      "id": "R3",
+      "status": "PASS",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "note": "Oracle exhaustif et miroir JS valides."
+    },
+    {
+      "id": "R4",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1",
+        "E4",
+        "E7"
+      ],
+      "note": "Port candidat et limites explicites; GPU non execute."
+    },
+    {
+      "id": "R5",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E7"
+      ],
+      "note": "Emergence apprise et GPU reel non valides."
+    },
+    {
+      "id": "R6",
+      "status": "OPEN",
+      "evidence_ids": [],
+      "note": "Publication a confirmer par relecture distante."
+    }
+  ],
+  "claims": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "path": "report.md",
+      "sha256": "f1b52383f918246bea07bf4f813cc83d45687480eebb44659088e55bb470e89c"
+    },
+    {
+      "id": "E2",
+      "path": "check.py",
+      "sha256": "a0731f58e2d1404cc1b85ff51bc6f15b87facdd42ee092fd93a9171af0cb2e10"
+    },
+    {
+      "id": "E3",
+      "path": "checks.json",
+      "sha256": "b6e519eb206f1c06aa5bc1181ed84ec80bfb66c8fddddbcaffc76f26e02c7bf9"
+    },
+    {
+      "id": "E4",
+      "path": "webgpu-simplex.mjs",
+      "sha256": "c1a0d2768729f376dd585d28309e4b8fb01dd2ed08c7299fa9431bb46ae9e3b5"
+    },
+    {
+      "id": "E5",
+      "path": "test-webgpu-mirror.mjs",
+      "sha256": "9472efcacc6b4eec607a77e6071b43a119089860f4fb0339318500c5d8399fdb"
+    },
+    {
+      "id": "E6",
+      "path": "mirror-checks.json",
+      "sha256": "0f1b87fd4fb8ed82b8817e6a3e1d9042846b1fe0313eb8501129d0f491785ad4"
+    },
+    {
+      "id": "E7",
+      "path": "webgpu-probe.json",
+      "sha256": "2e183baf19d35e8675ff4a6e1f800c4eef48b9ddb6085a5323395b03d2a59b07"
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "input_state": "sources fournies",
+      "output_state": "source lue",
+      "expected_change": "verification de S1",
+      "affected_requirement_ids": [
+        "R1"
+      ],
+      "check_evidence_ids": [
+        "E1"
+      ],
+      "remaining_issue_ids": [
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "S2",
+      "input_state": "equations brutes",
+      "output_state": "calculs controles",
+      "expected_change": "verification de S2",
+      "affected_requirement_ids": [
+        "R2"
+      ],
+      "check_evidence_ids": [
+        "E3"
+      ],
+      "remaining_issue_ids": [
+        "R3",
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "S3",
+      "input_state": "detecteur a tester",
+      "output_state": "oracles concordants",
+      "expected_change": "verification de S3",
+      "affected_requirement_ids": [
+        "R3"
+      ],
+      "check_evidence_ids": [
+        "E2",
+        "E3",
+        "E5",
+        "E6"
+      ],
+      "remaining_issue_ids": [
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "input_state": "proposition GPU",
+      "output_state": "port candidat et blocage documente",
+      "expected_change": "verification de S4",
+      "affected_requirement_ids": [
+        "R4",
+        "R5"
+      ],
+      "check_evidence_ids": [
+        "E1",
+        "E4",
+        "E7"
+      ],
+      "remaining_issue_ids": [
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "input_state": "archive locale",
+      "output_state": "archive locale",
+      "expected_change": "verification de S5",
+      "affected_requirement_ids": [
+        "R6"
+      ],
+      "check_evidence_ids": [],
+      "remaining_issue_ids": [
+        "R5",
+        "R6"
+      ],
+      "stop_note": "Publication distante non encore confirmee; conserver archive locale."
+    }
+  ]
+}

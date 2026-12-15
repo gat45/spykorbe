@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "task_id": "spykorbe-publication-20261214",
+  "scope_id": "v1",
+  "base_commit": "b93200fdead036e628d0fa8200fa34679ac9a6dc",
+  "requirements": [
+    {
+      "id": "R1",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1"
+      ],
+      "note": "All 24 original artifacts and ZIP/plan history preserved."
+    },
+    {
+      "id": "R2",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1"
+      ],
+      "note": "126 existing files preserved, 28 additions, no force push."
+    },
+    {
+      "id": "R3",
+      "status": "PASS",
+      "evidence_ids": [
+        "E2"
+      ],
+      "note": "CPU self-test and both existing structural validators replayed."
+    },
+    {
+      "id": "R4",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1"
+      ],
+      "note": "Branch ref and tree confirmed; all 28 files fetched, matching Git blob IDs."
+    },
+    {
+      "id": "R5",
+      "status": "OPEN",
+      "evidence_ids": [
+        "E1"
+      ],
+      "note": "Private archive publication pending at validation time."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Project publication and readback completed",
+      "status": "OBSERVED",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "New physical hardware performance",
+      "status": "UNVERIFIED",
+      "evidence_ids": [],
+      "note": "No new physical tests."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "path": "receipt.json",
+      "sha256": "dca456035edc653b656b8de084a8576749482a9fd8b22f469ff74ff36a5b40d3"
+    },
+    {
+      "id": "E2",
+      "path": "verification.log",
+      "sha256": "0d537d69cb6dd9c7760b7b68497de3d13b5c3fb723f783a3c5cbd390e50ad58c"
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "input_state": "Local originals",
+      "output_state": "Staged and inventoried",
+      "expected_change": "Preserve original bytes and scope",
+      "affected_requirement_ids": [
+        "R1"
+      ],
+      "check_evidence_ids": [
+        "E1"
+      ],
+      "remaining_issue_ids": [
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "S2",
+      "input_state": "Staged",
+      "output_state": "Tests replayed",
+      "expected_change": "Verify local tests and documents",
+      "affected_requirement_ids": [
+        "R3"
+      ],
+      "check_evidence_ids": [
+        "E2"
+      ],
+      "remaining_issue_ids": [
+        "R2",
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "input_state": "Verified local files",
+      "output_state": "Git commit published",
+      "expected_change": "Preserve user uploads and verify remote commit",
+      "affected_requirement_ids": [
+        "R2",
+        "R4"
+      ],
+      "check_evidence_ids": [
+        "E1"
+      ],
+      "remaining_issue_ids": [
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "input_state": "Project commit",
+      "output_state": "Private receipt ready",
+      "expected_change": "Prepare archive and its evidence",
+      "affected_requirement_ids": [
+        "R5"
+      ],
+      "check_evidence_ids": [
+        "E1"
+      ],
+      "remaining_issue_ids": [
+        "R5"
+      ]
+    }
+  ]
+}

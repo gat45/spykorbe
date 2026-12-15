@@ -1,0 +1,1564 @@
+{
+  "schema": 1,
+  "date": "2026-12-15",
+  "source_repository": "gat45/memellm",
+  "source_commit": "92775886f8d6d35bfcc74303fcb9b2b7c8e83fed",
+  "base_commit": "477ce97e44fcb7d2e8713095aadd5d2224707c16",
+  "counts": {
+    "identical": 114,
+    "redacted": 1,
+    "already_present": 32,
+    "pending": 1
+  },
+  "entries": [
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/body/telemetry.py",
+      "source_blob": "3af5d7d43c75ec47acdbbc052f9f5ff3ec0b7800",
+      "bytes": 9133,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/body/telemetry.py"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/README.md",
+      "source_blob": "4b4bda631de92459d8b34dc78cef56028c90f946",
+      "bytes": 4341,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p7/README.md"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/demo.json",
+      "source_blob": "5dfcdb5f15a2998419a43059067459db06ca5fc7",
+      "bytes": 403,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p7/demo.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/manifest.json",
+      "source_blob": "edac7f13fb1202a73f09e0b2a9955b698ddf5e4a",
+      "bytes": 4603,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/manifest.json",
+      "destination_blob": "edac7f13fb1202a73f09e0b2a9955b698ddf5e4a",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/publication-receipt.json",
+      "source_blob": "3d80ee90b0078b9f55651b5bb085227c5e53cd06",
+      "bytes": 507,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/publication-receipt.json",
+      "destination_blob": "3d80ee90b0078b9f55651b5bb085227c5e53cd06",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/scope.json",
+      "source_blob": "f0d3eb9a1016b64ee4b4fed914290048133fa7e5",
+      "bytes": 768,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p7/scope.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/source-check.json",
+      "source_blob": "56d71b02bfaab5dee7fdaae29f7ade3b4dacdad4",
+      "bytes": 1353,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p7/source-check.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/test.log",
+      "source_blob": "40a0ddf81240d4b9e8f9270e83b8f212a4d1b25a",
+      "bytes": 1314,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p7/test.log"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/validation.json",
+      "source_blob": "42459f7b25e71cafc06d668576a7b0bcf5a55202",
+      "bytes": 374,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-14-body-p7/spykorbe/reports/body-p7/validation.json",
+      "destination_blob": "42459f7b25e71cafc06d668576a7b0bcf5a55202",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p7/spykorbe/tests/test_body.py",
+      "source_blob": "94364c85e9cc05e19e99c09cf7b2f26d5166f8a0",
+      "bytes": 3778,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/tests/test_body.py"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/body/capture_gate.py",
+      "source_blob": "3b85958263b84562ec6245d96b70535f20092239",
+      "bytes": 3051,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/body/capture_gate.py"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/cognition/body_world.py",
+      "source_blob": "961d2a90bd1369c74e8af67a0a6c2ab39a1a61db",
+      "bytes": 10782,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/cognition/body_world.py"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/README.md",
+      "source_blob": "e56e76f28ddfd52556a55710fb3dd96d9b5030ee",
+      "bytes": 6114,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p72/README.md"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/manifest-post-publication.json",
+      "source_blob": "0735e37a29e6a37bc19bd5472b9e90005d85b843",
+      "bytes": 4931,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/manifest-post-publication.json",
+      "destination_blob": "0735e37a29e6a37bc19bd5472b9e90005d85b843",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/manifest.example.json",
+      "source_blob": "6627d5ba892b294a5e486606ca788489947d3524",
+      "bytes": 186,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p72/manifest.example.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/manifest.json",
+      "source_blob": "d7e5e791d4d0c1536bd89d7ecfe48b708cb9327d",
+      "bytes": 4740,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p72/manifest.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/publication-receipt.json",
+      "source_blob": "73bf51773ec1eabeb8e361103cca9a5f3d951fcb",
+      "bytes": 923,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/publication-receipt.json",
+      "destination_blob": "73bf51773ec1eabeb8e361103cca9a5f3d951fcb",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/scope.json",
+      "source_blob": "d6cc8024fc6be4d64af292ae38ac8b71fb36c6dc",
+      "bytes": 752,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p72/scope.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/source-check.json",
+      "source_blob": "58447bcc3475b6f6fca213061aca48ef40dc3035",
+      "bytes": 1115,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p72/source-check.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/summary.json",
+      "source_blob": "5cf9605cb64a2ad62804b9d57aded4b62fa36231",
+      "bytes": 4357,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p72/summary.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/test.log",
+      "source_blob": "cff9f7d706c826c48b2b03dcb28229b1b87c19b1",
+      "bytes": 2172,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p72/test.log"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/validation-post-publication.json",
+      "source_blob": "db4595d1f64ad88d0cea1049c25d17107264df95",
+      "bytes": 394,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/validation-post-publication.json",
+      "destination_blob": "db4595d1f64ad88d0cea1049c25d17107264df95",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/reports/body-p72/validation.json",
+      "source_blob": "6853638085e8d945e69498cd45a9ec585f53b3ef",
+      "bytes": 394,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p72/validation.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/tests/test_body_world.py",
+      "source_blob": "70c4c89ed8513f3109434648ab3919826f0476ce",
+      "bytes": 2746,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/tests/test_body_world.py"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-14-body-p72/spykorbe/tests/test_capture_gate.py",
+      "source_blob": "0d418591a1a7bfa849c4ad6d06da8a667df74227",
+      "bytes": 1752,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/tests/test_capture_gate.py"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/body/qualify.py",
+      "source_blob": "9a8807e0397cd32fb6454382f1d9ad9fbc29894d",
+      "bytes": 9985,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/body/qualify.py"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/README.md",
+      "source_blob": "faffe356aa573a58265cc1fabd413fe5d08cb034",
+      "bytes": 4115,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p73/README.md"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/config.example.json",
+      "source_blob": "2fcc7202b17b950154a1e3fc91361707fda4ac7d",
+      "bytes": 497,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p73/config.example.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/demo-summary.json",
+      "source_blob": "9ab867435336cd107fa0779504829114c6d5fff1",
+      "bytes": 536,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p73/demo-summary.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/manifest-post-publication.json",
+      "source_blob": "90bd40cdf94d2512365d07401487c9ebee48d07b",
+      "bytes": 4365,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/manifest-post-publication.json",
+      "destination_blob": "90bd40cdf94d2512365d07401487c9ebee48d07b",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/manifest.json",
+      "source_blob": "530fd08713872374069bfd90d8acb54143bc148c",
+      "bytes": 4170,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p73/manifest.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/publication-receipt.json",
+      "source_blob": "f9c8defcee0fd28021e6afb344ce3bd95fc4aefd",
+      "bytes": 809,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/publication-receipt.json",
+      "destination_blob": "f9c8defcee0fd28021e6afb344ce3bd95fc4aefd",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/scope.json",
+      "source_blob": "9d06795d0c2b1f5c4a4480844a16fad5ee7e3738",
+      "bytes": 613,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p73/scope.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/source-check.json",
+      "source_blob": "ad315a594db17363a48a7dd173f4650f7e53a2dd",
+      "bytes": 784,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p73/source-check.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/test.log",
+      "source_blob": "80490c0b34b4bb0fc3a8a864a6011ead8730612e",
+      "bytes": 1269,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p73/test.log"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/validation-post-publication.json",
+      "source_blob": "d65f3c032ce99a37acb9af4e632b1c6542776f83",
+      "bytes": 384,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/validation-post-publication.json",
+      "destination_blob": "d65f3c032ce99a37acb9af4e632b1c6542776f83",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/reports/body-p73/validation.json",
+      "source_blob": "5071c3dbe0bd2bf32ff0539e52b7324cb442e0a3",
+      "bytes": 394,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/reports/body-p73/validation.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "p7",
+      "source_path": "reports/spykorbe/2026-12-15-body-p73/spykorbe/tests/test_qualify.py",
+      "source_blob": "eec82b3ce71de63bda429f00c11c6b53e8559428",
+      "bytes": 6920,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/tests/test_qualify.py"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-14-synthetic-cortex-cycle1/report.md",
+      "source_blob": "c011582bc69c20d78e51f7f6f9217adea6de80e2",
+      "bytes": 7312,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-14-synthetic-cortex-cycle1/report.md",
+      "destination_blob": "c011582bc69c20d78e51f7f6f9217adea6de80e2",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-neural-architecture/relay_check.py",
+      "source_blob": "4b8994a1238c69f3bbbc49d1ae1bf91de3df7961",
+      "bytes": 3643,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-neural-architecture/relay_check.py",
+      "destination_blob": "4b8994a1238c69f3bbbc49d1ae1bf91de3df7961",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-neural-architecture/relay_results.json",
+      "source_blob": "389f072a1dd8ac2ac94c337a9083bf0f0787ee9a",
+      "bytes": 592,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-neural-architecture/relay_results.json",
+      "destination_blob": "389f072a1dd8ac2ac94c337a9083bf0f0787ee9a",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-neural-architecture/report.md",
+      "source_blob": "28dc09999a7d2a75c006af951e66418d23bd13be",
+      "bytes": 19046,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-neural-architecture/report.md",
+      "destination_blob": "28dc09999a7d2a75c006af951e66418d23bd13be",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-neural-architecture/scope.json",
+      "source_blob": "7f28240a14b96cff494644f674d890f54f80fb0b",
+      "bytes": 710,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-neural-architecture/scope.json",
+      "destination_blob": "7f28240a14b96cff494644f674d890f54f80fb0b",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-neural-architecture/two_snn_check.py",
+      "source_blob": "a93970a53ccbce7a5b4191341216aee5b26154a2",
+      "bytes": 1690,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-neural-architecture/two_snn_check.py",
+      "destination_blob": "a93970a53ccbce7a5b4191341216aee5b26154a2",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-neural-architecture/two_snn_results.json",
+      "source_blob": "41bac96876b5ac4ea1cde4f7bf531eece3163c28",
+      "bytes": 344,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-neural-architecture/two_snn_results.json",
+      "destination_blob": "41bac96876b5ac4ea1cde4f7bf531eece3163c28",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-neural-architecture/verification.json",
+      "source_blob": "cb3bee1319da0155894b0c1221f4e4a03ff4e29a",
+      "bytes": 4916,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-neural-architecture/verification.json",
+      "destination_blob": "cb3bee1319da0155894b0c1221f4e4a03ff4e29a",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-audit/inventory.json",
+      "source_blob": "1d6ffa48ab9497c5baa68bd5a6a23172a2e6939b",
+      "bytes": 47683,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-audit/inventory.json",
+      "destination_blob": "1d6ffa48ab9497c5baa68bd5a6a23172a2e6939b",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-audit/report.md",
+      "source_blob": "705aea93dfba5a31d963c9c6859769e519f4725a",
+      "bytes": 59831,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-audit/report.md",
+      "destination_blob": "705aea93dfba5a31d963c9c6859769e519f4725a",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-audit/verification.json",
+      "source_blob": "731968168d9934beb6a1d294f0388456f177d8f8",
+      "bytes": 1261,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-audit/verification.json",
+      "destination_blob": "731968168d9934beb6a1d294f0388456f177d8f8",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-code-audit/inventory.json",
+      "source_blob": "0377281acb0f90fa9aa042b77de3731378bcace4",
+      "bytes": 46675,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-code-audit/inventory.json",
+      "destination_blob": "0377281acb0f90fa9aa042b77de3731378bcace4",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-code-audit/report.md",
+      "source_blob": "0aa30782f971d6df9a9726aab65233b597aa7e2b",
+      "bytes": 22541,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-code-audit/report.md",
+      "destination_blob": "0aa30782f971d6df9a9726aab65233b597aa7e2b",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-code-audit/scope.json",
+      "source_blob": "8cb25b5241149a52cca44d7160072c56a0e8c927",
+      "bytes": 951,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-code-audit/scope.json",
+      "destination_blob": "8cb25b5241149a52cca44d7160072c56a0e8c927",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-code-audit/verification.json",
+      "source_blob": "b2f97afc1561353ee55a824522e28ea3cdbfb8aa",
+      "bytes": 3988,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-code-audit/verification.json",
+      "destination_blob": "b2f97afc1561353ee55a824522e28ea3cdbfb8aa",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-render/observations.json",
+      "source_blob": "eaaffda5680316034dfe458676952f030687d933",
+      "bytes": 880,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-render/observations.json",
+      "destination_blob": "eaaffda5680316034dfe458676952f030687d933",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-render/report.md",
+      "source_blob": "4d70406c4b87f14674f40472003c25b3671e2016",
+      "bytes": 7168,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-render/report.md",
+      "destination_blob": "4d70406c4b87f14674f40472003c25b3671e2016",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-render/scope.json",
+      "source_blob": "1e9d1e4533f9d35e3f224b1ce8a9854c3662c7a6",
+      "bytes": 684,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-render/scope.json",
+      "destination_blob": "1e9d1e4533f9d35e3f224b1ce8a9854c3662c7a6",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-orbe-render/validation.json",
+      "source_blob": "8bc5ed69237a72935c87d8859c83d82fb3d406cb",
+      "bytes": 326,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-orbe-render/validation.json",
+      "destination_blob": "8bc5ed69237a72935c87d8859c83d82fb3d406cb",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-s3-18-sram/budget.json",
+      "source_blob": "1a68ea299c355daf3004110e70f2c23bc66cbb97",
+      "bytes": 261,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-s3-18-sram/budget.json",
+      "destination_blob": "1a68ea299c355daf3004110e70f2c23bc66cbb97",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-s3-18-sram/report.md",
+      "source_blob": "bb5840649184e3e1a358b275e6a3d89714cc0e34",
+      "bytes": 12429,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-s3-18-sram/report.md",
+      "destination_blob": "bb5840649184e3e1a358b275e6a3d89714cc0e34",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-muse-s3-18-sram/verification.json",
+      "source_blob": "8d8828193af6196f17ffd2259532a65006df88de",
+      "bytes": 2862,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-muse-s3-18-sram/verification.json",
+      "destination_blob": "8d8828193af6196f17ffd2259532a65006df88de",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-synthetic-cortex-cycle2/report.md",
+      "source_blob": "893c4b83772e9c6895e0332c6737177c0a3d15d1",
+      "bytes": 4169,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-synthetic-cortex-cycle2/report.md",
+      "destination_blob": "893c4b83772e9c6895e0332c6737177c0a3d15d1",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "studies",
+      "source_path": "reports/spykorbe/2026-12-15-synthetic-sensor-gap/report.md",
+      "source_blob": "85f566b32c3b8cd378f08380edb0a2fe0569edf3",
+      "bytes": 3522,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-15-synthetic-sensor-gap/report.md",
+      "destination_blob": "85f566b32c3b8cd378f08380edb0a2fe0569edf3",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/49_SNN_AUTONOME_100.md",
+      "source_blob": "0cab126eacd29861afa91cc34ec24a5dd5478a0d",
+      "bytes": 28139,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/49_SNN_AUTONOME_100.md",
+      "destination_blob": "0cab126eacd29861afa91cc34ec24a5dd5478a0d",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/50_RESULTATS_V16_AUTONOME.md",
+      "source_blob": "81a9cede86b095b6a28f7076c14cceac4d0a6322",
+      "bytes": 9438,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/50_RESULTATS_V16_AUTONOME.md",
+      "destination_blob": "81a9cede86b095b6a28f7076c14cceac4d0a6322",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/57_PREUVES_COMPLETES_FONCTIONS.md",
+      "source_blob": "1a6520924862018e5b57935be09098caf1a2f2eb",
+      "bytes": 12959,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/57_PREUVES_COMPLETES_FONCTIONS.md",
+      "destination_blob": "1a6520924862018e5b57935be09098caf1a2f2eb",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/D3_RESULTATS_PARTIELS.md",
+      "source_blob": "befda434e2d8b1e7eab81ab96436188dd0537a29",
+      "bytes": 5950,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/D3_RESULTATS_PARTIELS.md",
+      "destination_blob": "befda434e2d8b1e7eab81ab96436188dd0537a29",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/GENESIS_META_V12_3.py",
+      "source_blob": "91cc71e8e7f4cd80be8715a30ab8253f3fe52051",
+      "bytes": 2334,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/GENESIS_META_V12_3.py",
+      "destination_blob": "91cc71e8e7f4cd80be8715a30ab8253f3fe52051",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/SNN_MASTER_2026.py",
+      "source_blob": "4169c0dadfdb89ea96081a90efa80c229f8dd533",
+      "bytes": 5433,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/SNN_MASTER_2026.py",
+      "destination_blob": "4169c0dadfdb89ea96081a90efa80c229f8dd533",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/Texte collé(20261213-102556).txt",
+      "source_blob": "0cf2382ba331822805b946d9c0f8b0407481161f",
+      "bytes": 69614,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/Texte collé(20261213-102556).txt",
+      "destination_blob": "0ebfaf96d6970c7b4a9d077272a49c4c23d21266",
+      "existing_paths": [],
+      "status": "redacted"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/Texte collé(20261214-173837).txt",
+      "source_blob": "a0a6153732a01280dabcb78027b94190fd205111",
+      "bytes": 11630,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/Texte collé(20261214-173837).txt",
+      "destination_blob": "a0a6153732a01280dabcb78027b94190fd205111",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/UNIFIED_NEURAL_SYSTEM_v2.py",
+      "source_blob": "be8f1ed451602b0445e958669df070ed4bce7c77",
+      "bytes": 49316,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/UNIFIED_NEURAL_SYSTEM_v2.py",
+      "destination_blob": "be8f1ed451602b0445e958669df070ed4bce7c77",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/auto_max_n.py",
+      "source_blob": "8eae284feedc785045dae5cff09b4ea7d4c446d1",
+      "bytes": 9282,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/auto_max_n.py",
+      "destination_blob": "8eae284feedc785045dae5cff09b4ea7d4c446d1",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/benchmark_19_snn.py",
+      "source_blob": "714e3fd914db6eb4fc6f940b0b9267e7db84d817",
+      "bytes": 24982,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/benchmark_19_snn.py",
+      "destination_blob": "714e3fd914db6eb4fc6f940b0b9267e7db84d817",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/cognitive_snn(1).py",
+      "source_blob": "4f5d65f7001bbd7caea721eb012a5af75cf16e5a",
+      "bytes": 58401,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/cognitive_snn(1).py",
+      "destination_blob": "4f5d65f7001bbd7caea721eb012a5af75cf16e5a",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/consciousness_c13.py",
+      "source_blob": "f226213c277af7e40fb1fb6d29b8fdd631bb0884",
+      "bytes": 50586,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/consciousness_c13.py",
+      "destination_blob": "f226213c277af7e40fb1fb6d29b8fdd631bb0884",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/cpu_orchestrator.py",
+      "source_blob": "d8e234537de13508c2ccb67b88212042a772bc61",
+      "bytes": 16094,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/cpu_orchestrator.py",
+      "destination_blob": "d8e234537de13508c2ccb67b88212042a772bc61",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/dale_fastflow_runner.py",
+      "source_blob": "bfaae9e9d9bfbee5bfc0019ce64431f6bbfebcd8",
+      "bytes": 22987,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/dale_fastflow_runner.py",
+      "destination_blob": "bfaae9e9d9bfbee5bfc0019ce64431f6bbfebcd8",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/debug_silent_snn.py",
+      "source_blob": "6e833ee2fb96a80f9b5f62506bf6ec2b99792433",
+      "bytes": 3003,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/debug_silent_snn.py",
+      "destination_blob": "6e833ee2fb96a80f9b5f62506bf6ec2b99792433",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/device_registry.py",
+      "source_blob": "16c72699d7fe979d087e44ea4676afe9036de099",
+      "bytes": 50404,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/device_registry.py",
+      "destination_blob": "16c72699d7fe979d087e44ea4676afe9036de099",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/dynamic_izhikevich.py",
+      "source_blob": "964f23a7b79e8444ad15b7db68c260e9bad1137c",
+      "bytes": 10249,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/dynamic_izhikevich.py",
+      "destination_blob": "964f23a7b79e8444ad15b7db68c260e9bad1137c",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/dynamic_lif.py",
+      "source_blob": "53b67aa7849484634458bb877395743c2337aecf",
+      "bytes": 30927,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/dynamic_lif.py",
+      "destination_blob": "53b67aa7849484634458bb877395743c2337aecf",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/dynamicgrowth_onnx.py",
+      "source_blob": "825efd73fbef7a72b6c900019a4862e5ee1a6035",
+      "bytes": 5770,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/dynamicgrowth_onnx.py",
+      "destination_blob": "825efd73fbef7a72b6c900019a4862e5ee1a6035",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/emotional_interconnect_bus.py",
+      "source_blob": "8b75499ae904d29a91ce3d9051519a26b2918c0c",
+      "bytes": 29464,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/emotional_interconnect_bus.py",
+      "destination_blob": "8b75499ae904d29a91ce3d9051519a26b2918c0c",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/emotional_interconnect_bus_optimized.py",
+      "source_blob": "48885f9ab026bf80f75640839e360ec6967e596a",
+      "bytes": 34394,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/emotional_interconnect_bus_optimized.py",
+      "destination_blob": "48885f9ab026bf80f75640839e360ec6967e596a",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/genesis_v16_autonome.py",
+      "source_blob": "9da00bc93be7393af658f8ec314b5b4f6d03fa11",
+      "bytes": 18523,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/genesis_v16_autonome.py",
+      "destination_blob": "9da00bc93be7393af658f8ec314b5b4f6d03fa11",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/hardware_autoscaler_v2.py",
+      "source_blob": "a3a2feaa42e6a73c8258ab97fb45ca3316a8dd54",
+      "bytes": 10183,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/hardware_autoscaler_v2.py",
+      "destination_blob": "a3a2feaa42e6a73c8258ab97fb45ca3316a8dd54",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/homeostasis.py",
+      "source_blob": "ac6734fcddab1ca409a0e69f00eb6466245edb9e",
+      "bytes": 7212,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/homeostasis.py",
+      "destination_blob": "ac6734fcddab1ca409a0e69f00eb6466245edb9e",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/hybrid_autoscaler.py",
+      "source_blob": "2e68566229bd8a38019157773357c3f9dab2d033",
+      "bytes": 12250,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/hybrid_autoscaler.py",
+      "destination_blob": "2e68566229bd8a38019157773357c3f9dab2d033",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/m11_m12_integration.py",
+      "source_blob": "04262e27feee65b701cf6ad5d3f3b9e2ffd9b8b3",
+      "bytes": 6078,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/m11_m12_integration.py",
+      "destination_blob": "04262e27feee65b701cf6ad5d3f3b9e2ffd9b8b3",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/multi_snn_manager.py",
+      "source_blob": "395e8b39f2b058fdb1c36376c0f4eb84bbba9337",
+      "bytes": 10754,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/multi_snn_manager.py",
+      "destination_blob": "395e8b39f2b058fdb1c36376c0f4eb84bbba9337",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/ofa_hardware(2).py",
+      "source_blob": "c094ec53d45e78a7a73e53bea2a608368143d18c",
+      "bytes": 11761,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/ofa_hardware(2).py",
+      "destination_blob": "c094ec53d45e78a7a73e53bea2a608368143d18c",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/predictive_coding.py",
+      "source_blob": "98cd2c2d9096537738531d24f26cbba3ba5e8fd9",
+      "bytes": 14320,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/predictive_coding.py",
+      "destination_blob": "98cd2c2d9096537738531d24f26cbba3ba5e8fd9",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/sparse_kernels.py",
+      "source_blob": "1f0ad9bcfdb6632c0a5dcaa411fd0bca383e54c4",
+      "bytes": 8065,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/sparse_kernels.py",
+      "destination_blob": "1f0ad9bcfdb6632c0a5dcaa411fd0bca383e54c4",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/spiking_llm_ttfs.py",
+      "source_blob": "4d030021c06758c34ef94ef820bc17b56c5afa8c",
+      "bytes": 12942,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/spiking_llm_ttfs.py",
+      "destination_blob": "4d030021c06758c34ef94ef820bc17b56c5afa8c",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/synaptic_delays.py",
+      "source_blob": "e995e1cb3bbaf8a8446831fed2a09896da1378d6",
+      "bytes": 1797,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/synaptic_delays.py",
+      "destination_blob": "e995e1cb3bbaf8a8446831fed2a09896da1378d6",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/thalamus.py",
+      "source_blob": "69fd2a96bb75d1ee261c033a5a8e8cb8a2c8fe8d",
+      "bytes": 10238,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/thalamus.py",
+      "destination_blob": "69fd2a96bb75d1ee261c033a5a8e8cb8a2c8fe8d",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/topology_generator.py",
+      "source_blob": "275199b87183a3b66113621c8d9172a08cf7ac3d",
+      "bytes": 14585,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/topology_generator.py",
+      "destination_blob": "275199b87183a3b66113621c8d9172a08cf7ac3d",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/toposnn_hybrid_pro_final(1).py",
+      "source_blob": "ee97b038649ac6c8d5507047411192a365326a55",
+      "bytes": 23956,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/toposnn_hybrid_pro_final(1).py",
+      "destination_blob": "ee97b038649ac6c8d5507047411192a365326a55",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "originals",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/originals/true_autoscaler.py",
+      "source_blob": "9dc96659f1ace61eba6ae4c4e61c2be8acc65d33",
+      "bytes": 6913,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/originals/true_autoscaler.py",
+      "destination_blob": "9dc96659f1ace61eba6ae4c4e61c2be8acc65d33",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-body-model-oem/nexus-crosswalk.md",
+      "source_blob": "e6af64c7a70786d0b1b34bf1fa128100c36c2b7f",
+      "bytes": 2721,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-body-model-oem/nexus-crosswalk.md",
+      "destination_blob": "e6af64c7a70786d0b1b34bf1fa128100c36c2b7f",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-body-model-oem/report.md",
+      "source_blob": "9253a263e31e39f4beb2870ee5f68de25fe6c0f5",
+      "bytes": 6603,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-body-model-oem/report.md",
+      "destination_blob": "9253a263e31e39f4beb2870ee5f68de25fe6c0f5",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-genesis-check.py",
+      "source_blob": "194fd5f3d3ef5d92a247b336c3328af0d48c36ec",
+      "bytes": 3566,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-genesis-check.py",
+      "destination_blob": "194fd5f3d3ef5d92a247b336c3328af0d48c36ec",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-genesis-checks.json",
+      "source_blob": "419f19072a719a13952d26b49c4cb42656c620b7",
+      "bytes": 2533,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-genesis-checks.json",
+      "destination_blob": "419f19072a719a13952d26b49c4cb42656c620b7",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-genesis.md",
+      "source_blob": "cec23a156746a0dc280bf26600827ab07d997e3d",
+      "bytes": 8004,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-genesis.md",
+      "destination_blob": "cec23a156746a0dc280bf26600827ab07d997e3d",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-jarvix-cortex-checks.json",
+      "source_blob": "2d521e7d937b8556f90cbf3eec1ff64ebb9c8fa7",
+      "bytes": 3710,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-jarvix-cortex-checks.json",
+      "destination_blob": "2d521e7d937b8556f90cbf3eec1ff64ebb9c8fa7",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-jarvix-cortex.md",
+      "source_blob": "ee2145132730cea863c57d46a6077f10050b79f1",
+      "bytes": 8989,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-jarvix-cortex.md",
+      "destination_blob": "ee2145132730cea863c57d46a6077f10050b79f1",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-sosc-adaptatif/check.py",
+      "source_blob": "0bb242c4ec050c835ea30643f1c171e15178af3e",
+      "bytes": 9792,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-sosc-adaptatif/check.py",
+      "destination_blob": "0bb242c4ec050c835ea30643f1c171e15178af3e",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-sosc-adaptatif/checks.json",
+      "source_blob": "9f22edb5eb08574a88ef6742bae83787dc7b47f9",
+      "bytes": 6344,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-sosc-adaptatif/checks.json",
+      "destination_blob": "9f22edb5eb08574a88ef6742bae83787dc7b47f9",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-sosc-adaptatif/inventory.json",
+      "source_blob": "96f95d56086fa258fbeaa6467ea1b4be2f48c88a",
+      "bytes": 3076,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-sosc-adaptatif/inventory.json",
+      "destination_blob": "96f95d56086fa258fbeaa6467ea1b4be2f48c88a",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-sosc-adaptatif/manifest.json",
+      "source_blob": "2c62166607ee3d24e13524ff8139a35dbe973870",
+      "bytes": 4419,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-sosc-adaptatif/manifest.json",
+      "destination_blob": "2c62166607ee3d24e13524ff8139a35dbe973870",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-sosc-adaptatif/report.md",
+      "source_blob": "271d020bce89b5765c7e60a284bf1e2351053e99",
+      "bytes": 13844,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-sosc-adaptatif/report.md",
+      "destination_blob": "271d020bce89b5765c7e60a284bf1e2351053e99",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-sosc-adaptatif/scope.json",
+      "source_blob": "d24a0fe76ae320e22ba3e1e1466aaa1e4c6473ef",
+      "bytes": 707,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-sosc-adaptatif/scope.json",
+      "destination_blob": "d24a0fe76ae320e22ba3e1e1466aaa1e4c6473ef",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-heritage-sosc-adaptatif/validation.json",
+      "source_blob": "20cd735781f3b7c5e0b1a5d00d386652fdb14127",
+      "bytes": 356,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-heritage-sosc-adaptatif/validation.json",
+      "destination_blob": "20cd735781f3b7c5e0b1a5d00d386652fdb14127",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snapdragon-htp-v81/receipt.json",
+      "source_blob": "04628782ec41e2399278032a83de049f4cd3294c",
+      "bytes": 1157,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snapdragon-htp-v81/receipt.json",
+      "destination_blob": "04628782ec41e2399278032a83de049f4cd3294c",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snapdragon-htp-v81/report.md",
+      "source_blob": "7a80f29dd9196593ee794dbde842522ce5e9a626",
+      "bytes": 8524,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snapdragon-htp-v81/report.md",
+      "destination_blob": "7a80f29dd9196593ee794dbde842522ce5e9a626",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snapdragon-port-v1/checks.json",
+      "source_blob": "cd2baa5286031aa48e8796b240d26fe0ccd84c81",
+      "bytes": 1378,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snapdragon-port-v1/checks.json",
+      "destination_blob": "cd2baa5286031aa48e8796b240d26fe0ccd84c81",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snapdragon-port-v1/code.tar.xz",
+      "source_blob": "c7b270027ba60c61fe8dfd45fc9c93b9675db674",
+      "bytes": 9072,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [],
+      "status": "pending"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snapdragon-port-v1/report.md",
+      "source_blob": "ac641068b5cba6ccec4f8a9111fb20e8aff4e113",
+      "bytes": 5092,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snapdragon-port-v1/report.md",
+      "destination_blob": "ac641068b5cba6ccec4f8a9111fb20e8aff4e113",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snapdragon-port-v1/test.log",
+      "source_blob": "3cc958aadbc7da1d50ff8f89036b72b53212d0be",
+      "bytes": 1215,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snapdragon-port-v1/test.log",
+      "destination_blob": "3cc958aadbc7da1d50ff8f89036b72b53212d0be",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snn-alternatives/manifest.json",
+      "source_blob": "6196912dfeecbed75a746a24dab5047fa4df0ac1",
+      "bytes": 1700,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snn-alternatives/manifest.json",
+      "destination_blob": "6196912dfeecbed75a746a24dab5047fa4df0ac1",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snn-alternatives/report.md",
+      "source_blob": "b200a49245d29df5e786498ea9c1476e0e5d6469",
+      "bytes": 5503,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snn-alternatives/report.md",
+      "destination_blob": "b200a49245d29df5e786498ea9c1476e0e5d6469",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snn-alternatives/scope.json",
+      "source_blob": "d399740b765653a89a9e4b8ce776680c7f4134cb",
+      "bytes": 465,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snn-alternatives/scope.json",
+      "destination_blob": "d399740b765653a89a9e4b8ce776680c7f4134cb",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-snn-alternatives/validation.json",
+      "source_blob": "9aeac34f81f1b1ff218ea9ce48a1a453c65d16f8",
+      "bytes": 319,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-snn-alternatives/validation.json",
+      "destination_blob": "9aeac34f81f1b1ff218ea9ce48a1a453c65d16f8",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/check.py",
+      "source_blob": "8798d4ca1c99511d0c47997a2aca8eb9b2ed0abc",
+      "bytes": 5519,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/check.py",
+      "destination_blob": "8798d4ca1c99511d0c47997a2aca8eb9b2ed0abc",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/checks.json",
+      "source_blob": "fd5ad4c990a1ae56f2ffb95cb902e1006c447d78",
+      "bytes": 3362,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/checks.json",
+      "destination_blob": "fd5ad4c990a1ae56f2ffb95cb902e1006c447d78",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/manifest.json",
+      "source_blob": "41240da7241d1c294a0da036928e358468056018",
+      "bytes": 4227,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/manifest.json",
+      "destination_blob": "41240da7241d1c294a0da036928e358468056018",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/mirror-checks.json",
+      "source_blob": "e7098d603828f2a80a8487c2e790fb8c4422c042",
+      "bytes": 183,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/mirror-checks.json",
+      "destination_blob": "e7098d603828f2a80a8487c2e790fb8c4422c042",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/report.md",
+      "source_blob": "bcb3e39bc598a47f846e1c8b553d0bc98e9304f9",
+      "bytes": 8798,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/report.md",
+      "destination_blob": "bcb3e39bc598a47f846e1c8b553d0bc98e9304f9",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/scope.json",
+      "source_blob": "2734a25777b23fce9d7f8ba9216d16b9f59e5c39",
+      "bytes": 766,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/scope.json",
+      "destination_blob": "2734a25777b23fce9d7f8ba9216d16b9f59e5c39",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/test-webgpu-mirror.mjs",
+      "source_blob": "bd6342488028a1d1281ae801957461db81dfbb52",
+      "bytes": 1275,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/test-webgpu-mirror.mjs",
+      "destination_blob": "bd6342488028a1d1281ae801957461db81dfbb52",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/validation.json",
+      "source_blob": "2ce2fe23387cd74db2f2ce5557b56c0f48329761",
+      "bytes": 374,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/validation.json",
+      "destination_blob": "2ce2fe23387cd74db2f2ce5557b56c0f48329761",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/webgpu-probe.json",
+      "source_blob": "cc8ab3e350a222d7758276e3d5bbd898c1dcc572",
+      "bytes": 173,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/webgpu-probe.json",
+      "destination_blob": "cc8ab3e350a222d7758276e3d5bbd898c1dcc572",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-sosc-webgpu-topologie/webgpu-simplex.mjs",
+      "source_blob": "a5b895d1bb7fcbe1cf3e482bc094ef8f6d3c360d",
+      "bytes": 6560,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-sosc-webgpu-topologie/webgpu-simplex.mjs",
+      "destination_blob": "a5b895d1bb7fcbe1cf3e482bc094ef8f6d3c360d",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/README.md",
+      "source_blob": "1ca4f11e320dfab5a8a1e519d3ef6ad3486e1eb6",
+      "bytes": 636,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/README.md",
+      "destination_blob": "1ca4f11e320dfab5a8a1e519d3ef6ad3486e1eb6",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-source-snapshot/inventory.json",
+      "source_blob": "ea9221e4c4e253b621bb0a5234cc731f46ff97e0",
+      "bytes": 5842,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-source-snapshot/inventory.json",
+      "destination_blob": "ea9221e4c4e253b621bb0a5234cc731f46ff97e0",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-orbe-baseline/receipt.json",
+      "source_blob": "9559596893916e2cd217a5d940126aa8ffac35d0",
+      "bytes": 1942,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe-orbe-baseline/receipt.json",
+      "destination_blob": "9559596893916e2cd217a5d940126aa8ffac35d0",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-orbe-baseline/report.md",
+      "source_blob": "c51012efaaeeb07130ee667ffba875be6d302526",
+      "bytes": 3605,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe-orbe-baseline/report.md",
+      "destination_blob": "c51012efaaeeb07130ee667ffba875be6d302526",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-plan/PLAN_PROJET.md",
+      "source_blob": "4510ae29db9e37e2613a8c579691c68c3442bac3",
+      "bytes": 11358,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/plan/PLAN_PROJET.md"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-plan/evidence-receipt.json",
+      "source_blob": "7e2fe2ca431a58284016ca659d298385dae48082",
+      "bytes": 1251,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe-plan/evidence-receipt.json",
+      "destination_blob": "7e2fe2ca431a58284016ca659d298385dae48082",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-publication/manifest.json",
+      "source_blob": "3d986cddac0abc6e1c8e21bec16c34651939e430",
+      "bytes": 3214,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe-publication/manifest.json",
+      "destination_blob": "3d986cddac0abc6e1c8e21bec16c34651939e430",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-publication/receipt.json",
+      "source_blob": "c5c11e8db5c363a0e8fb20731f52f2696b23257c",
+      "bytes": 7092,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe-publication/receipt.json",
+      "destination_blob": "c5c11e8db5c363a0e8fb20731f52f2696b23257c",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-publication/scope.json",
+      "source_blob": "a69ebe09e18b7ac4ada5db2ab3e588854ab36793",
+      "bytes": 784,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/publication/scope.json"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-publication/summary.md",
+      "source_blob": "f30148b9828d297cc59f7ae3d53ca4ab38f494aa",
+      "bytes": 934,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe-publication/summary.md",
+      "destination_blob": "f30148b9828d297cc59f7ae3d53ca4ab38f494aa",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-publication/validation.json",
+      "source_blob": "55fe1e01b9777084ce9b4d421a2f10d85abcd284",
+      "bytes": 326,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe-publication/validation.json",
+      "destination_blob": "55fe1e01b9777084ce9b4d421a2f10d85abcd284",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe-publication/verification.log",
+      "source_blob": "0848ded7a833e2c6afe32fd00e7218dae3d4e2ff",
+      "bytes": 1255,
+      "destination": null,
+      "destination_blob": null,
+      "existing_paths": [
+        "spykorbe/publication/verification.log"
+      ],
+      "status": "already_present"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe/local-artifacts.json",
+      "source_blob": "ea4d2a737e54297df48289bc6825a72f4800ffe6",
+      "bytes": 1231,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe/local-artifacts.json",
+      "destination_blob": "ea4d2a737e54297df48289bc6825a72f4800ffe6",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "heritage",
+      "source_path": "reports/orbe/2026-12-14-spykorbe/summary.md",
+      "source_blob": "e3533682e40067efa0c50cecc4e90bd5ca3c2f5f",
+      "bytes": 6547,
+      "destination": "docs/knowledge/archive/reports/orbe/2026-12-14-spykorbe/summary.md",
+      "destination_blob": "e3533682e40067efa0c50cecc4e90bd5ca3c2f5f",
+      "existing_paths": [],
+      "status": "identical"
+    },
+    {
+      "group": "capture",
+      "source_path": "reports/spykorbe/2026-12-14-capture-qc-trace.md",
+      "source_blob": "6e856027d51a988ac2a9fd7031db72ddee57d041",
+      "bytes": 475,
+      "destination": "docs/knowledge/archive/reports/spykorbe/2026-12-14-capture-qc-trace.md",
+      "destination_blob": "6e856027d51a988ac2a9fd7031db72ddee57d041",
+      "existing_paths": [],
+      "status": "identical"
+    }
+  ],
+  "notes": [
+    "Un seul champ e-mail personnel masque dans la source texte; le blob original reste dans MemLLM.",
+    "Les archives sont documentaires, non integrees au moteur.",
+    "Les preuves anciennes restent historiques."
+  ]
+}

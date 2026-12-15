@@ -1,0 +1,20 @@
+test_batch_and_truthful_metrics (__main__.PortTests.test_batch_and_truthful_metrics) ... ok
+test_dale_and_diagonal (__main__.PortTests.test_dale_and_diagonal) ... ok
+test_explicit_fallback (__main__.PortTests.test_explicit_fallback) ... ok
+test_flow_spike_y (__main__.PortTests.test_flow_spike_y) ... ok
+test_frame_gap_reset (__main__.PortTests.test_frame_gap_reset) ... ok
+test_invalid_inputs (__main__.PortTests.test_invalid_inputs) ... ok
+test_motion_axes (__main__.PortTests.test_motion_axes) ... ok
+test_optional_gpu_parity (__main__.PortTests.test_optional_gpu_parity) ... skipped 'platform count: CL error -1001'
+test_pilot_no_sensors (__main__.PortTests.test_pilot_no_sensors) ... ok
+test_pilot_real_inputs (__main__.PortTests.test_pilot_real_inputs) ... ok
+test_provenance (__main__.PortTests.test_provenance) ... ok
+test_quiet_refractory_and_mask (__main__.PortTests.test_quiet_refractory_and_mask) ... ok
+test_real_pcm_only (__main__.PortTests.test_real_pcm_only) ... ok
+test_recurrence (__main__.PortTests.test_recurrence) ... ok
+test_static_flow (__main__.PortTests.test_static_flow) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.068s
+
+OK (skipped=1)

@@ -1,0 +1,35 @@
+{
+  "subject": "Tagman45/Orbe",
+  "branch": "integration/agent-core-jarvix-audit-20261214",
+  "commit": "1231c7d7d7fc4f4c5d6eec472c8b6e2758108561",
+  "parent": "591d84db519c329722c268dee2ea0a80d4876d26",
+  "main_unchanged": "f6406d66d5567b1f59ac7712fe994529a3729643",
+  "unchanged_blobs": 190,
+  "added_blobs": 5,
+  "readback": {
+    "snn_htp_probe.cpp": "d2aaf1b163b2e3d61ec0922aa28eeaa496403188",
+    "CMakeLists.txt": "1d1b0b135ca90c5312a8f179facac8c8503e9bac",
+    "check_no_htp.cmake": "1898a4371b85f9a1e908b020ab137d91e3e8469b",
+    "README.md": "32ccb64748e9479fbd9ef57b7e069e8be5b89b7d",
+    "reference-test.log": "91503b75dfc58f9c35cfc5ce2174636c407310c8"
+  },
+  "host": {
+    "tests_passed": 2,
+    "tests_total": 2,
+    "arithmetic_cases": 4160,
+    "spikes": 51,
+    "causal_spike_differences": 1
+  },
+  "htp_physical": "OPEN",
+  "local_structural_validation": {
+    "status": "STRUCTURAL_CHECK_PASSED",
+    "mode": "archive",
+    "required_unresolved_ids": [
+      "R5",
+      "R6",
+      "R7"
+    ],
+    "note": "Before archive publication; structural validation does not establish hardware execution."
+  },
+  "runtime_recall": "NOT_TESTED"
+}

@@ -1,0 +1,39 @@
+{
+  "environment": {
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "clang": "17.0.0"
+  },
+  "source_snapshot_commit": "719869248725e814241ea05fc2e87d275c663f05",
+  "source_count": 37,
+  "source_bytes": 710933,
+  "source_blob_matches": 37,
+  "local_tests": {
+    "total": 15,
+    "pass": 14,
+    "skip": 1,
+    "fail": 0,
+    "gpu_skip": "platform count: CL error -1001",
+    "kernel_syntax": "clang -x cl -cl-std=CL1.2 -fsyntax-only kernels.cl PASS"
+  },
+  "hardware": {
+    "android_arm64": "OPEN",
+    "adreno": "OPEN",
+    "hexagon_v81": "OPEN",
+    "opencv_fastcv": "OPEN"
+  },
+  "code_archive": {
+    "git_blob_sha1": "c7b270027ba60c61fe8dfd45fc9c93b9675db674",
+    "sha256": "ff7af26a901da8402060a05b80ca1dcb48d6fa6771ba61ecf3b0a5dde51e90d9",
+    "bytes": 9072
+  },
+  "code_sha256": {
+    "kernels.cl": "60bae6639618c3dc247e1b028be985d5a36696f3e456df79ecc1e386e525c89f",
+    "opencl_backend.py": "b4a1241532895f1ad5f710d1a6d10d1bfcfd4e25d5ccb8acafcc5d3575773002",
+    "ofa_snapdragon.py": "ca46cbc052905a8a95718537471e06d3e92077d492082ce3f164c478253f8a34",
+    "toposnn_snapdragon.py": "264caf067cd4d1268e791906c220a5a4613e3749448e1901c1bfea3726ffab9a",
+    "perception_cortex.py": "85cc81a67b25e63a904b8b8383b5bdbacc58daf73575f6c8a29d611d8ec863c4",
+    "test_port.py": "1def914248eabd829d2147c94a71e4e05221f0272b5da1d7b8d362b10ce3c1d9"
+  }
+}

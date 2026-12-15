@@ -1,0 +1,115 @@
+
+ Les pièges techniques à éviter
+
+Avant d'écrire le code, trois blocages classiques empêchent l'émergence autonome des 11 dimensions :
+1. L'explosion ou l'extinction du signal. Sans régulation, la règle STDP fait tendre tous les poids synaptiques soit vers \(0\), soit vers le maximum (\(w_{max}\)). Il faut implémenter un échelonnement synaptique (Synaptic Scaling) toutes les \(X\) millisecondes : on divise les poids entrants de chaque neurone par leur somme pour garder une énergie constante.
+2. Le manque de structure temporelle. Si vous injectez du bruit aléatoire (PoissonGroup uniforme), le réseau restera plat. Il faut injecter des vagues séquentielles (par exemple, activer des groupes de neurones d'entrée dans un ordre précis, \(A \rightarrow B \rightarrow C \dots\), avec un décalage de \(2\text{ à }5\text{ ms}\)) pour amorcer les cascades directionnelles.
+3. La barrière combinatoire. Un simplexe de dimension 11 exige 12 neurones liés par \(\frac{12 \times 11}{2} = 66\) connexions orientées dans le même sens hiérarchique. Avec une densité de connexion initiale de 15 %, la probabilité que cela arrive par pur hasard est infime (\(0,15^{66} \approx 10^{-55}\)). C'est le recâblage structurel (pruning des synapses faibles + création de nouvelles synapses entre neurones actifs) qui permet de franchir ce mur.
+
+Étape 2 : Implémentation du SNN autonome (Python / Brian 2)
+
+Ce squelette met en place un réseau de 5 000 neurones (80 % excitateurs, 20 % inhibiteurs) avec seuils adaptatifs, règle STDP asymétrique et normalisation homéostatique.
+• 1. Équations neuronales. Définissez le potentiel de membrane \(V\) avec une fuite temporelle (\(\tau_m \approx 20\text{ ms}\)) et une variable de seuil dynamique \(V_{th}\) qui augmente à chaque décharge (spike) puis décroît lentement (\(\tau_{th} \approx 200\text{ ms}\)) pour forcer la rotation des neurones actifs.
+• 2. Plasticité locale (STDP). Créez les synapses excitatrices avec deux traces événementielles (trace_avant et trace_apres). Lorsqu'une impulsion arrive avant la décharge du neurone cible, augmentez le poids synaptique ; dans le cas inverse, diminuez-le.
+• 3. Régulation homéostatique. Exécutez une opération périodique (par exemple toutes les \(500\text{ ms}\) via run_regularly) qui maintient la somme des poids entrants de chaque neurone constante :
+python
+# Exemple minimal de normalisation des poids entrants par neurone cible
+somme_poids = np.bincount(synapses.j, weights=synapses.w, minlength=nb_neurones)
+facteur = cible_somme / np.maximum(somme_poids[synapses.j], 1e-6)
+synapses.w = np.clip(synapses.w * facteur, 0.0, poids_max)
+Utilisez le code avec précaution.
+• 4. Recâblage structurel (Pruning & croissance). Toutes les quelques secondes de simulation, repérez les synapses dont le poids est tombé sous un seuil minimal (ex. \(w < 0,05 \cdot w_{max}\)), réinitialisez leur poids à zéro, et redirigez-les vers des paires de neurones ayant déchargé dans une fenêtre temporelle proche.
+
+Étape 3 : Détecter les structures à 11 dimensions (pyflagser)
+
+Une fois que le réseau a tourné suffisamment longtemps pour se stabiliser, vous devez extraire sa matrice d'adjacence orientée et vérifier si des simplexes de dimension 11 ont émergé.
+Les algorithmes classiques de graphes (comme NetworkX) sont beaucoup trop lents pour chercher des cliques de taille 12 dans un graphe de 5 000 nœuds. Il faut utiliser Flagser (ou son interface Python pyflagser), spécialement optimisé pour calculer les complexes de drapeaux orientés (directed flag complexes).
+1. Filtrer le graphe. Ne conservez que les connexions excitatrices fortes (par exemple \(w > 0,6 \cdot w_{max}\)) afin de construire une matrice d'adjacence binaire \(M\) de taille \(N \times N\) (où \(M_{ij} = 1\) si \(i \rightarrow j\)).
+2. Analyser la topologie. Passez cette matrice à pyflagser pour compter le nombre de simplexes par dimension :
+python
+import pyflagser
+
+# matrice_adj : matrice carrée orientée des connexions fortes
+resultat = pyflagser.flagser_unweighted(matrice_adj, max_dimension=12)
+nombre_simplexes = resultat['cell_count']
+# nombre_simplexes[11] donne le nombre exact de structures à 11 dimensions
+Utilisez le code avec précaution.
+
+Étape 4 : Les paramètres critiques à ajuster (Tuning)
+
+Si nombre_simplexes[11] reste à 0 lors de vos premiers essais, ajustez ces trois leviers dans l'ordre :
+• La vitesse d'apprentissage (\(\eta \)). Si elle est trop faible, les structures n'ont pas le temps de se former avant que le stimulus ne change ; si elle est trop forte, le réseau oscille de manière chaotique.
+• Les délais de transmission. Ajoutez des délais synaptiques hétérogènes (entre \(1\text{ ms}\) et \(15\text{ ms}\)). Sans délais variés, la STDP peine à ordonner 12 neurones en cascade stricte sans créer de cycles (qui brisent la condition d'acyclicité locale d'un simplexe directionnel).
+• L'inhibition latérale. Si le réseau forme des blocs où tout le monde est connecté à tout le monde dans les deux sens, augmentez le poids des neurones inhibiteurs pour casser la synchronisation globale et ne laisser survivre que des chaînes directionnelles fines.
+💡 Concepts clés :
+• Complexe de drapeaux orienté (Directed Flag Complex) — Extension mathématique d'un graphe orienté où chaque groupe de \(k+1\) nœuds totalement ordonné forme une brique géométrique de dimension \(k\).
+• Échelonnement synaptique (Synaptic Scaling) — Mécanisme d'homéostasie qui ajuste proportionnellement toutes les synapses entrantes d'un neurone pour stabiliser son taux de décharge moyen.
+Souhaitez-vous que l'on se concentre maintenant sur :
+Le générateur de stimuli (comment encoder des signaux temporels structurés en Python pour amorcer ces cascades)L'optimisation des performances (comment faire tourner une simulation de 5 000 à 10 000 neurones rapidement sur CPU/GPU)
+Les réponses de l'IA peuvent contenir des erreurs. En savoir plus
++ 3
+• 
+Laboratoire Albert Fert
+Réseaux de neurones à l'échelle nano. Quels modèles d ...
+9 sept. 2022 — Le but de la thèse a été l'élaboration de nou- veaux algorithmes dédiés aux puces neuromor- phiques, conçus pour un apprentissage ...
+• 
+Brian 2
+Example: STDP — Brian 2 2.11.0.post52 documentation
+STDP Spike-timing dependent plasticity Adapted from Song, Miller and Abbott (2000) neurons = NeuronGroup(1, method='euler') S = Sy...
+• 
+GitHub
+GitHub - giotto-ai/pyflagser: Python bindings and API for the flagser C++ library (https://github.com/luetge/flagser). · GitHub
+Pyflagser is a Python API for the flagser C++ library. The library computes the homology of directed flag complexes. for Topology ...
+Tout afficher
+
+en web gpu
+
+Faire tourner un SNN auto-organisé capable de faire émerger des structures à 11 dimensions directement dans le navigateur via WebGPU est une excellente approche : vous profitez du parallélisme massif des Compute Shaders (WGSL) pour simuler des milliers de neurones en temps réel et visualiser instantanément la topologie en 3D.
+Voici l'architecture complète pour implémenter ce moteur neuronal et son détecteur topologique en WebGPU.
+
+1. L'architecture mémoire sur le GPU (Storage Buffers)
+
+En WebGPU, il ne faut jamais manipuler des objets JavaScript pour chaque neurone ou synapse. Tout doit résider dans des Storage Buffers plats pour maximiser la bande passante mémoire :
+• Buffer Neurones (N ≈ 8 192) : Trois tableaux f32 alignés (potentiel de membrane V, seuil adaptatif \(V_{th}\), et trace d'activité récente).
+• Buffer Synapses (Format CSR — Compressed Sparse Row) : Essentiel pour la performance. Au lieu d'une matrice pleine 8 192 × 8 192 (67 millions d'entrées vides), stockez uniquement les connexions actives (≈ 1,2 million) via trois tableaux :
+	• row_ptr (u32) : index de départ des synapses sortantes pour chaque neurone.
+	• col_idx (u32) : index du neurone cible.
+	• weights (f32) et delays (u32, en pas de temps Δ t).
+• Buffer des délais (Ring Buffer) : Un tableau circulaire représentant les futures millisecondes (t + 1 ms à t + 16 ms) où les impulsions sont déposées avant d'atteindre leur cible.
+
+2. Le Pipeline de calcul (Compute Shaders WGSL)
+
+Chaque pas de temps de simulation (Δ t = 0,5 ms ou 1 ms) exécute 3 passes de calcul successives dans le même GPUCommandEncoder :
+
+Passe 1 : Intégration neuronale et décharge (update_neurons.wgsl)
+
+• Dispatch : Math.ceil(N / 64) groupes de travail (workgroups).
+• Action : Chaque thread met à jour un neurone (équation LIF + fuite du seuil adaptatif). Si \(V \ge V_{th}\), le neurone émet un spike (écrit dans un buffer d'impulsions du pas courant), réinitialise V, augmente \(V_{th}\), et met à jour sa trace post-synaptique.
+
+Passe 2 : Propagation et STDP (propagate_and_stdp.wgsl)
+
+• Dispatch : Un thread par neurone ayant déchargé (ou sur l'ensemble des synapses actives).
+• Action :
+	1. Parcourt les synapses sortantes du neurone actif et injecte le courant dans le Ring Buffer au créneau t + delay.
+	2. Applique la règle STDP en parallèle : lit la trace temporelle du neurone cible pour renforcer les connexions causales (Δ t > 0) et affaiblir les connexions anti-causales (Δ t < 0).
+	3. Attention aux accès concurrents : Si plusieurs neurones ciblent la même cellule simultanément, utilisez atomicAdd (sur des entiers mis à l'échelle) pour accumuler les courants entrants sans conflit mémoire.
+
+Passe 3 : Homéostasie et Recâblage (homeostasis.wgsl)
+
+• Fréquence : Exécuté seulement toutes les 500 à 1 000 étapes (pas à chaque milliseconde).
+• Action : Normalise la somme des poids entrants par neurone (échelonnement synaptique). Si une synapse tombe sous le seuil critique, le shader remplace son col_idx par celui d'un autre neurone ayant été actif récemment (recâblage structurel dynamique).
+
+3. Détection des 11 dimensions sur GPU (Recherche de cliques)
+
+Plutôt que de rapatrier la matrice sur le CPU (ce qui bloquerait le rendu 60 FPS), vous pouvez détecter l'émergence des simplexes directement en WGSL :
+1. Filtrage binaire (Bitsets) : Construisez une matrice d'adjacence compressée où chaque ligne de 8 192 bits tient dans 256 entiers u32 (256 × 32 = 8 192). Un bit vaut 1 uniquement si la synapse est excitatrice et forte (\(w > 0,65 \cdot w_{max}\)).
+2. Algorithme de Bron-Kerbosch orienté en parallèle :
+	• Chaque workgroup prend un neurone racine v₀ et explore ses voisins sortants (v₀ → v₁).
+	• Grâce aux opérations binaires rapides du GPU (& bit-à-bit entre les lignes de la matrice et countOneBits()), le shader calcule l'intersection des voisins communs en quelques cycles d'horloge.
+	• Dès qu'une chaîne d'intersections atteint une profondeur de 11 étapes (soit 12 neurones tous connectés dans un ordre strict), le thread incrémente un compteur atomique global (atomicAdd(&simplex_count[11], 1)).
+
+4. Visualisation en temps réel (Zero-Copy)
+
+L'avantage majeur de WebGPU est que vos Storage Buffers de simulation peuvent être lus directement par vos Vertex/Fragment Shaders sans aucune copie CPU :
+• Rendu des neurones : Utilisez le rendu instancié (Instanced Rendering) pour afficher les 8 192 neurones en 3D et faire varier leur couleur/taille selon leur potentiel V(t).
+• Mise en évidence des 11 dimensions : Lorsqu'un simplexe de dimension 11 est détecté, enregistrez les IDs de ses 12 neurones dans un petit buffer dédié afin de tracer leurs 66 arêtes directionnelles en surbrillance par-dessus le reste du réseau.

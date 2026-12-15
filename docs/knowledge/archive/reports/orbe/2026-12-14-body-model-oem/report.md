@@ -1,0 +1,32 @@
+# Orbe Body — inventaire et pilotage du SM8850
+
+Date : 2026-12-14. Archive privée thématique, hors rappel automatique. Sujet : Tagman45/Orbe. Ne pas fusionner les projets Orbe, Hexora, Nexus, OP15 Toolkit et les archives OnePlus. Aucun appareil connecté, aucune modification du firmware ou des permissions OEM.
+
+## Sources relues et distinction des preuves
+
+- Orbe : https://github.com/Tagman45/Orbe/blob/1231c7d7d7fc4f4c5d6eec472c8b6e2758108561/docs/AGENT_SNN.md et config/network.json au même commit. Le vote 100/200/300 existe, l'absence de vote n'est pas une décision. Les seuils de la démo ne constituent pas une mesure HTP. Le pilote HTP voisin reste LIF, pas ALIF-Q10 validé.
+- Nexus public : https://github.com/gat45/nexus-hexora/tree/7b645630fa617c1728f2d51e3e01114ebd7b680a : AiCore.kt, CapabilityRegistry.kt, OemServiceProbe.kt, NativeTools.kt, AgentHost.kt, AndroidManifest.xml et app/build.gradle.kts relus. CODE_CONFIRMED : trois appels ML Kit beta1 ; anglais résumé, français correction et réécriture. La génération libre a été écartée dans ce build à cause d'une incompatibilité Kotlin signalée. CapabilityRegistry.kt considère les statuts hors UNAVAILABLE comme disponibles, même inconnus ; le nouvel adaptateur distingue chaque statut. AiCore.kt refuse déjà les statuts inattendus à l'inférence. La sonde AIUnit et les ouvertures OCR/O+Connect ne prouvent pas une inférence tierce. Réutiliser les interfaces Android autorisées, pas les transactions arbitraires.
+- MemLLM : https://github.com/gat45/memellm/blob/0e5902b602c76af14c147b61c13a5087199a7d22/projects/oneplus-15/ONEPLUS_AI_HUB.md ; OEM_AI_TRANSLATE_VOICE_2026-12-01.md et AIUNIT_QWEN2_INVESTIGATION_2026-12-13.md au même commit. USER_OBSERVATION / ASSISTANT_SUMMARY : une traduction OEM réussie historiquement ne démontre pas une inférence AIUnit libre depuis une application tierce. ASR, TTS, OCR, rédaction, résumé audio, traduction et Omni ont des conditions différentes. Autorisations, contexte, version et effet fonctionnel restent distincts. Aucune reprise d'une méthode de contournement.
+- Documentation actuelle : https://developers.google.com/ml-kit/genai/ ; https://developers.google.com/ml-kit/genai/prompt/android ; https://developers.google.com/ml-kit/genai/proofreading/android ; https://developer.android.com/reference/android/app/ActivityManager.MemoryInfo ; https://developer.android.com/reference/android/os/PowerManager ; https://developer.android.com/reference/android/os/PerformanceHintManager. DOC_CONFIRMED : OnePlus 15 figure dans la liste actuelle des appareils compatibles avec plusieurs API AICore, mais le statut dépend du modèle et du système. La documentation proofreading exclut les bootloaders déverrouillés. L'état actuel du téléphone doit être relevé. ADPF donne des indications au système pour les threads propres à l'application, pas un contrôle des fréquences ni des autres processus.
+
+## Livraison et tests
+
+Dossier public indépendant : https://github.com/Tagman45/Orbe/tree/7ce961cf24bc588d22b61f98f5bea8dab123f3fd/ports/snapdragon-gen5/body
+
+CODE_CONFIRMED : BodyPolicy.kt, 31 identifiants de capacités (pas un inventaire exhaustif du firmware). Hardware : RAM noyau, disponible et seuil, batterie, thermique global, stockage local, modèle/SoC/build, CPU visible, paquets et capteurs. Données inconnues conservées. Les mesures d'accélérateurs et leur provenance doivent venir du runtime natif qualifié. La politique exige HTP0, preuve de dispatch DSP, parité, coût mémoire, p95 et correspondance de build/artefact/dynamique. Pas de fallback CPU/GPU accepté. La réduction/arrêt est vérifiée par readback; un vote absent ne démarre pas le cortex. Requalification périodique prévue via tickSnn et interface SnnRuntime, sans implémentation réelle du moteur production.
+
+CODE_CONFIRMED : AndroidBody.kt et AiCoreHost.kt contiennent les trois appels ML Kit et les trois ouvertures d'UI OEM, contrôles de statut et confirmation native liée à la requête. Pas d'APK ni de test des AAR. L'hôte doit raccorder le cycle de vie, annuler les appels à la pause, sérialiser le runtime et ne pas exposer l'approbation au modèle/WebView. AIUnit : inventaire de présence uniquement, aucun adaptateur d'inférence autorisé implémenté. Les autres fonctions restent cataloguées, UNKNOWN/PRESENT et non READY en l'absence de preuve.
+
+REPRODUCED : kotlinc-jvm 1.9.0, JRE 21.0.12.1, x86_64; compilation des deux fichiers purs Kotlin et 40 contrôles réussis, journal BODY_POLICY_PASS checks=40 catalog=31. Tests avec runtime simulé, pas appareil. Une seconde passe corrige le cas de vote invalide ne devant pas empêcher la requalification d'un cortex actif. Les tests ne couvrent pas les appels Android/ML Kit eux-mêmes.
+
+Publication : base Orbe 1231c7d7d7fc4f4c5d6eec472c8b6e2758108561 ; commit 7ce961cf24bc588d22b61f98f5bea8dab123f3fd sur integration/agent-core-jarvix-audit-20261214. Les 195 blobs préexistants sont inchangés, sept ajoutés. Branche main f6406d66d5567b1f59ac7712fe994529a3729643 inchangée. Les sept fichiers ont été relus et leurs Git blob SHA comparés aux fichiers locaux.
+
+## Restes ouverts
+
+1. Compiler l'intégration Android dans un hôte natif, avec les AAR/SDK exacts et tests de lifecycle/cancellation; aucune APK produite ici.
+2. Fournir l'adaptateur SnnRuntime réel, identité GPU/NPU, mesures HTP V81 (trace, VTCM, HVX/HMX, mémoire et coût), puis qualification ALIF-Q10 et raccord au rendu Orbe. Une qualification LIF ou LLM ne se transfère pas.
+3. Vérifier les états et versions réels d'AICore sur le téléphone. Mettre à niveau les dépendances dans un changement isolé pour Prompt, image, embeddings, ASR et TTS. Ne pas supposer que le modèle est téléchargé ni que le bootloader répond aux exigences.
+4. Récupérer et valider les contrats OEM accessibles et autorisés pour chaque fonction AIUnit et autres fournisseurs. Pas de succès présumé, aucun contournement des protections. Prendre en charge les résultats réels, la disponibilité, les limitations et les droits. Les interfaces UI et les API d'inférence sont distinctes.
+5. Tester en conditions froides/chaudes les décisions 100/200/300, budget, temps de réponse et mémoire avec et sans activité AICore; conserver les preuves par backend. Les seuils de test ne constituent pas des réglages optimaux mesurés.
+
+VERDICT : À RÉVISER. Livraison de code et tests hôte vérifiés, pilotage physique et accès exhaustif OEM non validés. Aucun gain matériel revendiqué, rappel MemLLM non testé.

@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-14",
+  "project": "Tagman45/Orbe / heritage GENESIS-JARVIX-SOSC",
+  "source": "user supplied conversation files",
+  "count": 37,
+  "files": [
+    {
+      "path": "originals/49_SNN_AUTONOME_100.md",
+      "git_blob_sha1": "0cab126eacd29861afa91cc34ec24a5dd5478a0d",
+      "bytes": 28139
+    },
+    {
+      "path": "originals/50_RESULTATS_V16_AUTONOME.md",
+      "git_blob_sha1": "81a9cede86b095b6a28f7076c14cceac4d0a6322",
+      "bytes": 9438
+    },
+    {
+      "path": "originals/57_PREUVES_COMPLETES_FONCTIONS.md",
+      "git_blob_sha1": "1a6520924862018e5b57935be09098caf1a2f2eb",
+      "bytes": 12959
+    },
+    {
+      "path": "originals/D3_RESULTATS_PARTIELS.md",
+      "git_blob_sha1": "befda434e2d8b1e7eab81ab96436188dd0537a29",
+      "bytes": 5950
+    },
+    {
+      "path": "originals/GENESIS_META_V12_3.py",
+      "git_blob_sha1": "91cc71e8e7f4cd80be8715a30ab8253f3fe52051",
+      "bytes": 2334
+    },
+    {
+      "path": "originals/SNN_MASTER_2026.py",
+      "git_blob_sha1": "4169c0dadfdb89ea96081a90efa80c229f8dd533",
+      "bytes": 5433
+    },
+    {
+      "path": "originals/Texte collé(20261213-102556).txt",
+      "git_blob_sha1": "0cf2382ba331822805b946d9c0f8b0407481161f",
+      "bytes": 69614
+    },
+    {
+      "path": "originals/Texte collé(20261214-173837).txt",
+      "git_blob_sha1": "a0a6153732a01280dabcb78027b94190fd205111",
+      "bytes": 11630
+    },
+    {
+      "path": "originals/UNIFIED_NEURAL_SYSTEM_v2.py",
+      "git_blob_sha1": "be8f1ed451602b0445e958669df070ed4bce7c77",
+      "bytes": 49316
+    },
+    {
+      "path": "originals/auto_max_n.py",
+      "git_blob_sha1": "8eae284feedc785045dae5cff09b4ea7d4c446d1",
+      "bytes": 9282
+    },
+    {
+      "path": "originals/benchmark_19_snn.py",
+      "git_blob_sha1": "714e3fd914db6eb4fc6f940b0b9267e7db84d817",
+      "bytes": 24982
+    },
+    {
+      "path": "originals/cognitive_snn(1).py",
+      "git_blob_sha1": "4f5d65f7001bbd7caea721eb012a5af75cf16e5a",
+      "bytes": 58401
+    },
+    {
+      "path": "originals/consciousness_c13.py",
+      "git_blob_sha1": "f226213c277af7e40fb1fb6d29b8fdd631bb0884",
+      "bytes": 50586
+    },
+    {
+      "path": "originals/cpu_orchestrator.py",
+      "git_blob_sha1": "d8e234537de13508c2ccb67b88212042a772bc61",
+      "bytes": 16094
+    },
+    {
+      "path": "originals/dale_fastflow_runner.py",
+      "git_blob_sha1": "bfaae9e9d9bfbee5bfc0019ce64431f6bbfebcd8",
+      "bytes": 22987
+    },
+    {
+      "path": "originals/debug_silent_snn.py",
+      "git_blob_sha1": "6e833ee2fb96a80f9b5f62506bf6ec2b99792433",
+      "bytes": 3003
+    },
+    {
+      "path": "originals/device_registry.py",
+      "git_blob_sha1": "16c72699d7fe979d087e44ea4676afe9036de099",
+      "bytes": 50404
+    },
+    {
+      "path": "originals/dynamic_izhikevich.py",
+      "git_blob_sha1": "964f23a7b79e8444ad15b7db68c260e9bad1137c",
+      "bytes": 10249
+    },
+    {
+      "path": "originals/dynamic_lif.py",
+      "git_blob_sha1": "53b67aa7849484634458bb877395743c2337aecf",
+      "bytes": 30927
+    },
+    {
+      "path": "originals/dynamicgrowth_onnx.py",
+      "git_blob_sha1": "825efd73fbef7a72b6c900019a4862e5ee1a6035",
+      "bytes": 5770
+    },
+    {
+      "path": "originals/emotional_interconnect_bus.py",
+      "git_blob_sha1": "8b75499ae904d29a91ce3d9051519a26b2918c0c",
+      "bytes": 29464
+    },
+    {
+      "path": "originals/emotional_interconnect_bus_optimized.py",
+      "git_blob_sha1": "48885f9ab026bf80f75640839e360ec6967e596a",
+      "bytes": 34394
+    },
+    {
+      "path": "originals/genesis_v16_autonome.py",
+      "git_blob_sha1": "9da00bc93be7393af658f8ec314b5b4f6d03fa11",
+      "bytes": 18523
+    },
+    {
+      "path": "originals/hardware_autoscaler_v2.py",
+      "git_blob_sha1": "a3a2feaa42e6a73c8258ab97fb45ca3316a8dd54",
+      "bytes": 10183
+    },
+    {
+      "path": "originals/homeostasis.py",
+      "git_blob_sha1": "ac6734fcddab1ca409a0e69f00eb6466245edb9e",
+      "bytes": 7212
+    },
+    {
+      "path": "originals/hybrid_autoscaler.py",
+      "git_blob_sha1": "2e68566229bd8a38019157773357c3f9dab2d033",
+      "bytes": 12250
+    },
+    {
+      "path": "originals/m11_m12_integration.py",
+      "git_blob_sha1": "04262e27feee65b701cf6ad5d3f3b9e2ffd9b8b3",
+      "bytes": 6078
+    },
+    {
+      "path": "originals/multi_snn_manager.py",
+      "git_blob_sha1": "395e8b39f2b058fdb1c36376c0f4eb84bbba9337",
+      "bytes": 10754
+    },
+    {
+      "path": "originals/ofa_hardware(2).py",
+      "git_blob_sha1": "c094ec53d45e78a7a73e53bea2a608368143d18c",
+      "bytes": 11761
+    },
+    {
+      "path": "originals/predictive_coding.py",
+      "git_blob_sha1": "98cd2c2d9096537738531d24f26cbba3ba5e8fd9",
+      "bytes": 14320
+    },
+    {
+      "path": "originals/sparse_kernels.py",
+      "git_blob_sha1": "1f0ad9bcfdb6632c0a5dcaa411fd0bca383e54c4",
+      "bytes": 8065
+    },
+    {
+      "path": "originals/spiking_llm_ttfs.py",
+      "git_blob_sha1": "4d030021c06758c34ef94ef820bc17b56c5afa8c",
+      "bytes": 12942
+    },
+    {
+      "path": "originals/synaptic_delays.py",
+      "git_blob_sha1": "e995e1cb3bbaf8a8446831fed2a09896da1378d6",
+      "bytes": 1797
+    },
+    {
+      "path": "originals/thalamus.py",
+      "git_blob_sha1": "69fd2a96bb75d1ee261c033a5a8e8cb8a2c8fe8d",
+      "bytes": 10238
+    },
+    {
+      "path": "originals/topology_generator.py",
+      "git_blob_sha1": "275199b87183a3b66113621c8d9172a08cf7ac3d",
+      "bytes": 14585
+    },
+    {
+      "path": "originals/toposnn_hybrid_pro_final(1).py",
+      "git_blob_sha1": "ee97b038649ac6c8d5507047411192a365326a55",
+      "bytes": 23956
+    },
+    {
+      "path": "originals/true_autoscaler.py",
+      "git_blob_sha1": "9dc96659f1ace61eba6ae4c4e61c2be8acc65d33",
+      "bytes": 6913
+    }
+  ],
+  "excluded": [
+    "IMG_1645.jpeg: UI screenshot, not source text"
+  ],
+  "original_blob_match": true
+}

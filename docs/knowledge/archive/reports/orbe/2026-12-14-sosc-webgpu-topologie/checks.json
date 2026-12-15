@@ -1,0 +1,202 @@
+{
+  "tests": {
+    "12_node_transitive": {
+      "counts": [
+        12,
+        66,
+        220,
+        495,
+        792,
+        924,
+        792,
+        495,
+        220,
+        66,
+        12,
+        1
+      ],
+      "complete": true,
+      "visits": 4095,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "12_node_missing_edge": {
+      "counts": [
+        12,
+        65,
+        210,
+        450,
+        672,
+        714,
+        540,
+        285,
+        100,
+        21,
+        2,
+        0
+      ],
+      "complete": true,
+      "visits": 3071,
+      "witness": null
+    },
+    "12_node_chain": {
+      "counts": [
+        12,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true,
+      "visits": 23,
+      "witness": null
+    },
+    "3_node_directed_cycle": {
+      "counts": [
+        3,
+        3,
+        0
+      ],
+      "complete": true,
+      "visits": 6,
+      "witness": null
+    },
+    "3_node_bidirectional": {
+      "counts": [
+        3,
+        6,
+        6
+      ],
+      "complete": true,
+      "visits": 15,
+      "witness": [
+        0,
+        1,
+        2
+      ]
+    },
+    "empty": {
+      "counts": [
+        3,
+        0,
+        0
+      ],
+      "complete": true,
+      "visits": 3,
+      "witness": null
+    }
+  },
+  "oracle_random_graphs_passed": 100,
+  "relabeling_passed": true,
+  "budget_result": {
+    "counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      7,
+      14,
+      14,
+      6,
+      1
+    ],
+    "complete": false,
+    "visits": 50,
+    "witness": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "qr_upper_bound": 0.7066281645687505,
+  "qr_max_A_w": 0.06286043071371941,
+  "spectra": {
+    "rank1": {
+      "rank_participation": 1.0,
+      "r_norm": 0.001,
+      "A_w": 0.001,
+      "SC": 1.0,
+      "QR": 0.4062482060673964
+    },
+    "flat": {
+      "rank_participation": 1000.0,
+      "r_norm": 1.0,
+      "A_w": 1.0,
+      "SC": 1000.0,
+      "QR": 0.4562089027737337
+    },
+    "rank63": {
+      "rank_participation": 63.0,
+      "r_norm": 0.063,
+      "A_w": 0.063,
+      "SC": 63.0,
+      "QR": 0.7066281406605937
+    }
+  },
+  "memory": {
+    "N": 8192,
+    "edges_proposed": 1200000,
+    "density_proposed": 0.017883576486387498,
+    "edges_at_15_percent_expected": 10065100.799999999,
+    "matrix_f32_bytes": 268435456,
+    "csr_three_edge_arrays_bytes": 14432772,
+    "csr_15_percent_bytes_approx": 120813984,
+    "adj_bitset_bytes": 8388608,
+    "ring_15ms_dt_0_5ms_bytes": 1015808,
+    "K_proposed": 1.6184389828183308,
+    "K_15_percent": 13.574792917263304
+  },
+  "null_model": {
+    "p": 0.15,
+    "specified_order_probability": 4.1881583897881414e-55,
+    "expected_ordered_n5000": 1.0090810778841442e-10,
+    "expected_ordered_n8192": 3.794913037531164e-08,
+    "expected_ordered_n8192_at_proposed_density": 4.1607112626576225e-69,
+    "one_12_node_transitive_expected_faces": [
+      12,
+      66,
+      220,
+      495,
+      792,
+      924,
+      792,
+      495,
+      220,
+      66,
+      12,
+      1
+    ],
+    "bidirectional_12_node_dim11": 479001600
+  }
+}

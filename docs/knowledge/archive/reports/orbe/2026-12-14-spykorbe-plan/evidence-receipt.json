@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "subject": "Tagman45/Orbe",
+  "artifact": "PLAN_PROJET.md",
+  "base_orbe": "7ce961cf24bc588d22b61f98f5bea8dab123f3fd",
+  "previous_summary": "74cd76f7460d7478e3f349fc74ce81ddbd526d86",
+  "source_report_sha256": "a9e756f955ca70270f82cac612c9e4d3bc4c0204716b1862639b2c1854f74856",
+  "plan_sha256": "526eee3a261eac291d064f23a7a08ea76774791cccb7b9532c7d3b3c42d185ae",
+  "plan_git_blob": "4510ae29db9e37e2613a8c579691c68c3442bac3",
+  "local_scope_git_blob": "826741f65ede75bfc79fc6869827c5238a7fada5",
+  "local_manifest_git_blob": "8125662e3befae7888f9d02ef9a9080eea22a468",
+  "zip_check": "17 entries, CRC OK, report.md/topology.py/test.log byte equality",
+  "validator": {
+    "status": "STRUCTURAL_CHECK_PASSED",
+    "mode": "completion",
+    "errors": [],
+    "artifact_ids_checked": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "required_unresolved_ids": [],
+    "optional_unresolved_ids": [
+      "R4"
+    ],
+    "unverified_claim_ids": [
+      "C3"
+    ],
+    "semantic_truth_verified": null,
+    "source_independence_verified": null
+  },
+  "new_engine_tests": false,
+  "engine_modified": false,
+  "runtime_recall": "NOT_TESTED",
+  "scope": "Planning only. Local manifest and original sources not republished here."
+}

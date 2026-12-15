@@ -1,0 +1,9 @@
+{
+  "random_oracle_graphs": 100,
+  "transitive_12": true,
+  "budget_truncation": true,
+  "dimension_zero": true,
+  "bit31": true,
+  "invalid_input": true,
+  "wgsl_execution": false
+}

@@ -1,0 +1,18 @@
+# SPYKORBE - qualification de la version Orbe importee
+
+Date : 2026-12-14. Depot sujet : https://github.com/gat45/spykorbe (public).
+Base e9681ad009435962d0838b5ab8e772f8ef5eddbb ; commit valide et publie sur main : https://github.com/gat45/spykorbe/commit/5188161cd218a565b4aabfc11972ad2577164145 .
+
+## Resultats observes
+Premier run https://github.com/gat45/spykorbe/actions/runs/49381714692 : 16/18 commandes Node reussies. Deux invocations incompatibles : snn.test.cjs applique a la preversion suppose deux scripts au lieu de quatre ; orbe-ui-smoke.cjs est explicitement LEGACY, faux DOM sans contains() et ancienne geometrie. Ces tests historiques restent intacts ; le test stable snn.test.cjs reste actif. Chromium et WebKit preview, GPU logiciel et Python reussis.
+
+Second run https://github.com/gat45/spykorbe/actions/runs/49382136298 : conclusion success, 5/5 jobs success (contracts 151983366100, python 151983366384, webkit 151983366487, chromium 151983366536, gpu 151983366887). 17/17 commandes Node ; les deux HTML sont regenerables a l'identique. Comparaison CPU Q10 directe : 1536 pas compares, 265927 spikes, tailles 20/100/300/5120, poids Q10/INT2/INT4/INT8. Geometrie 2048 combinaisons, rapport maximal des aires 1.349770059556829. Recrutement : 320 neurones mixte et 200 INT8 pour le budget du test. Python prototype : 2062 assertions ; suite historique v8 : 14 tests. Premier passage GPU simplex erreur 4.76837158203125e-7 ; deux scripts GPU reussis lors du second passage. SwiftShader, pas mesure materielle.
+
+Stable Chromium et WebKit : viewport desktop 1280x800 et mobile 393x852, canevas 668x384 et 377x656, onze faces, erreurs page [], requetes externes []. Preversion : consolidation rejetee revision 0 et acceptee revision 1 sur chaque navigateur, aucune erreur page et aucune requete externe. Artefacts captures du second run : https://github.com/gat45/spykorbe/actions/runs/49382136298/artifacts/16805067581 et https://github.com/gat45/spykorbe/actions/runs/49382136298/artifacts/16803843204 . Les captures sont produites par CI, non inspectees visuellement dans cette session.
+
+## Non-regression et publication
+Branche validation/orbe-baseline-20261214, premier commit d863cd6d19d3bc9288b65d2e69061ca62a65a3b8. Second commit 5188161cd218a565b4aabfc11972ad2577164145. Avance main apres CI verte, sans force et avec expected_sha. Relecture distante : 161 blobs, 157 d'origine inchanges. Seuls quatre fichiers ajoutes : .github/workflows/orbe-baseline.yml, docs/ORBE_BASELINE_VALIDATION.md, tests/orbe-runtime-parity.cjs, tests/orbe-stable-browser.cjs. Aucun changement de moteur, rendu, HTML, version historique, prototype Python. Dependances npm installees avec succes dans CI (version declaree 1.66.0). Pas de lockfile ajoute ; torch CPU non epingle par ce workflow. Reproductibilite des dependances perfectible.
+
+Controle local independant : prototype.py et topology.py conformes aux blobs Git a5bbe81b7a3ef0d70299dfbc90e6f207ff8ad1d3 et 782441ea5778adaf578f6f6391fd3800a34ea89c. Python 3.13.5 NumPy 2.3.5 : PASS 2062 checks. Clone reseau direct impossible dans le conteneur ; tests web executes via GitHub Actions et journaux lus. Perimetre formalise sur disque apres execution a partir du plan initial ; le validateur controle les preuves, pas la verite des journaux.
+
+Verdict : ACCEPT pour la qualification CI de la base Orbe. OPEN : iPhone/Android physiques, GPU reel, NPU, raccord SPYKORBE a Orbe et fonctions OEM. Le LLM et les services OEM ne sont pas requis pour cette validation. Pas de nouveau gain cognitif revendique. Suite : modularisation v0.4 sur base gelee.

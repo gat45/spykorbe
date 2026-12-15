@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-14",
+  "subject": "gat45/spykorbe",
+  "project_visibility": "public",
+  "base": "e9681ad009435962d0838b5ab8e772f8ef5eddbb",
+  "validated_main": "5188161cd218a565b4aabfc11972ad2577164145",
+  "first_run": "https://github.com/gat45/spykorbe/actions/runs/49381714692",
+  "successful_run": "https://github.com/gat45/spykorbe/actions/runs/49382136298",
+  "successful_jobs": 5,
+  "node_commands": 17,
+  "parity_steps": 1536,
+  "python_assertions": 2062,
+  "python_v8_tests": 14,
+  "unchanged_project_blobs": 157,
+  "added_blobs": 4,
+  "project_readback": true,
+  "artifacts": [
+    {
+      "id": 16805067581,
+      "name": "orbe-preview-chromium",
+      "sha256": "a4ed1958a094c314add0b09f761d61200e2941f619a962464396929228b38a8e"
+    },
+    {
+      "id": 16803843204,
+      "name": "orbe-preview-webkit",
+      "sha256": "242d2fc61d2f421d53bff848be27b850addc64d32f88d595dc60af92ba1c3462"
+    }
+  ],
+  "local_evidence_sha256": {
+    "report.md": "9a4b1ce3a9abe48e0939c9dde2d1ebdd24364824c763fb6f616db74489e9be8b",
+    "scope.json": "e927936cd7b801b634188a02b3ec7d22883ea566146111964318855ecb63451a",
+    "manifest.json": "59e2160706a21d46c87c3f164eae78b9037577023874cf63b58f2f0e5b29d4fd",
+    "validation.json": "235526cd58e83e98b80d8a8701b9f3a7dc2f8189360730a1c55fccebd5c82644",
+    "local-spykorbe.log": "0d7983918f73d6635ba0c61c342ce448052a789ccd7d386c4bb816eb13b65574"
+  },
+  "validator": {
+    "status": "STRUCTURAL_CHECK_PASSED",
+    "mode": "completion",
+    "errors": [],
+    "artifact_ids_checked": [
+      "E1",
+      "E2"
+    ],
+    "required_unresolved_ids": [],
+    "optional_unresolved_ids": [
+      "R7"
+    ],
+    "unverified_claim_ids": [
+      "C2"
+    ],
+    "semantic_truth_verified": null,
+    "source_independence_verified": null
+  },
+  "notes": "Rapport et reçu archivés; autres fichiers de preuve locaux référencés par empreintes. Scope formalisé après exécution. Aucun rappel runtime testé."
+}

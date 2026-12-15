@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "subject": "Tagman45/Orbe",
+  "base_orbe": "7ce961cf24bc588d22b61f98f5bea8dab123f3fd",
+  "name": "SPYKORBE v0.3",
+  "local_artifacts_only": true,
+  "sha256": {
+    "report.md": "a9e756f955ca70270f82cac612c9e4d3bc4c0204716b1862639b2c1854f74856",
+    "prototype.py": "291def1bc9d55477de50a2a0ead9b997c8d6ef4ee1521013766c02f4fcfd01bf",
+    "topology.py": "90150c20c2c43490e26616a714a110ca6601f038a7641bd61db6a7435684566c",
+    "results.json": "d0c5431ebafb4be02d41e62d0b44a43591f1f22a195d662c2cd6002c63cb6898",
+    "SPYKORBE_v0.3.zip": "8409e9697c3df5abe58d16a90d1ded4c4be5436e65652f633cb160b82c7815f2"
+  },
+  "git_blob_sha": {
+    "report.md": "5ac72baaadf71bea07ec9fdca64be2d653eb4627",
+    "prototype.py": "a5bbe81b7a3ef0d70299dfbc90e6f207ff8ad1d3",
+    "topology.py": "782441ea5778adaf578f6f6391fd3800a34ea89c",
+    "results.json": "8d610eb7464dbfd351d40d982ebb940e0a82bdae",
+    "test.log": "5c2a733893f60554e900dcaf970821db317a1ace"
+  },
+  "host_checks": 2062,
+  "variants": 18,
+  "evaluations": 90,
+  "non_regression_variants": 15,
+  "structural_validation": "STRUCTURAL_CHECK_PASSED",
+  "required_unresolved_ids": [],
+  "optional_unresolved_ids": [
+    "R5"
+  ],
+  "runtime_recall": "NOT_TESTED"
+}
