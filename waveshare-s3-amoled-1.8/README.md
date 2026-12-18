@@ -2,6 +2,30 @@
 
 Ce rapport couvre la sauvegarde complète de la carte, l'analyse REA du firmware d'origine, la compilation et le flash de Muse + SpykOrbe, le premier démarrage, le bilan des convergences avec la M5StickC Plus2 et les essais du modèle de langage ORBE pour 8 Mo de PSRAM.
 
+## Bilan du 18/12/2026
+
+| Point | Statut | Preuve |
+|---|---|---|
+| Sauvegarde des 16 Mo d'origine | Faite et vérifiée sur la puce (`verify-flash`, MD5 calculé par la carte) | §2, `sauvegarde-origine/SHA256SUMS` |
+| Copies de la sauvegarde | H: (`backups/`) et D: (`memllm-sauvegardes`), privées | `sauvegarde-origine/OU-EST-LA-SAUVEGARDE.md` |
+| Analyse REA du firmware d'origine | Démo Waveshare « brook » (esp-brookesia + XiaoZhi, IDF 5.5.5), 10 sommes de contrôle sur 10 valides | §3 |
+| Secrets dans la NVS d'origine | Aucun : une seule entrée, `nvs.net80211.ap.sndchan` | §2 |
+| Flash Muse + SpykOrbe | Fait, chaque écriture vérifiée | §4 |
+| Démarrage | PSRAM 8 Mo, carte reconnue, écran initialisé, aucun plantage | `resultats/boot-muse-spykorbe.log` |
+| SpykOrbe sur la carte | Actif : 100 neurones, un pas en 5 ms au pire | `spykorbe: n=100 peak_us≈5000` |
+| RAM interne | **33 Ko libres après le scan Wi-Fi** ; 5,9 Mo de PSRAM | §4 |
+| Casque Bluetooth | Pas de Bluetooth classique sur la S3 : le casque passe par l'iPhone, le son local par l'ES8311 | §5 |
+| ORBE pour la S3 | 2,879 → 2,463 (900 récits) → **1,792 b/o** (117 k paramètres, 78 Ko). Une seule graine, même test, mesuré sur PC | §6 |
+| Non testé sur la carte | Appairage Muse avec l'iPhone, son par l'ES8311, voix de l'Orbe, modèle V2-S3 | Limites |
+
+**Décision de publication.** Toute la demande a été poussée (scripts, résultats, rapport, binaires Muse + SpykOrbe), **sauf l'image du firmware d'origine**. CLAUDE.md interdit d'importer dans ce dépôt public des données étrangères au projet, et ce binaire du fabricant Waveshare en est une. L'image reste privée ; ce dépôt n'en garde que l'empreinte et l'emplacement local.
+
+**Suites proposées :**
+1. Tester sur la carte l'appairage Muse avec l'iPhone, le son par l'ES8311 et la voix de l'Orbe.
+2. Mesurer la RAM interne sous charge (BLE connecté et voix).
+3. Porter le modèle V2-S3 sur la carte, avec un runtime qui déquantifie les poids et utilise ESP-DSP, puis mesurer le temps par token.
+4. Ajouter plus de données d'entraînement. Le corpus TinyStories-FR ne sera téléchargé qu'avec accord.
+
 ## 1. La carte
 
 - **Puce :** ESP32-S3 (QFN56) rev 0.2, 16 Mo de flash, 8 Mo de PSRAM octale (fabricant AP, 3 V). Mesuré avec `esptool flash-id`.
