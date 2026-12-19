@@ -1192,7 +1192,9 @@ static void orb_render_task(void *arg) {
         if(!orb_ractive) { orb_rbusy=0; ulTaskNotifyTake(pdTRUE,portMAX_DELAY); start=xTaskGetTickCount(); continue; }
         orb_rbusy=1;
         orb_draw_frame();
-        vTaskDelayUntil(&start,pdMS_TO_TICKS(orb_budget_ok ? 40 : 100));   /* 25 fps; lean 10 fps (19/12 g: priority 1 measured worse, lag unchanged) */
+        TickType_t period=pdMS_TO_TICKS(orb_budget_ok ? 40 : 100), now_t=xTaskGetTickCount();
+        if(now_t-start>2*period) start=now_t;   /* 19/12 k: behind (a call took the CPU): start again, no catch-up burst (measured 90% CPU, 33 fps for 60 s) */
+        vTaskDelayUntil(&start,period);   /* 25 fps; lean 10 fps (19/12 g: priority 1 measured worse, lag unchanged) */
     }
 }
 static int orb_render_start(void) {
@@ -1443,6 +1445,7 @@ _t = sc.read_text()
 _rep = [
  ("static void facet(const OrbPoint *v,int f,int front) {\n",
   "static float face_r[11], face_s[11];   /* s3_18.py 19/12 e: the faces' rates on the predicted path, and surprise */\n"
+  "static int64_t face_t; static float face_a=1;   /* 19/12 k: per-frame smoothing of the measured path */\n"
   "static void facet(const OrbPoint *v,int f,int front) {\n"),
  ("    float strength=sqrtf(view.rates[f]);\n", "    float strength=sqrtf(face_r[f]);\n"),
  ("        ray(v[p[j]],v[p[(j+1)%count]],c,front?184+100*strength:66);\n",
@@ -1452,7 +1455,13 @@ _rep = [
   "            float tau=view.dt_us ? (float)(esp_timer_get_time()-view.t_us)/view.dt_us : 0;\n"
   "            tau=tau<0 ? 0 : tau>1 ? 1 : tau;\n"
   "            float r=view.rates[f]+tau*(view.pred[f]-view.rates[f]);\n"
-  "            face_r[f]=r<0 ? 0 : r; face_s[f]=view.surprise[f];\n"
+  "            r=r<0 ? 0 : r;\n"
+  "            if(!f) {   /* 19/12 k: the shape jumped at each neuron step (5 Hz): follow it over ~0.15 s */\n"
+  "                int64_t nw=esp_timer_get_time();\n"
+  "                float d=face_t ? (nw-face_t)*1e-6f : 1;\n"
+  "                face_t=nw; face_a=d>=1 ? 1 : 1-expf(-d/.15f);\n"
+  "            }\n"
+  "            face_r[f]+=(r-face_r[f])*face_a; face_s[f]+=(view.surprise[f]-face_s[f])*face_a;\n"
   "            drift[f]=.14f*sqrtf(face_r[f]);\n"
   "        }\n"),
 ]

@@ -1,0 +1,276 @@
+I (5024) hwj: 4148 35 24 33 27 3008 1 -65 1 0 0 1 1762 0 1 57 -1
+I (6623) hwj: 5747 35 24 33 27 3011 1 -65 1 1 0 2 1899 0 1 58 -1
+I (6812) link.vm_api: HTTP 200, 1532 bytes (attempt 1)
+I (6894) link.vm_api: 1 VMs found
+I (6895) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (6970) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (6981) link.stack: muse_keep stack high water mark: 4100 bytes free
+W (7060) link.app: device token maintenance blocked; another setup operation is active
+I (7089) link.heartbeat: hb t=6s setup=done wifi=up ws=down raw=down ble=off int=29K/17K min=18K dma=22K/17K psram=2970K tun rx+0/0B tx+0/0B drop+0
+I (7092) link.stack: main stack high water mark: 3368 bytes free
+I (7825) spykorbe: heap int: free=30639 (-17692) largest=17408 (-5120) free_blocks=8 used_blocks=523 min=19115; +noise_ctrl
+I (7982) link.noise_ctrl: TLS session kept for resumption: 180 B of internal RAM
+I (7983) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 1013 ms
+W (8007) link.app: device token maintenance blocked; another setup operation is active
+I (8010) link.heartbeat: hb t=7s setup=done wifi=up ws=down raw=down ble=off int=26K/13K min=18K dma=18K/13K psram=2970K tun rx+0/0B tx+0/0B drop+0
+I (8395) link.vm_api: HTTP 200, 1532 bytes (attempt 1)
+I (8397) link.vm_api: 1 VMs found
+I (8397) muse_chat_session: VM 97d7408f-ec56-4779-8801-b612dfe67ee0 (97d7408f-ec56-4779-8801-b612dfe67ee0) via device account, keyless
+I (8398) link.stack: muse_vm stack high water mark: 3504 bytes free
+I (8463) link.noise_ctrl: WebSocket upgraded to /v1/noise
+I (8530) link.noise_ctrl: handshake msg1 sent (32 bytes)
+I (8546) hwj: 7669 48 25 18 41 2682 1 -65 1 12 11 11 9128 0 1 58 -1
+I (8760) link.noise_ctrl: handshake msg2 received (132 bytes)
+I (8825) spykorbe: heap int: free=50899 (+20260) largest=25600 (+8192) free_blocks=11 used_blocks=479 min=19115; -muse_vm
+I (8862) link.noise_ctrl: handshake msg3 sent (64 bytes), session established
+I (8864) link.noise_ctrl: opened POST /api/gadget/control stream
+W (8868) link.ble: plaintext status suppressed: ws_connected
+I (8869) link.app: control WebSocket connected
+I (8875) link.tun: NAPT enabled on tunnel netif
+I (8878) link.tun: tunnel netif up: ip=10.42.0.1 mtu=1280 idx=2
+I (8895) link.noise_ctrl: sent link.register (2821 bytes)
+I (8897) link.stack: noise_ctrl stack high water mark: 7180 bytes free
+I (9122) link.noise_ctrl: got response status=200 on stream 1
+I (9126) link.noise_ctrl: link.register acked; tunnel may open
+I (9129) link.noise_ctrl: sent link.heartbeat (27 bytes)
+I (9131) link.noise_tun: tunnel stream open (stream 2)
+I (9166) link.app: OTA image validated (control WS up)
+I (9167) link.stack: ota_verify stack high water mark: 2872 bytes free
+I (9326) link.noise_ctrl: got response status=200 on stream 2
+I (9383) muse_chat_session: TLS in 977 ms
+I (9902) hwj: 9027 48 25 18 40 2041 1 -65 1 1 0 3 2123 0 1 59 -1
+W (9990) ESP32-S3-Touch-AMOLED-1.8: Warning: Long filenames on SD card are disabled in menuconfig!
+I (10316) muse_chat_session: stream 1: POST /chat/subscribe
+I (10317) muse_chat_session: connected to VM 97d7408f-ec56-4779-8801-b612dfe67ee0 in 1911 ms (tls 978, upgrade 496, noise 432, subscribe 4)
+I (11340) hwj: 10465 47 25 18 40 2041 1 -66 1 0 0 3 2504 0 1 59 -1
+oise_ctrl/p5=3.2%
+I (11848) spykorbe: draw: 96 frames/10s shown, 231 drawn, render avg=33188us max=748777us scale=550489us/s smooth
+I (11850) spykorbe: draw parts us/frame: scene=13611 cloud=5718 (maths 1052) links=6409 anchors=1202 pulse=15 bursts=6; px/frame=38384 (cloud 4974) centres/frame=619 dropped=0
+I (11863) spykorbe: ui: 107 ticks/10s, interval avg=94281us max=330263us, scale 51447us/tick
+W (11974) SD_HOST: input line delay not supported, fallback to 0 delay
+I (12384) orbsd: mounted: 7580 MB, 20000 kHz, 1 line
+I (12388) hwj: 11512 47 25 18 39 2038 1 -58 1 0 0 2 1773 0 1 59 -1
+I (13377) link.heartbeat: hb t=12s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=18K dma=39K/25K psram=2031K tun rx+0/0B tx+0/0B drop+0
+I (13379) orbsd: hwj log on the card: hwj/000030.log
+I (13517) orbsd: neurons: 100 (orbe/neurons on the card)
+I (13566) orbsd: Orbe state found on the card
+I (13597) hwj: 12721 47 25 18 39 2030 1 -66 1 1 0 2 1789 0 1 59 -1
+I (13599) spykorbe: state from the card restored (n=100)
+I (13600) spykorbe: ram=48655 min=19115 block=25600 psram=2077704 stack=1228
+I (13604) spykorbe: n=100 peak_us=12768 pulse=0
+I (15190) hwj: 14314 47 25 18 39 2030 1 -69 1 0 0 1 1780 0 1 59 -1
+I (15926) link.main: boot: USB; raw 0x15/0x15
+I (16786) hwj: 15911 47 25 18 39 2030 1 -71 1 0 0 2 1751 0 1 60 -1
+I (18383) hwj: 17507 47 25 18 39 2030 1 -71 1 0 0 1 1772 0 1 60 -1
+I (18458) link.heartbeat: hb t=17s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=18K dma=39K/25K psram=2030K tun rx+0/0B tx+0/0B drop+0
+I (19990) hwj: 19114 47 25 18 39 2030 1 -67 1 0 0 1 1759 0 1 60 -1
+I (21108) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.00   .   +0.08   .     .     .     .     .     .   | pooled 2 moving: gated=+0.059 raw=+0.214 linear=-2.048 gate=0.03 step=159ms
+I (21118) spykorbe: world skill +0.00 +0.00 +0.00 +0.00 +0.00 -0.00 -0.01 -0.00 +0.00 +0.00 +0.00 surprise=0.36
+I (21590) hwj: 20714 47 25 18 39 2030 1 -67 1 0 0 3 2265 0 1 60 -1
+ctrl/p5=3.2%
+I (21914) spykorbe: draw: 122 frames/10s shown, 265 drawn, render avg=27748us max=45509us scale=515933us/s smooth
+I (21916) spykorbe: draw parts us/frame: scene=13097 cloud=4675 (maths 1035) links=5992 anchors=1265 pulse=16 bursts=6; px/frame=38576 (cloud 4931) centres/frame=620 dropped=0
+I (21929) spykorbe: ui: 122 ticks/10s, interval avg=82507us max=127248us, scale 42289us/tick
+I (23148) hwj: 22272 47 25 18 39 2030 1 -63 1 0 0 2 1758 0 1 60 -1
+I (23493) link.heartbeat: hb t=22s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=18K dma=39K/25K psram=2030K tun rx+0/0B tx+0/0B drop+0
+I (25135) hwj: 24259 47 25 18 39 2030 1 -67 1 0 0 3 2157 0 1 60 -1
+I (25610) muse_ui: touch: double tap, talk key tap (starts a conversation)
+I (25612) muse_input: talk key: press
+I (25613) muse_input: PTT down
+I (25814) spykorbe: neurons: 125 (389 synapses, 6 KB PSRAM) in 1271 us
+I (25814) muse_input: talk key: release
+I (25815) muse_input: PTT up
+I (25825) muse_voice: tap: under 250 ms, nothing sent
+I (26034) muse_chat_session: stream 2: POST /voice/realtime?call_id=7e18fde7-7ce3-4f8c-a3d7-38c81e4472c4
+I (26036) muse_call: calling: 7e18fde7-7ce3-4f8c-a3d7-38c81e4472c4
+I (26462) muse_call: realtime: HTTP 200 after 434 ms
+I (27227) hwj: 26351 47 25 18 39 2025 1 -61 3 0 0 1 1360 0 1 61 -1
+I (27506) muse_call: call 7e18fde7-7ce3-4f8c-a3d7-38c81e4472c4 live after 1477 ms
+I (29395) hwj: 28520 47 25 18 39 2014 1 -69 2 18 16 6 5248 0 1 62 -1
+I (31664) hwj: 30789 47 25 18 39 2025 1 -70 4 18 9 2 1147 0 1 62 -1
+I (31825) spykorbe: tasks 1s: muse_chat/p5=45.3% orbr/p4=42.8% swdraw/p3=31.4% swdraw/p3=30.6% lcd_send/p6=16.6% lvgl/p5=11.6% muse_voice/p6=6.1%
+I (31939) spykorbe: draw: 86 frames/10s shown, 136 drawn, render avg=62752us max=2184511us scale=582009us/s smooth
+I (31944) spykorbe: draw parts us/frame: scene=25383 cloud=10656 (maths 2530) links=13782 anchors=4119 pulse=4547 bursts=483; px/frame=53036 (cloud 5823) centres/frame=762 dropped=0
+I (31956) spykorbe: ui: 133 ticks/10s, interval avg=75375us max=540549us, scale 43760us/tick
+I (33343) muse_ui: touch: a swipe (62 px), the control under its start gets no tap or hold
+I (33981) hwj: 33103 47 25 18 39 2022 1 -70 4 19 10 9 8074 0 1 62 -1
+I (35524) muse_call: response done: completed
+I (36338) hwj: 35462 47 25 18 39 2013 1 -66 2 31 17 2 1462 0 1 62 -1
+I (38519) hwj: 37644 47 25 18 39 2012 1 -66 2 23 13 6 4434 0 1 62 -1
+I (40572) hwj: 39696 47 25 18 39 2019 1 -67 2 20 12 2 1463 0 1 62 -1
+I (41825) spykorbe: tasks 1s: muse_chat/p5=78.0% swdraw/p3=31.8% swdraw/p3=28.7% lvgl/p5=16.4% lcd_send/p6=13.2% wifi/p23=8.2% orbr/p4=7.7%
+I (42012) spykorbe: draw: 56 frames/10s shown, 55 drawn, render avg=177619us max=710932us scale=619335us/s smooth
+I (42013) spykorbe: draw parts us/frame: scene=107090 cloud=24614 (maths 7181) links=27291 anchors=7877 pulse=16 bursts=2617; px/frame=55253 (cloud 6390) centres/frame=818 dropped=0
+I (42028) spykorbe: ui: 145 ticks/10s, interval avg=69468us max=138199us, scale 42712us/tick
+I (42656) hwj: 41778 47 25 18 39 2011 1 -66 2 21 14 4 1897 0 1 62 -1
+I (43498) muse_ui: touch: a swipe (123 px), the control under its start gets no tap or hold
+I (44810) hwj: 43934 47 25 18 39 2013 1 -68 2 22 14 2 1452 0 1 62 -1
+I (46058) spykorbe: neurons: 156 (605 synapses, 8 KB PSRAM) in 7929 us
+I (46891) hwj: 46013 47 25 18 39 2016 1 -60 2 25 14 9 8027 0 1 62 -1
+I (47930) spykorbe: faces wm skill vs persistence (gated, per face): +0.03 +0.01 +0.06 +0.08 +0.33 +0.00 +0.00 +0.13 +0.02 +0.33 +0.00 | pooled 11 moving: gated=+0.140 raw=+0.272 linear=-1.899 gate=0.19 step=209ms
+I (47944) spykorbe: world skill +0.00 +0.00 +0.00 +0.00 +0.00 +0.13 -0.00 +0.00 +0.00 +0.00 +0.00 surprise=1.18
+I (48968) hwj: 48092 46 25 18 39 2009 1 -73 2 21 13 3 1729 0 1 63 -1
+I (51057) hwj: 50181 47 25 18 39 2009 1 -67 2 20 14 3 2024 0 1 63 -1
+I (51469) spykorbe: ram=48299 min=19115 block=25600 psram=2066636 stack=1148
+I (51470) spykorbe: n=156 peak_us=9376 pulse=0
+use_voice/p6=5.7%
+I (52080) spykorbe: draw: 13 frames/10s shown, 13 drawn, render avg=774894us max=1217510us scale=542611us/s smooth
+I (52082) spykorbe: draw parts us/frame: scene=340979 cloud=144632 (maths 26466) links=64068 anchors=52902 pulse=112240 bursts=5299; px/frame=61963 (cloud 6097) centres/frame=890 dropped=79
+I (52097) spykorbe: ui: 96 ticks/10s, interval avg=104875us max=124530us, scale 56522us/tick
+I (53150) hwj: 52275 47 25 18 39 2006 1 -70 2 19 15 6 5507 0 1 63 -1
+I (55209) hwj: 54333 47 25 18 39 2012 1 -71 2 30 19 4 3497 0 1 64 -1
+I (57270) hwj: 56395 47 25 18 39 2017 1 -71 2 21 11 6 5474 0 1 63 -1
+I (59343) hwj: 58465 47 25 18 39 2017 1 -74 2 20 12 11 10066 0 1 63 -1
+I (61386) hwj: 60510 46 25 18 39 2005 1 -72 2 20 12 3 1739 0 1 64 -1
+rbr/p4=5.9%
+I (62111) spykorbe: draw: 15 frames/10s shown, 15 drawn, render avg=652222us max=913765us scale=541676us/s smooth
+I (62112) spykorbe: draw parts us/frame: scene=395426 cloud=113604 (maths 35540) links=105427 anchors=24276 pulse=13 bursts=18365; px/frame=109646 (cloud 5865) centres/frame=777 dropped=0
+I (62127) spykorbe: ui: 97 ticks/10s, interval avg=103405us max=128393us, scale 55842us/tick
+I (63474) hwj: 62597 47 25 18 39 2016 1 -74 2 20 13 4 2413 0 1 64 -1
+I (65539) hwj: 64662 47 25 18 39 2016 1 -72 2 20 11 2 1596 0 1 64 -1
+I (67603) hwj: 66726 47 25 18 39 2014 1 -74 2 23 12 8 7637 0 1 64 -1
+I (69660) hwj: 68784 47 25 18 39 2017 1 -74 2 19 13 3 1977 0 1 64 -1
+I (71739) hwj: 70864 47 25 18 39 2012 1 -69 2 21 13 7 6245 0 1 64 -1
+I (71825) spykorbe: tasks 1s: muse_chat/p5=79.4% swdraw/p3=32.7% swdraw/p3=28.0% lvgl/p5=16.2% lcd_send/p6=13.1% wifi/p23=8.6% muse_voice/p6=5.6%
+I (72145) spykorbe: draw: 15 frames/10s shown, 15 drawn, render avg=693631us max=914160us scale=537911us/s smooth
+I (72147) spykorbe: draw parts us/frame: scene=376432 cloud=103974 (maths 23579) links=111611 anchors=26965 pulse=17 bursts=16583; px/frame=49920 (cloud 286227192) centres/frame=776 dropped=0
+I (72162) spykorbe: ui: 97 ticks/10s, interval avg=103449us max=125618us, scale 55454us/tick
+I (73819) hwj: 72943 47 25 18 39 2017 1 -66 2 20 12 3 2012 0 1 64 -1
+I (74442) spykorbe: faces wm skill vs persistence (gated, per face): +0.28 +0.32 +0.18 +0.28 +0.63 +0.16 +0.15 +0.33 +0.32 +0.55   .   | pooled 10 moving: gated=+0.359 raw=+0.526 linear=-2.236 gate=0.45 step=207ms
+I (74462) spykorbe: world skill +0.28 +0.00 +0.00 +0.00 +0.00 +0.34 +0.18 -0.02 +0.00 +0.00 +0.00 surprise=0.55
+I (75885) hwj: 75009 47 25 18 39 2013 1 -69 2 20 15 3 1977 0 1 64 -1
+I (76298) spykorbe: neurons: 131 (427 synapses, 6 KB PSRAM) in 6783 us
+I (77940) hwj: 77064 47 25 18 39 2013 1 -66 2 19 15 2 1357 0 1 64 -1
+I (77946) spykorbe: ram=48299 min=19115 block=25600 psram=2061224 stack=1148
+I (77949) spykorbe: n=131 peak_us=11167 pulse=0
+I (79995) hwj: 79119 47 25 18 39 2011 1 -72 2 23 12 2 1513 0 1 64 -1
+I (81825) spykorbe: tasks 1s: muse_chat/p5=79.8% swdraw/p3=31.5% swdraw/p3=29.1% lvgl/p5=16.6% lcd_send/p6=13.2% wifi/p23=8.4% muse_voice/p6=5.6%
+I (81909) muse_chat_session: stream 3: POST /voice/end-call
+I (81910) muse_call: end-call 7e18fde7-7ce3-4f8c-a3d7-38c81e4472c4 (CALL ENDED: ALL QUIET)
+I (82063) hwj: 81188 47 25 18 39 2023 1 -72 2 17 9 2 1674 0 1 64 -1
+I (82157) muse_call: response done: cancelled
+I (82162) muse_call: realtime stream ended (HTTP 200)
+I (82165) spykorbe: draw: 17 frames/10s shown, 18 drawn, render avg=562506us max=1016769us scale=537044us/s smooth
+I (82167) spykorbe: draw parts us/frame: scene=336027 cloud=76371 (maths 14184) links=91293 anchors=26946 pulse=17 bursts=2355; px/frame=90720 (cloud 5770) centres/frame=716 dropped=0
+I (82182) spykorbe: ui: 97 ticks/10s, interval avg=103299us max=125113us, scale 55365us/tick
+I (82212) muse_call: end-call confirmed
+I (82233) muse_call: call 7e18fde7-7ce3-4f8c-a3d7-38c81e4472c4 ended: CALL ENDED: ALL QUIET after 56.2s; 1360 audio frames played, 0 dropped, 0 bad audio, 0 bad lines, 0 long lines skipped
+I (83277) hwj: 82401 47 25 18 39 2024 1 -72 1 0 0 1 1363 0 1 64 -1
+I (84318) hwj: 83442 47 25 18 39 2023 1 -74 1 0 0 2 1373 0 1 64 -1
+I (85349) hwj: 84473 46 25 18 39 2016 1 -79 1 0 0 2 1374 0 1 64 -1
+I (86280) spykorbe: neurons: 106 (290 synapses, 5 KB PSRAM) in 1067 us
+I (86384) hwj: 85508 47 25 18 39 2025 1 -77 1 0 0 2 1493 0 1 64 -1
+I (87428) hwj: 86552 47 25 18 39 2026 1 -77 1 0 0 1 1114 0 1 64 -1
+I (88469) hwj: 87593 47 25 18 39 2025 1 -69 1 0 0 2 1148 0 1 64 -1
+I (89517) hwj: 88642 47 25 18 39 2025 1 -68 1 0 0 1 1178 0 1 63 -1
+I (90572) hwj: 89696 46 25 18 39 2017 1 -72 1 0 0 1 1144 0 1 64 -1
+I (91618) hwj: 90742 46 25 18 39 2017 1 -74 1 0 0 2 1745 0 1 63 -1
+I (91723) spykorbe: faces wm skill vs persistence (gated, per face): +0.26 +0.19 +0.20 +0.28 +0.37 +0.23   .   +0.43   .   +0.45   .   | pooled 8 moving: gated=+0.327 raw=+0.464 linear=-2.039 gate=0.33 step=104ms
+I (91733) spykorbe: world skill +0.12 +0.00 +0.00 +0.00 +0.00 +0.05 -0.11 -0.12 +0.00 +0.00 +0.00 surprise=1.89
+I (91825) spykorbe: tasks 1s: orbr/p4=89.0% swdraw/p3=35.0% swdraw/p3=31.0% lvgl/p5=15.2% lcd_send/p6=14.0% orbe/p5=3.4% noise_ctrl/p5=3.3%
+I (92240) spykorbe: draw: 96 frames/10s shown, 323 drawn, render avg=31060us max=47869us scale=523864us/s smooth
+I (92241) spykorbe: draw parts us/frame: scene=14813 cloud=4941 (maths 1104) links=6801 anchors=1788 pulse=17 bursts=5; px/frame=42252 (cloud 223) centres/frame=647 dropped=0
+I (92255) spykorbe: ui: 96 ticks/10s, interval avg=104943us max=139244us, scale 54569us/tick
+I (92782) hwj: 91906 47 25 18 39 2025 1 -72 1 0 0 2 1166 0 1 63 -1
+I (93617) spykorbe: ram=48299 min=19115 block=25600 psram=2073848 stack=1148
+I (93618) spykorbe: n=106 peak_us=7021 pulse=0
+I (93830) hwj: 92954 47 25 18 39 2025 1 -73 1 0 0 2 1145 0 1 63 -1
+I (94871) hwj: 93995 47 25 18 39 2025 1 -72 1 0 0 1 1130 0 1 63 -1
+I (95911) hwj: 95035 47 25 18 39 2025 1 -72 1 0 0 1 1128 0 1 63 -1
+I (96327) spykorbe: neurons: 100 (1000 synapses, 0 KB PSRAM) in 267 us
+I (96958) hwj: 96082 47 25 18 39 2030 1 -72 1 0 0 2 1808 0 1 63 -1
+I (97997) hwj: 97121 46 25 18 38 2022 1 -72 1 0 0 2 1765 0 1 63 -1
+I (99043) hwj: 98167 46 25 18 39 2022 1 -72 1 0 0 2 1731 0 1 63 -1
+I (100090) hwj: 99214 47 25 18 39 2030 1 -72 1 0 0 2 1727 0 1 63 -1
+I (101134) hwj: 100258 47 25 18 39 2030 1 -61 1 0 0 2 2131 0 1 63 -1
+I (101825) spykorbe: tasks 1s: orbr/p4=90.1% swdraw/p3=35.4% swdraw/p3=31.1% lvgl/p5=14.8% lcd_send/p6=13.7% noise_ctrl/p5=3.1% muse_input/p6=2.4%
+I (102184) hwj: 101308 47 25 18 39 2030 1 -72 1 0 0 2 1775 0 1 63 -1
+I (102281) spykorbe: draw: 96 frames/10s shown, 336 drawn, render avg=29756us max=38367us scale=515679us/s smooth
+I (102283) spykorbe: draw parts us/frame: scene=13512 cloud=5015 (maths 1160) links=6789 anchors=1705 pulse=16 bursts=6; px/frame=39665 (cloud 5233) centres/frame=627 dropped=0
+I (102296) spykorbe: ui: 96 ticks/10s, interval avg=104598us max=127509us, scale 53716us/tick
+I (103247) hwj: 102371 47 25 18 39 2030 1 -72 1 0 0 3 2259 0 1 63 -1
+I (104295) hwj: 103419 47 25 18 39 2022 1 -72 1 0 0 2 1789 0 1 63 -1
+I (105229) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.24   .   +0.40   .     .     .     .     .   -0.00 | pooled 3 moving: gated=+0.360 raw=+0.502 linear=-2.078 gate=0.11 step=104ms
+I (105238) spykorbe: world skill +0.17 -0.11 +0.00 +0.00 +0.00 +0.04 -0.11 -0.01 +0.00 +0.00 +0.00 surprise=1.05
+I (105329) hwj: 104453 47 25 18 39 2030 1 -72 1 0 0 2 2060 0 1 63 -1
+I (106373) hwj: 105497 47 25 18 39 2029 1 -71 1 0 0 6 5816 0 1 63 -1
+I (107407) hwj: 106531 47 25 18 39 2029 1 -70 1 0 0 5 4535 0 1 63 -1
+I (108439) hwj: 107563 47 25 18 39 2029 1 -72 1 0 0 6 5056 0 1 63 -1
+I (109474) hwj: 108598 47 25 18 39 2029 1 -71 1 0 0 5 4560 0 1 63 -1
+I (109579) spykorbe: ram=48299 min=19115 block=25600 psram=2078016 stack=1148
+I (109580) spykorbe: n=100 peak_us=5816 pulse=0
+I (110515) hwj: 109639 44 25 18 36 2022 1 -72 1 0 0 1 1785 0 1 63 -1
+I (111558) hwj: 110683 47 25 18 39 2029 1 -71 1 0 0 3 2535 0 1 64 -1
+I (111825) spykorbe: tasks 1s: orbr/p4=89.7% swdraw/p3=34.4% swdraw/p3=31.5% lvgl/p5=15.2% lcd_send/p6=13.9% noise_ctrl/p5=3.2% orbe/p5=2.5%
+I (112291) spykorbe: draw: 96 frames/10s shown, 332 drawn, render avg=30045us max=48838us scale=521919us/s smooth
+I (112292) spykorbe: draw parts us/frame: scene=13421 cloud=4980 (maths 1174) links=7182 anchors=1681 pulse=16 bursts=8; px/frame=38909 (cloud 5079) centres/frame=620 dropped=0
+I (112306) spykorbe: ui: 96 ticks/10s, interval avg=104261us max=129746us, scale 54366us/tick
+I (112632) hwj: 111756 47 25 18 39 2030 1 -71 1 0 0 2 1763 0 1 63 -1
+I (113672) hwj: 112796 47 25 18 39 2030 1 -72 1 0 0 2 1752 0 1 63 -1
+I (114713) hwj: 113837 47 25 18 39 2030 1 -71 1 0 0 2 1777 0 1 63 -1
+I (115757) hwj: 114881 47 25 18 39 2030 1 -71 1 0 0 2 2104 0 1 63 -1
+I (116796) hwj: 115920 46 25 18 39 2022 1 -71 1 0 0 2 1757 0 1 63 -1
+I (117844) hwj: 116968 47 25 18 39 2029 1 -72 1 3 0 3 2229 0 1 63 -1
+I (118571) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.23   .   +0.45   .     .     .     .     .     .   | pooled 2 moving: gated=+0.402 raw=+0.558 linear=-1.953 gate=0.09 step=104ms
+I (118581) spykorbe: world skill -0.15 -0.02 +0.00 +0.00 +0.00 +0.12 +0.11 -0.00 +0.00 +0.00 +0.00 surprise=1.89
+I (118889) hwj: 118013 47 25 18 39 2029 1 -72 1 0 0 5 4597 0 1 63 -1
+I (119923) hwj: 119047 47 25 18 39 2029 1 -71 1 0 0 4 4546 0 1 63 -1
+I (120956) hwj: 120080 47 25 18 39 2028 1 -72 1 0 0 5 4582 0 1 63 -1
+ctrl/p5=3.3%
+I (121994) hwj: 121118 47 25 18 39 2028 1 -71 1 0 0 5 4605 0 1 63 -1
+I (122296) spykorbe: draw: 96 frames/10s shown, 334 drawn, render avg=29839us max=47784us scale=521959us/s smooth
+I (122298) spykorbe: draw parts us/frame: scene=13557 cloud=4985 (maths 1152) links=6932 anchors=1663 pulse=16 bursts=6; px/frame=38867 (cloud 5149) centres/frame=622 dropped=0
+I (122311) spykorbe: ui: 96 ticks/10s, interval avg=104227us max=127697us, scale 54370us/tick
+I (122944) spykorbe: ram=47783 min=19115 block=25600 psram=2069840 stack=1148
+I (122945) spykorbe: n=100 peak_us=5421 pulse=0
+I (123042) hwj: 122166 46 25 18 39 2022 1 -71 1 1 0 2 1712 0 1 63 -1
+I (124089) hwj: 123213 47 25 18 39 2030 1 -70 1 0 0 2 1796 0 1 63 -1
+I (125132) hwj: 124256 47 25 18 39 2030 1 -68 1 0 0 2 1776 0 1 64 -1
+I (126174) hwj: 125298 47 25 18 39 2030 1 -70 1 1 0 2 1749 0 1 64 -1
+I (127218) hwj: 126342 47 25 18 39 2030 1 -79 1 0 0 2 1770 0 1 63 -1
+I (128261) hwj: 127385 47 25 18 39 2030 1 -69 1 0 0 1 1796 0 1 64 -1
+I (129306) hwj: 128430 46 25 18 39 2022 1 -79 1 0 0 1 1755 0 1 63 -1
+I (130349) hwj: 129473 47 25 18 39 2029 1 -77 1 1 0 3 2398 0 1 63 -1
+I (131387) hwj: 130511 47 25 18 39 2029 1 -77 1 0 0 3 2136 0 1 64 -1
+orbe/p5=2.5%
+I (131909) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.26   .   +0.48   .     .     .     .     .     .   | pooled 2 moving: gated=+0.432 raw=+0.574 linear=-2.078 gate=0.10 step=104ms
+I (131918) spykorbe: world skill -0.01 -0.00 +0.00 +0.00 +0.00 +0.12 +0.40 -0.00 +0.00 +0.00 +0.00 surprise=0.89
+I (132318) spykorbe: draw: 96 frames/10s shown, 336 drawn, render avg=29712us max=46265us scale=521835us/s smooth
+I (132320) spykorbe: draw parts us/frame: scene=13251 cloud=5078 (maths 1244) links=6968 anchors=1661 pulse=17 bursts=6; px/frame=38804 (cloud 12749053) centres/frame=622 dropped=0
+I (132334) spykorbe: ui: 96 ticks/10s, interval avg=104395us max=124665us, scale 54357us/tick
+I (132450) hwj: 131574 47 25 18 39 2029 1 -78 1 0 0 5 4870 0 1 64 -1
+I (133488) hwj: 132612 47 25 18 39 2028 1 -75 1 0 0 5 4805 0 1 64 -1
+I (134525) hwj: 133649 47 25 18 39 2029 1 -76 1 0 0 6 5172 0 1 64 -1
+I (135561) hwj: 134685 46 25 18 39 2020 1 -66 1 0 0 5 4554 0 1 64 -1
+I (136286) spykorbe: ram=47475 min=19115 block=25600 psram=2077164 stack=1148
+I (136287) spykorbe: n=100 peak_us=5802 pulse=0
+I (136594) hwj: 135718 46 25 18 38 2029 1 -70 1 0 0 2 1777 0 1 64 -1
+I (137631) hwj: 136755 46 25 18 39 2029 1 -70 1 0 0 2 1747 0 1 64 -1
+I (138672) hwj: 137796 46 25 18 39 2029 1 -68 1 0 0 2 1764 0 1 64 -1
+I (139715) hwj: 138839 46 25 18 39 2030 1 -61 1 0 0 2 1758 0 1 64 -1
+I (140764) hwj: 139888 47 25 18 39 2030 1 -60 1 0 0 2 1738 0 1 64 -1
+I (141809) hwj: 140933 47 25 18 39 2030 1 -66 1 0 0 2 1736 0 1 64 -1
+orbe/p5=2.5%
+I (142325) spykorbe: draw: 96 frames/10s shown, 331 drawn, render avg=30086us max=38309us scale=520378us/s smooth
+I (142327) spykorbe: draw parts us/frame: scene=13561 cloud=5015 (maths 1153) links=7118 anchors=1753 pulse=18 bursts=6; px/frame=78699 (cloud 5125) centres/frame=622 dropped=0
+I (142340) spykorbe: ui: 96 ticks/10s, interval avg=104240us max=126530us, scale 54206us/tick
+I (142877) hwj: 142001 47 25 18 39 2029 1 -69 1 0 0 3 2306 0 1 64 -1
+I (143920) hwj: 143044 47 25 18 39 2030 1 -69 1 0 0 2 1764 0 1 64 -1
+I (144965) hwj: 144089 46 25 18 39 2022 1 -68 1 0 0 2 1782 0 1 64 -1
+I (145278) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.27   .   +0.51   .     .     .     .     .     .   | pooled 2 moving: gated=+0.459 raw=+0.597 linear=-1.941 gate=0.10 step=104ms
+I (145287) spykorbe: world skill -0.00 -0.00 +0.00 +0.00 +0.00 +0.09 +0.39 -0.00 +0.00 +0.00 +0.00 surprise=1.52
+I (146107) hwj: 145231 46 25 18 39 2019 1 -69 1 2 0 6 4981 0 1 64 -1
+I (147147) hwj: 146271 47 25 18 39 2028 1 -69 1 0 0 4 4499 0 1 64 -1
+I (148180) hwj: 147304 47 25 18 39 2028 1 -69 1 0 0 5 4848 0 1 64 -1
+I (149211) hwj: 148335 47 25 18 39 2028 1 -69 1 0 0 5 4644 0 1 64 -1
+I (149726) spykorbe: ram=48299 min=19115 block=25600 psram=2078036 stack=1148
+I (149727) spykorbe: n=100 peak_us=6189 pulse=0
+I (150244) hwj: 149369 47 25 18 39 2030 1 -69 1 0 0 2 2170 0 1 64 -1
+I (151295) hwj: 150419 46 25 18 39 2022 1 -69 1 0 0 2 1726 0 1 64 -1
+orbe/p5=2.5%
+I (152333) spykorbe: draw: 96 frames/10s shown, 333 drawn, render avg=29932us max=48081us scale=518225us/s smooth
+I (152335) spykorbe: draw parts us/frame: scene=13361 cloud=4990 (maths 1141) links=7082 anchors=1743 pulse=16 bursts=6; px/frame=117152 (cloud 5131) centres/frame=620 dropped=0
+I (152335) hwj: 151460 47 25 18 39 2032 1 -68 1 0 0 2 1773 0 1 64 -1
+I (152349) spykorbe: ui: 96 ticks/10s, interval avg=104250us max=129471us, scale 53981us/tick
+I (153411) hwj: 152536 47 25 18 39 2030 1 -69 1 0 0 2 1785 0 1 64 -1
+I (154451) hwj: 153576 47 25 18 39 2030 1 -69 1 0 0 2 1767 0 1 64 -1

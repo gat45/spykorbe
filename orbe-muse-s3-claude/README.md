@@ -40,9 +40,16 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 | out-s318-tstat | d72a4ecee1bd900a | chronomètre des tâches FreeRTOS |
 | out-s318-prio5 | 8054766cdecf0410 | worker des neurones en priorité 5 : plus aucun pic de retard (cap-prio5) |
 | out-s318-prio5b | b234eb3fecb72b55 | + parts par image divisées par les images dessinées, chronomètre corrigé (cap-prio5b) |
+| out-s318-frag | 05128625e0784415 | + traceur de fragmentation de la RAM interne (cap-frag) |
+| out-s318-smooth2 | f66e11d2f554de71 | + déformation des faces lissée sur ~0,15 s, rendu sans rafales de rattrapage |
 
 ## Résultats mesurés sur la carte (pas sur P4)
 
+- Fragmentation (4 captures) : lien websocket de Muse connecté → plus grand bloc interne 25,6 Ko, pas de
+  lean ; lien coupé → 12–17 Ko (8–11 Ko vus par le gouverneur), lean jusqu'à 25 neurones. Tâche fautive pas
+  encore nommée (le traceur n'a vu qu'un démarrage connecté).
+- Conversation (cap-frag) : muse_chat 78–80 % du CPU, l'Orbe tombe à 1,5 image/s ; après l'appel, la tâche de
+  rendu rattrapait les images perdues (90 % CPU, 33 images/s pendant plus d'une minute) : corrigé dans smooth2.
 - prio5b (`mesures/cap-prio5b.txt`, 150 s, sans conversation) : toujours aucun pic de retard (0–7 ms).
   Parts réelles par image dessinée : scène 12 ms, nuage 4,4 ms, liens 5,3–6,3 ms, ancres 1,2–1,5 ms.
   Seule cause des passages en lean : plus grand bloc de RAM interne 10–11 Ko < seuil 12 Ko ; le gouverneur

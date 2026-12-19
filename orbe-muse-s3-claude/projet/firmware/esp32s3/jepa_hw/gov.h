@@ -218,9 +218,10 @@ static unsigned gov_n = 100;
    in which the governor saw a lag spike, to find what delays the neuron worker. */
 #include "freertos/task.h"
 #include "esp_heap_caps.h"
+#include <string.h>
 #define TS_MAX 48
 static TaskStatus_t *ts_now;
-static struct { TaskHandle_t h; configRUN_TIME_COUNTER_TYPE rt; } *ts_prev;
+static struct { TaskHandle_t h; configRUN_TIME_COUNTER_TYPE rt; char name[16]; } *ts_prev;
 static int ts_np;
 static volatile unsigned tstat_lag;   /* worst lag seen this second, ms (0 = no spike) */
 static void tstat_window(int64_t dt_us, unsigned lag) {
@@ -234,7 +235,35 @@ static void tstat_window(int64_t dt_us, unsigned lag) {
         pct[i] = dt_us > 0 ? (unsigned)((ts_now[i].ulRunTimeCounter - before) * 1000 / (uint64_t)dt_us) : 0;   /* per mille */
         idx[i] = i;
     }
-    for (int i = 0; i < n; i++) { ts_prev[i].h = ts_now[i].xHandle; ts_prev[i].rt = ts_now[i].ulRunTimeCounter; }
+    /* 19/12: fragmentation tracer. Internal heap each second; when its largest free block moves by
+       1 KB or more, or tasks come and go, one line names them (a task's stack and TCB are internal). */
+    {
+        static unsigned last_big, last_free;
+        multi_heap_info_t hi;
+        heap_caps_get_info(&hi, MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT);
+        char ev[160]; int e = 0;
+        for (int i = 0; i < n && e < (int)sizeof ev - 20; i++) {
+            int old = 0;
+            for (int j = 0; j < ts_np; j++) if (ts_prev[j].h == ts_now[i].xHandle) { old = 1; break; }
+            if (!old && ts_np) e += snprintf(ev + e, sizeof ev - e, " +%.12s", ts_now[i].pcTaskName);
+        }
+        for (int j = 0; j < ts_np && e < (int)sizeof ev - 20; j++) {
+            int alive = 0;
+            for (int i = 0; i < n; i++) if (ts_prev[j].h == ts_now[i].xHandle) { alive = 1; break; }
+            if (!alive) e += snprintf(ev + e, sizeof ev - e, " -%.12s", ts_prev[j].name);
+        }
+        unsigned big = (unsigned)hi.largest_free_block, fr = (unsigned)hi.total_free_bytes;
+        int moved = last_big && (big + 1024 <= last_big || last_big + 1024 <= big);
+        if (moved || e)
+            ESP_LOGI("spykorbe", "heap int: free=%u (%+d) largest=%u (%+d) free_blocks=%u used_blocks=%u min=%u;%s",
+                     fr, (int)fr - (int)last_free, big, (int)big - (int)last_big, (unsigned)hi.free_blocks,
+                     (unsigned)hi.allocated_blocks, (unsigned)hi.minimum_free_bytes, e ? ev : " no task change");
+        last_big = big; last_free = fr;
+    }
+    for (int i = 0; i < n; i++) {
+        ts_prev[i].h = ts_now[i].xHandle; ts_prev[i].rt = ts_now[i].ulRunTimeCounter;
+        strncpy(ts_prev[i].name, ts_now[i].pcTaskName, sizeof ts_prev[i].name - 1); ts_prev[i].name[sizeof ts_prev[i].name - 1] = 0;
+    }
     ts_np = n;
     if (lag == (unsigned)-1) return;
     for (int i = 0; i < n; i++) for (int j = i + 1; j < n; j++) if (pct[idx[j]] > pct[idx[i]]) { int t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
