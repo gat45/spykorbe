@@ -1614,3 +1614,47 @@ dev.write_text(dev.read_text() + '\n# s3_18.py 19/12 n: as the S3-206 profile, M
 print('s3_18: Muse stacks and setup tasks in PSRAM, 1 KiB PSRAM threshold (S3-206 profile)')
 # 19/12 o (negative, reverted): the scaler's two row buffers moved from the (now PSRAM) draw-thread stack to
 # fixed internal slots: scale 480 ms/s and swdraw 55%+37% unchanged, internal block 34.8 -> 31.7 KB. Not kept.
+
+# 19/12 p: a cheaper enlargement. The bilinear weights are rounded to quarters of a pixel, and each quarter is
+# made of RGB565 averages ((a&b)+(((a^b)&0xF7DE)>>1)), two pixels per 32-bit word for the vertical pass,
+# instead of a spread-and-multiply per pixel (measured 32.6 ms per UI tick, 480 ms of CPU per second).
+_p = px.read_text()
+_rep = [
+ ("        uint16_t hrow[2][512];\n",
+  "        uint16_t hrow[2][516] __attribute__((aligned(4)));   /* 19/12 p: word-aligned like dst */\n"
+  "        const int off=(int)(((uintptr_t)dst>>1)&1);\n"),
+ ("                uint16_t *h=hrow[slot];\n", "                uint16_t *h=hrow[slot]+off;\n"),
+ ("                    int c0=lerp_at[x],c1=c0<191?c0+1:191;\n                    unsigned wx=lerp_w[x];\n"
+  "                    uint32_t p=(a[c0]|((uint32_t)a[c0]<<16))&0x07E0F81Fu, q=(a[c1]|((uint32_t)a[c1]<<16))&0x07E0F81Fu;\n"
+  "                    uint32_t v=((p*(32-wx)+q*wx)>>5)&0x07E0F81Fu;\n                    h[x-x0]=(uint16_t)(v|(v>>16));\n",
+  "                    int c0=lerp_at[x],c1=c0<191?c0+1:191;\n                    unsigned qx=(lerp_w[x]+4u)>>3;   /* 0..4 quarters */\n"
+  "                    uint32_t pa=a[c0], pb=a[c1], m=(pa&pb)+(((pa^pb)&0xF7DEu)>>1);\n"
+  "                    uint32_t s1=qx<=1 ? pa : qx>=4 ? pb : m, s2=qx==0 ? pa : qx<=2 ? m : pb;\n"
+  "                    h[x-x0]=(uint16_t)((s1&s2)+(((s1^s2)&0xF7DEu)>>1));\n"),
+ ("            const uint16_t *top=hrow[r0&1],*bot=hrow[r1&1];\n",
+  "            const uint16_t *top=hrow[r0&1]+off,*bot=hrow[r1&1]+off;\n"
+  "            unsigned qy=(wy+4u)>>3;   /* 19/12 p: 0..4 quarters */\n"
+  "            if(r0!=r1 && qy==4) { memcpy(dst,bot,w*sizeof(*dst)); if(cf>=0) core_row(dst,y,x0,x1,cf); continue; }\n"
+  "            if(r0!=r1 && qy && (int)(((uintptr_t)dst>>1)&1)==off) {\n"
+  "                int x=0;\n"
+  "                if(off) { uint32_t t=top[0],b=bot[0],m=(t&b)+(((t^b)&0xF7DEu)>>1);\n"
+  "                          uint32_t s=qy==1 ? t : qy==3 ? b : m; dst[0]=(uint16_t)((s&m)+(((s^m)&0xF7DEu)>>1)); x=1; }\n"
+  "                const uint32_t *T=(const uint32_t*)(top+x),*B=(const uint32_t*)(bot+x); uint32_t *D=(uint32_t*)(dst+x);\n"
+  "                int n=(w-x)>>1;\n"
+  "                if(qy==2) for(int i=0;i<n;i++) { uint32_t t=T[i],b=B[i]; D[i]=(t&b)+(((t^b)&0xF7DEF7DEu)>>1); }\n"
+  "                else { const uint32_t *S=qy==1 ? T : B;\n"
+  "                    for(int i=0;i<n;i++) { uint32_t t=T[i],b=B[i],m=(t&b)+(((t^b)&0xF7DEF7DEu)>>1),s=S[i];\n"
+  "                                           D[i]=(s&m)+(((s^m)&0xF7DEF7DEu)>>1); } }\n"
+  "                x+=n<<1;\n"
+  "                if(x<w) { uint32_t t=top[x],b=bot[x],m=(t&b)+(((t^b)&0xF7DEu)>>1);\n"
+  "                          uint32_t s=qy==1 ? t : qy==3 ? b : m; dst[x]=(uint16_t)((s&m)+(((s^m)&0xF7DEu)>>1)); }\n"
+  "                if(cf>=0) core_row(dst,y,x0,x1,cf);\n"
+  "                continue;\n"
+  "            }\n"
+  "            if(!qy) wy=0;\n"),
+]
+for _a, _b in _rep:
+    assert _p.count(_a) == 1, _a[:60]
+    _p = _p.replace(_a, _b)
+px.write_text(_p)
+print('s3_18: enlargement by quarter-pixel RGB565 averages, two pixels per word')

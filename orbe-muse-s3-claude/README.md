@@ -48,6 +48,8 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 | out-s318-psram | da62f8959c6790a2 | piles Muse en PSRAM + seuil malloc 1024 : bloc 40 Ko mais dessin 55 %+38 % (seuil annulé) |
 | out-s318-psram2 | e501a98d019ec805 | **sur la carte** : piles Muse et tâches d'installation en PSRAM (profil S3-206 de Meta), seuil 4096 |
 | out-s318-hrow | 656ae1ee17f5aa31 | tampons de ligne du zoom en RAM interne : aucun gain (résultat négatif, annulé) |
+| out-s318-zoomq | c8346fd647f7c15b | **sur la carte** : zoom par moyennes au quart de pixel, 2 pixels par mot |
+| out-s318-zoomtest | bda609973fe97b42 | TEST de mesure seulement (Orbe noir, zoom supprimé) : ne pas flasher |
 
 ## Résultats mesurés sur la carte (pas sur P4)
 
@@ -62,6 +64,11 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 - Coût restant en mode fluide (psram2) : dessin LVGL 52–56 % + 34–36 %, orbr 25–34 %, lvgl 21 %, écran 20 %,
   temps libre 11–14 % par cœur ; le zoom bilinéaire 192→352 coûte ~475 ms de CPU par seconde.
 - Mode lean en conversation (build call) : pas encore mesuré pendant un appel.
+- Zoom au quart de pixel (cap-zoomq1..2) : 32,7 → 27,8 ms par tick UI (−15 %), 480 → 434 ms/s ; dessin LVGL
+  54 % + 36 % inchangé à 10,4 fps. Le calcul n'était pas le coût principal.
+- Part du zoom (cap-zoomtest, zoom remplacé par des lignes noires) : dessin LVGL 44 % + 25 % à 13 fps, soit
+  ~53 ms de CPU par image sans zoom contre ~87 ms avec : le zoom pèse ~40 %, la composition LVGL ~60 %.
+  Rendre directement en 352 px ne supprimerait que la part du zoom (et triplerait le coût du rendu).
 - Fragmentation (4 captures) : lien websocket de Muse connecté → plus grand bloc interne 25,6 Ko, pas de
   lean ; lien coupé → 12–17 Ko (8–11 Ko vus par le gouverneur), lean jusqu'à 25 neurones. Tâche fautive pas
   encore nommée (le traceur n'a vu qu'un démarrage connecté).
