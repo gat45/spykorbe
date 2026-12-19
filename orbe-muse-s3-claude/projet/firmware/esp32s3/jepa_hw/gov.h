@@ -336,6 +336,9 @@ static void orb_govern(const float pose[4], const float rates[11], unsigned n, u
     if (gov_force) want = gov_force == 2 ? 0 : gov_force == 1 ? 1 : gov_force;   /* 1 lean, 2 normal, 3/4 = 50/25 cells */
     else if (tight) { calm = 0; if (gov_level < 3 && (gov_level == 0 || (hold += step) >= 20)) { want = gov_level + 1; hold = 0; } }
     else { hold = 0; if (gov_level && !(busy && gov_level == 1) && (calm += step) >= 50) { want = gov_level - 1; calm = 0; } }
+    /* 19/12 k: a voice call takes ~80% of a core (muse_chat, measured cap-dtap): the smooth Orbe then fell to
+       0.7 fps (render 1.2 s a frame). In a call go lean at once (10 fps, plain zoom), as before the prio5 fix. */
+    if (!gov_force && busy && want == 0) want = 1;
     if (gov_force == 3) want = 2;
     if (gov_force == 4) want = 3;
     if (want != gov_level) {

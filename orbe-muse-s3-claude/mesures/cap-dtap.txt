@@ -1,0 +1,100 @@
+I (204000) hwj: 203124 47 25 19 39 2015 1 -72 2 23 14 5 1886 0 1 65 -1
+I (204614) spykorbe: neurons: 205 (1028 synapses, 11 KB PSRAM) in 2500 us
+I (205036) muse_ui: touch: a swipe (48 px), the control under its start gets no tap or hold
+I (205135) muse_input: talk key: press
+I (205136) muse_input: PTT down
+I (205201) muse_chat_session: stream 3: POST /voice/end-call
+I (205202) muse_call: end-call 92218fa6-341b-4df1-a793-b63f77b8185f (CALL ENDED)
+I (205306) muse_input: talk key: release
+I (205306) muse_input: PTT up
+I (205312) link.heartbeat: hb t=204s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=19K dma=39K/25K psram=2018K tun rx+0/0B tx+0/0B drop+0
+I (205529) muse_call: response done: cancelled
+I (205532) muse_call: realtime stream ended (HTTP 200)
+I (205541) muse_call: end-call confirmed
+I (205562) muse_call: call 92218fa6-341b-4df1-a793-b63f77b8185f ended: CALL ENDED after 49.1s; 1166 audio frames played, 0 dropped, 0 bad audio, 0 bad lines, 0 long lines skipped
+I (206012) hwj: 205136 46 25 19 39 2010 1 -63 1 0 0 2 2076 0 1 65 -1
+I (207708) hwj: 206832 47 25 19 39 2017 1 -58 1 0 0 3 2089 0 1 65 -1
+I (209461) hwj: 208586 47 25 19 39 2018 1 -58 1 1 0 2 2090 0 1 65 -1
+I (210344) link.heartbeat: hb t=209s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=19K dma=39K/25K psram=2018K tun rx+0/0B tx+0/0B drop+0
+I (211229) hwj: 210354 46 25 19 39 2009 1 -57 1 1 1 2 2191 0 1 65 -1
+I (211519) spykorbe: draw: 66 frames/10s shown, 121 drawn, render avg=78357us max=1998921us scale=535976us/s smooth
+I (211521) spykorbe: draw parts us/frame: scene=41562 cloud=7677 (maths 2019) links=12503 anchors=2810 pulse=7390 bursts=753; px/frame=65241 (cloud 5633) centres/frame=910 dropped=330
+I (211535) spykorbe: ui: 107 ticks/10s, interval avg=93635us max=128313us, scale 50091us/tick
+muse_input/p6=2.5%
+I (212393) muse_ui: touch: double tap, talk key tap (starts a conversation)
+I (212398) muse_input: talk key: press
+I (212399) muse_input: PTT down
+I (212599) muse_input: talk key: release
+I (212600) muse_input: PTT up
+I (212601) muse_voice: tap: under 250 ms, nothing sent
+I (212830) hwj: 211954 47 25 19 39 2018 1 -56 3 2 1 6 5685 0 1 65 -1
+I (212836) muse_chat_session: stream 4: POST /voice/realtime?call_id=374b878a-c047-4944-9121-05ef8cfdfe7f
+I (212837) muse_call: calling: 374b878a-c047-4944-9121-05ef8cfdfe7f
+I (213256) muse_call: realtime: HTTP 200 after 430 ms
+I (214218) muse_call: call 374b878a-c047-4944-9121-05ef8cfdfe7f live after 1392 ms
+I (214647) spykorbe: ram=48299 min=20231 block=25600 psram=2058536 stack=1148
+I (214649) spykorbe: n=200 peak_us=18262 pulse=0
+I (215062) hwj: 214186 47 25 19 39 2010 1 -59 2 21 11 8 6172 0 1 65 -1
+I (216186) link.heartbeat: hb t=215s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=19K dma=39K/25K psram=2006K tun rx+0/0B tx+0/0B drop+0
+I (217112) hwj: 216236 46 25 19 39 1992 1 -60 2 21 15 4 2232 0 1 65 -1
+I (219180) hwj: 218305 47 25 19 39 2004 1 -57 2 20 15 15 14513 0 1 65 -1
+I (219383) spykorbe: world skill -0.00 -0.00 +0.00 -0.05 -0.00 -0.01 -0.08 -0.03 +0.00 +0.00 +0.00 surprise=0.71
+I (221228) hwj: 220352 47 25 19 39 2008 1 -60 2 20 12 4 3083 0 1 65 -1
+I (221529) spykorbe: draw: 41 frames/10s shown, 56 drawn, render avg=165210us max=1873444us scale=549183us/s smooth
+I (221530) spykorbe: draw parts us/frame: scene=82817 cloud=28451 (maths 8544) links=33475 anchors=10726 pulse=17 bursts=2529; px/frame=206807 (cloud 6810) centres/frame=827 dropped=0
+I (221545) spykorbe: ui: 115 ticks/10s, interval avg=87042us max=128482us, scale 47755us/tick
+I (221814) spykorbe: tasks 1s: muse_chat/p5=79.6% swdraw/p3=31.9% swdraw/p3=29.0% lvgl/p5=18.9% lcd_send/p6=12.6% wifi/p23=8.4% muse_voice/p6=5.5%
+I (223318) spykorbe: faces wm skill vs persistence (gated, per face): +0.13 -0.00 +0.08 +0.30 +0.17 +0.01 +0.03 +0.22 +0.58 +0.45 +0.11 | pooled 11 moving: gated=+0.245 raw=+0.388 linear=-1.991 gate=0.33 step=207ms
+I (223327) hwj: 222452 47 25 19 39 2012 1 -60 2 22 12 13 2263 0 1 65 -1
+I (225376) hwj: 224500 47 25 19 39 2011 1 -75 2 23 12 7 6832 0 1 65 -1
+I (227437) hwj: 226561 47 25 19 39 2008 1 -79 2 20 12 7 6497 0 1 65 -1
+I (228145) link.heartbeat: hb t=227s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=19K dma=39K/25K psram=2012K tun rx+0/0B tx+0/0B drop+0
+I (229493) hwj: 228618 47 25 19 39 2015 1 -77 2 20 10 6 5166 0 1 66 -1
+I (231542) spykorbe: draw: 7 frames/10s shown, 7 drawn, render avg=1230661us max=1737353us scale=534019us/s smooth
+I (231543) spykorbe: draw parts us/frame: scene=824607 cloud=162229 (maths 43902) links=235455 anchors=53143 pulse=14 bursts=12096; px/frame=66255 (cloud 6073) centres/frame=819 dropped=0
+I (231558) spykorbe: ui: 97 ticks/10s, interval avg=103220us max=127538us, scale 55053us/tick
+I (231545) hwj: 230670 47 25 19 39 2011 1 -77 2 22 13 3 2494 0 1 66 -1
+I (231814) spykorbe: tasks 1s: muse_chat/p5=78.8% swdraw/p3=31.4% swdraw/p3=28.6% lvgl/p5=18.9% lcd_send/p6=13.0% wifi/p23=8.6% muse_voice/p6=5.4%
+I (233631) hwj: 232753 47 25 19 39 2007 1 -73 2 23 13 5 2920 0 1 66 -1
+I (234869) spykorbe: neurons: 170 (716 synapses, 9 KB PSRAM) in 9895 us
+I (235686) hwj: 234806 47 25 19 39 2018 1 -71 2 21 13 4 1796 0 1 66 -1
+I (237742) hwj: 236866 47 25 19 39 2014 1 -68 2 20 12 6 5747 0 1 66 -1
+I (239801) hwj: 238925 47 25 19 39 2012 1 -69 2 21 13 8 7468 0 1 66 -1
+I (241036) spykorbe: ram=47783 min=20231 block=25600 psram=2055956 stack=1148
+I (241037) spykorbe: n=170 peak_us=14513 pulse=0
+I (241635) spykorbe: draw: 7 frames/10s shown, 7 drawn, render avg=1341239us max=1655212us scale=545498us/s smooth
+I (241637) spykorbe: draw parts us/frame: scene=761027 cloud=145742 (maths 61855) links=327511 anchors=70101 pulse=5469 bursts=11941; px/frame=57772 (cloud 5948) centres/frame=804 dropped=0
+I (241652) spykorbe: ui: 98 ticks/10s, interval avg=102995us max=128605us, scale 55663us/tick
+I (241814) spykorbe: tasks 1s: muse_chat/p5=79.2% swdraw/p3=31.9% swdraw/p3=29.2% lvgl/p5=18.5% lcd_send/p6=12.7% wifi/p23=8.3% muse_voice/p6=5.4%
+I (241872) hwj: 240996 47 25 19 39 2011 1 -69 2 25 13 3 1796 0 1 66 -1
+I (243936) hwj: 243061 47 25 19 39 2015 1 -69 2 19 13 2 1959 0 1 66 -1
+I (241652) link.heartbeat: hb t=240s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=19K dma=39K/25K psram=2016K tun rx+0/0B tx+0/0B drop+0
+I (244968) spykorbe: neurons: 145 (521 synapses, 7 KB PSRAM) in 3509 us
+I (245781) spykorbe: world skill -0.00 -0.00 +0.00 +0.02 -0.00 +0.21 -0.01 -0.03 +0.00 +0.00 +0.00 surprise=0.62
+I (245997) hwj: 245120 47 25 19 39 2016 1 -69 2 22 13 8 5006 0 1 66 -1
+I (248053) hwj: 247175 46 25 19 39 2004 1 -69 2 20 13 2 1551 0 1 66 -1
+I (249697) spykorbe: faces wm skill vs persistence (gated, per face): +0.63 +0.32 +0.33 +0.41 +0.53 +0.31 +0.56 +0.26 +0.50 +0.66 +0.22 | pooled 11 moving: gated=+0.467 raw=+0.589 linear=-2.294 gate=0.56 step=205ms
+I (250112) hwj: 249236 47 25 19 39 2014 1 -70 2 19 10 3 2022 0 1 66 -1
+I (251651) spykorbe: draw: 9 frames/10s shown, 8 drawn, render avg=1165571us max=1318321us scale=531894us/s smooth
+I (251652) spykorbe: draw parts us/frame: scene=616585 cloud=239282 (maths 66737) links=173152 anchors=54487 pulse=13 bursts=27427; px/frame=51847 (cloud 5869) centres/frame=791 dropped=0
+I (251667) spykorbe: ui: 97 ticks/10s, interval avg=103253us max=125389us, scale 54834us/tick
+muse_voice/p6=5.4%
+I (252201) hwj: 251326 47 25 19 39 2012 1 -69 2 20 14 7 6274 0 1 66 -1
+I (252702) link.heartbeat: hb t=251s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=19K dma=39K/25K psram=2016K tun rx+0/0B tx+0/0B drop+0
+I (254247) hwj: 253372 47 25 19 39 2015 1 -69 2 19 13 2 1795 0 1 66 -1
+I (255076) spykorbe: neurons: 120 (359 synapses, 6 KB PSRAM) in 3929 us
+I (256311) hwj: 255436 47 25 19 39 2015 1 -70 2 21 12 2 1341 0 1 66 -1
+I (258371) hwj: 257496 47 25 19 39 2018 1 -74 2 24 12 2 1359 0 1 66 -1
+I (259221) muse_chat_session: stream 5: POST /voice/end-call
+I (259223) muse_call: end-call 374b878a-c047-4944-9121-05ef8cfdfe7f (CALL ENDED: ALL QUIET)
+I (259480) muse_call: response done: cancelled
+I (259485) muse_call: realtime stream ended (HTTP 200)
+I (259495) muse_call: end-call confirmed
+I (259515) muse_call: call 374b878a-c047-4944-9121-05ef8cfdfe7f ended: CALL ENDED: ALL QUIET after 46.7s; 1126 audio frames played, 0 dropped, 0 bad audio, 0 bad lines, 0 long lines skipped
+I (260246) hwj: 259371 47 25 19 39 2024 1 -76 1 0 0 1 1266 0 1 65 -1
+I (261726) spykorbe: draw: 34 frames/10s shown, 65 drawn, render avg=139642us max=1234678us scale=526131us/s smooth
+I (261728) spykorbe: draw parts us/frame: scene=60117 cloud=24669 (maths 8449) links=36781 anchors=4320 pulse=58 bursts=697; px/frame=44580 (cloud 5502) centres/frame=662 dropped=0
+I (261742) spykorbe: ui: 101 ticks/10s, interval avg=99758us max=139102us, scale 52092us/tick
+I (261814) spykorbe: tasks 1s: orbr/p4=70.6% swdraw/p3=39.9% swdraw/p3=33.8% lvgl/p5=20.0% lcd_send/p6=16.0% IDLE0/p0=4.4% noise_ctrl/p5=3.3%
+I (262019) hwj: 261143 47 25 19 39 2024 1 -80 1 0 0 2 1237 0 1 65 -1
+I (262132) link.heartbeat: hb t=261s setup=done wifi=up ws=up raw=up ble=off int=47K/25K min=19K dma=39K/25K psram=2023K tun rx+0/0B tx+0/0B drop+0

@@ -1,0 +1,137 @@
+I (4404) hwj: 3527 35 15 27 27 3008 1 -63 1 0 0 5 2649 0 1 51 -1
+I (5175) link.vm_api: HTTP 200, 1532 bytes (attempt 1)
+I (5177) link.vm_api: 1 VMs found
+I (5179) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (5258) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (5269) link.stack: muse_keep stack high water mark: 4084 bytes free
+W (5277) link.app: device token maintenance blocked; another setup operation is active
+I (5278) link.heartbeat: hb t=4s setup=done wifi=up ws=down raw=down ble=off int=30K/15K min=18K dma=23K/15K psram=3043K tun rx+0/0B tx+0/0B drop+0
+I (5300) link.stack: main stack high water mark: 3368 bytes free
+W (5302) link.app: device token maintenance blocked; another setup operation is active
+I (5304) link.heartbeat: hb t=4s setup=done wifi=up ws=down raw=down ble=off int=30K/15K min=18K dma=23K/15K psram=3044K tun rx+0/0B tx+0/0B drop+0
+I (5772) hwj: 4896 28 14 18 21 2961 1 -62 1 12 6 4 2524 0 1 52 -1
+I (5825) spykorbe: heap int: free=30663 (-5572) largest=15872 (+0) free_blocks=13 used_blocks=521 min=19215; +noise_ctrl
+I (6577) link.noise_ctrl: TLS session kept for resumption: 180 B of internal RAM
+I (6578) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 1332 ms
+I (6689) spykorbe: governor level 1 (lean, 100 cells): block=11K next_block=11K next_ram=26K lag=4ms temp=52C surprise=3.64
+I (6825) spykorbe: heap int: free=27107 (-3556) largest=11776 (-4096) free_blocks=14 used_blocks=519 min=19215; no task change
+I (6848) link.vm_api: HTTP 200, 1532 bytes (attempt 1)
+I (6849) link.vm_api: 1 VMs found
+I (6850) muse_chat_session: VM 97d7408f-ec56-4779-8801-b612dfe67ee0 (97d7408f-ec56-4779-8801-b612dfe67ee0) via device account, keyless
+I (6850) link.stack: muse_vm stack high water mark: 3492 bytes free
+I (7189) link.noise_ctrl: WebSocket upgraded to /v1/noise
+I (7259) link.noise_ctrl: handshake msg1 sent (32 bytes)
+I (7437) link.noise_ctrl: handshake msg2 received (132 bytes)
+I (7545) link.noise_ctrl: handshake msg3 sent (64 bytes), session established
+I (7547) link.noise_ctrl: opened POST /api/gadget/control stream
+W (7552) link.ble: plaintext status suppressed: ws_connected
+I (7552) link.app: control WebSocket connected
+I (7558) link.tun: NAPT enabled on tunnel netif
+I (7561) link.tun: tunnel netif up: ip=10.42.0.1 mtu=1280 idx=2
+I (7580) link.noise_ctrl: sent link.register (2821 bytes)
+I (7581) link.stack: noise_ctrl stack high water mark: 7180 bytes free
+I (7814) hwj: 6938 44 11 18 36 2483 1 -62 1 5 2 6 3873 0 1 53 -1
+I (7825) spykorbe: heap int: free=45435 (+18328) largest=11776 (+0) free_blocks=18 used_blocks=483 min=19215; +tun_tx -muse_vm
+I (7834) link.noise_ctrl: got response status=200 on stream 1
+I (7864) link.noise_ctrl: link.register acked; tunnel may open
+I (7867) link.noise_ctrl: sent link.heartbeat (27 bytes)
+I (7869) link.noise_tun: tunnel stream open (stream 2)
+I (8011) muse_chat_session: TLS in 1154 ms
+I (8049) link.noise_ctrl: got response status=200 on stream 2
+I (8169) link.app: OTA image validated (control WS up)
+I (8170) link.stack: ota_verify stack high water mark: 2632 bytes free
+I (9028) muse_chat_session: stream 1: POST /chat/subscribe
+I (9029) muse_chat_session: connected to VM 97d7408f-ec56-4779-8801-b612dfe67ee0 in 2171 ms (tls 1154, upgrade 592, noise 421, subscribe 2)
+W (9844) ESP32-S3-Touch-AMOLED-1.8: Warning: Long filenames on SD card are disabled in menuconfig!
+I (9899) hwj: 9024 47 11 18 40 1929 1 -62 1 14 11 6 2917 0 1 53 -1
+W (9937) SD_HOST: input line delay not supported, fallback to 0 delay
+I (9962) orbsd: mounted: 7580 MB, 20000 kHz, 1 line
+I (9988) orbsd: hwj log on the card: hwj/000034.log
+I (9994) orbsd: neurons: 100 (orbe/neurons on the card)
+I (9999) orbsd: Orbe state found on the card
+I (10116) spykorbe: state from the card restored (n=100)
+I (10117) spykorbe: ram=48635 min=19215 block=11776 psram=2078704 stack=1140
+I (10119) spykorbe: n=100 peak_us=4176 pulse=0
+I (10343) link.heartbeat: hb t=9s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2031K tun rx+0/0B tx+0/0B drop+0
+I (11533) spykorbe: governor level 2 (lean, 50 cells): block=11K next_block=11K next_ram=47K lag=8ms temp=53C surprise=1.16
+I (11825) spykorbe: tasks 1s: IDLE0/p0=48.6% IDLE1/p0=45.2% swdraw/p3=26.3% orbr/p4=24.5% swdraw/p3=15.3% lvgl/p5=15.3% lcd_send/p6=13.5%
+I (11827) spykorbe: draw: 89 frames/10s shown, 89 drawn, render avg=35265us max=738942us scale=243333us/s plain
+I (11837) spykorbe: draw parts us/frame: scene=13350 cloud=4643 (maths 1121) links=5294 anchors=1210 pulse=21 bursts=5; px/frame=35273 (cloud 5160) centres/frame=330 dropped=0
+I (11851) spykorbe: ui: 164 ticks/10s, interval avg=61392us max=239286us, scale 14837us/tick
+I (11952) hwj: 11076 47 11 18 39 2030 1 -64 1 0 0 4 2228 0 1 53 -1
+I (14081) hwj: 13205 47 11 18 39 2030 1 -62 1 0 0 5 2200 0 1 53 -1
+I (15364) link.heartbeat: hb t=14s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2031K tun rx+0/0B tx+0/0B drop+0
+I (15926) link.main: boot: USB; raw 0x15/0x15
+I (15926) spykorbe: governor level 3 (lean, 25 cells): block=11K next_block=11K next_ram=47K lag=7ms temp=53C surprise=0.20
+I (16402) hwj: 15525 47 11 18 39 2030 1 -62 1 0 0 3 769 0 1 53 -1
+I (18733) hwj: 17857 47 11 18 39 2030 1 -62 1 1 0 3 846 0 1 53 -1
+I (20405) link.heartbeat: hb t=19s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2030K tun rx+0/0B tx+0/0B drop+0
+I (21058) hwj: 20183 47 11 18 39 2030 1 -62 1 0 0 5 918 0 1 53 -1
+I (21825) spykorbe: tasks 1s: IDLE1/p0=50.1% IDLE0/p0=48.5% swdraw/p3=26.4% orbr/p4=20.1% swdraw/p3=15.5% lvgl/p5=15.0% lcd_send/p6=13.4%
+I (21851) spykorbe: draw: 101 frames/10s shown, 100 drawn, render avg=23310us max=31805us scale=0us/s plain
+I (21852) spykorbe: draw parts us/frame: scene=10222 cloud=4228 (maths 1013) links=5456 anchors=1174 pulse=20 bursts=5; px/frame=66587 (cloud 5143) centres/frame=0 dropped=0
+I (21865) spykorbe: ui: 209 ticks/10s, interval avg=47961us max=80375us, scale 0us/tick
+I (23347) hwj: 22471 47 11 18 39 2032 1 -62 1 0 0 2 630 0 1 53 -1
+I (25409) link.heartbeat: hb t=24s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2032K tun rx+0/0B tx+0/0B drop+0
+I (25735) hwj: 24860 47 11 18 39 2030 1 -62 1 0 0 4 870 0 1 54 -1
+I (27358) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.00   .   +0.04   .     .     .     .     .     .   | pooled 2 moving: gated=+0.035 raw=+0.186 linear=-2.078 gate=0.02 step=233ms
+I (27367) spykorbe: world skill -0.11 +0.00 +0.00 +0.00 +0.00 -0.03 -0.02 +0.00 +0.00 +0.00 +0.00 surprise=0.35
+I (28051) hwj: 27175 47 11 18 39 2032 1 -62 1 1 1 1 622 0 1 54 -1
+I (30398) hwj: 29522 47 11 18 39 2030 1 -63 1 0 0 3 859 0 1 54 -1
+I (30412) link.heartbeat: hb t=29s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2030K tun rx+0/0B tx+0/0B drop+0
+I (31825) spykorbe: tasks 1s: IDLE0/p0=45.2% IDLE1/p0=44.9% swdraw/p3=30.1% orbr/p4=23.5% lvgl/p5=16.3% lcd_send/p6=14.6% swdraw/p3=14.5%
+I (31873) spykorbe: draw: 100 frames/10s shown, 100 drawn, render avg=22137us max=26138us scale=0us/s plain
+I (31874) spykorbe: draw parts us/frame: scene=9457 cloud=4080 (maths 962) links=5254 anchors=1121 pulse=18 bursts=5; px/frame=34044 (cloud 5078) centres/frame=0 dropped=0
+I (31887) spykorbe: ui: 210 ticks/10s, interval avg=47723us max=78651us, scale 0us/tick
+I (32731) hwj: 31855 47 11 18 39 2032 1 -62 1 0 0 2 626 0 1 54 -1
+I (34983) hwj: 34106 47 11 18 39 2030 1 -63 1 0 0 4 1842 0 1 54 -1
+I (35430) link.heartbeat: hb t=34s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2030K tun rx+0/0B tx+0/0B drop+0
+I (37316) hwj: 36439 47 11 18 39 2030 1 -62 1 0 0 2 793 0 1 54 -1
+I (39416) spykorbe: ram=48407 min=19215 block=11776 psram=2079064 stack=1140
+I (39418) spykorbe: n=100 peak_us=4108 pulse=0
+I (39637) hwj: 38760 47 11 18 39 2030 1 -62 1 0 0 4 1389 0 1 54 -1
+I (40435) link.heartbeat: hb t=39s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2032K tun rx+0/0B tx+0/0B drop+0
+I (41825) spykorbe: tasks 1s: IDLE1/p0=51.2% IDLE0/p0=49.2% swdraw/p3=27.2% orbr/p4=20.4% lvgl/p5=14.7% lcd_send/p6=13.9% swdraw/p3=12.7%
+I (41879) spykorbe: draw: 100 frames/10s shown, 99 drawn, render avg=22109us max=25887us scale=0us/s plain
+I (41881) spykorbe: draw parts us/frame: scene=9589 cloud=4111 (maths 968) links=5090 anchors=1115 pulse=17 bursts=10; px/frame=68651 (cloud 5119) centres/frame=0 dropped=0
+I (41893) spykorbe: ui: 211 ticks/10s, interval avg=47421us max=70559us, scale 0us/tick
+I (41952) hwj: 41077 47 11 18 39 2030 1 -62 1 0 0 4 893 0 1 54 -1
+I (44344) hwj: 43469 47 11 18 39 2030 1 -62 1 0 0 4 894 0 1 54 -1
+I (45438) link.heartbeat: hb t=44s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2032K tun rx+0/0B tx+0/0B drop+0
+I (46626) hwj: 45749 47 11 18 39 2031 1 -62 1 0 0 2 748 0 1 54 -1
+I (48872) hwj: 47996 47 11 18 39 2031 1 -62 1 0 0 3 1722 0 1 54 -1
+I (50508) link.heartbeat: hb t=49s setup=done wifi=up ws=up raw=up ble=off int=46K/11K min=18K dma=39K/11K psram=2022K tun rx+0/0B tx+0/0B drop+0
+I (51219) hwj: 50343 47 11 18 39 2032 1 -62 1 0 0 1 624 0 1 54 -1
+I (51825) spykorbe: tasks 1s: IDLE0/p0=49.1% IDLE1/p0=48.5% swdraw/p3=26.6% orbr/p4=21.5% swdraw/p3=15.0% lvgl/p5=15.0% lcd_send/p6=13.4%
+I (51976) spykorbe: draw: 101 frames/10s shown, 100 drawn, render avg=22527us max=26583us scale=0us/s plain
+I (51978) spykorbe: draw parts us/frame: scene=9615 cloud=4109 (maths 960) links=5485 anchors=1111 pulse=16 bursts=5; px/frame=34787 (cloud 5117) centres/frame=0 dropped=0
+I (51990) spykorbe: ui: 210 ticks/10s, interval avg=48081us max=69060us, scale 0us/tick
+I (53456) hwj: 52579 47 11 18 39 2031 1 -62 1 0 0 3 732 0 1 54 -1
+I (55625) link.heartbeat: hb t=54s setup=done wifi=up ws=up raw=up ble=off int=46K/11K min=18K dma=39K/11K psram=2024K tun rx+0/0B tx+0/0B drop+0
+I (55757) hwj: 54881 47 11 18 39 2030 1 -62 1 0 0 5 2783 0 1 54 -1
+I (56881) spykorbe: faces wm skill vs persistence (gated, per face):   .     .     .     .     .     .     .     .     .     .     .   | pooled 0 moving: gated=+0.000 raw=+0.000 linear=+0.000 gate=0.02 step=226ms
+I (56891) spykorbe: world skill -0.01 +0.00 +0.00 +0.00 +0.00 -0.01 -0.00 +0.16 +0.00 +0.00 +0.00 surprise=1.03
+I (57978) hwj: 57103 47 11 18 39 2030 1 -62 1 0 0 4 860 0 1 54 -1
+I (60312) hwj: 59436 47 11 18 39 2030 1 -62 1 0 0 4 904 0 1 55 -1
+I (60715) link.heartbeat: hb t=59s setup=done wifi=up ws=up raw=up ble=off int=46K/11K min=18K dma=39K/11K psram=2032K tun rx+0/0B tx+0/0B drop+0
+/p6=13.9%
+I (62027) spykorbe: draw: 100 frames/10s shown, 99 drawn, render avg=22158us max=26067us scale=0us/s plain
+I (62028) spykorbe: draw parts us/frame: scene=9160 cloud=4115 (maths 1008) links=5530 anchors=1114 pulse=15 bursts=5; px/frame=33749 (cloud 5119) centres/frame=0 dropped=0
+I (62041) spykorbe: ui: 211 ticks/10s, interval avg=47634us max=69231us, scale 0us/tick
+I (62596) hwj: 61720 47 11 18 39 2032 1 -62 1 0 0 3 1355 0 1 55 -1
+I (64603) hwj: 63728 47 11 18 39 2030 1 -62 1 0 0 4 914 0 1 55 -1
+I (65758) link.heartbeat: hb t=64s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2030K tun rx+0/0B tx+0/0B drop+0
+I (66744) hwj: 65867 47 11 18 39 2030 1 -62 1 0 0 4 1568 0 1 55 -1
+I (68341) spykorbe: ram=48407 min=19215 block=11776 psram=2077748 stack=1140
+I (68343) spykorbe: n=100 peak_us=3207 pulse=0
+I (68971) hwj: 68095 47 11 18 39 2032 1 -62 1 0 0 1 628 0 1 55 -1
+I (70798) link.heartbeat: hb t=69s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2032K tun rx+0/0B tx+0/0B drop+0
+I (71271) hwj: 70395 47 11 18 39 2030 1 -62 1 0 0 4 1845 0 1 55 -1
+/p6=13.6%
+I (72080) spykorbe: draw: 101 frames/10s shown, 100 drawn, render avg=24024us max=29706us scale=0us/s plain
+I (72081) spykorbe: draw parts us/frame: scene=9917 cloud=4247 (maths 1022) links=6242 anchors=1409 pulse=17 bursts=6; px/frame=68120 (cloud 5125) centres/frame=0 dropped=0
+I (72094) spykorbe: ui: 206 ticks/10s, interval avg=48801us max=69418us, scale 0us/tick
+I (73577) hwj: 72701 47 11 18 39 2030 1 -62 1 0 0 5 892 0 1 55 -1
+I (75802) link.heartbeat: hb t=74s setup=done wifi=up ws=up raw=up ble=off int=47K/11K min=18K dma=39K/11K psram=2030K tun rx+0/0B tx+0/0B drop+0
+I (75811) hwj: 74934 47 11 18 39 2030 1 -62 1 0 0 4 895 0 1 55 -1
+I (78133) hwj: 77258 47 11 18 39 2030 1 -62 1 0 0 4 899 0 1 55 -1

@@ -1,0 +1,70 @@
+I (13150) hwj: 12275 81 40 72 74 1988 1 -64 1 0 0 2 1793 0 1 53 -1
+I (14446) hwj: 13570 81 40 72 74 1987 1 -63 1 0 0 3 2295 0 1 53 -1
+I (15710) hwj: 14835 81 40 72 73 1987 1 -64 1 0 0 2 2254 0 1 53 -1
+I (15926) link.main: boot: USB; raw 0x15/0x15
+I (16052) link.heartbeat: hb t=15s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1988K tun rx+0/0B tx+0/0B drop+0
+I (16974) hwj: 16099 81 40 72 73 1987 1 -62 1 0 0 2 1761 0 1 54 -1
+I (18221) hwj: 17346 81 40 72 73 1988 1 -62 1 0 0 2 1767 0 1 54 -1
+I (19143) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.00   .   +0.08   .     .     .     .     .     .   | pooled 2 moving: gated=+0.061 raw=+0.220 linear=-2.078 gate=0.03 step=129ms
+I (19153) spykorbe: world skill -0.14 +0.00 +0.00 +0.00 +0.00 -0.02 -0.01 +0.00 +0.00 +0.00 +0.00 surprise=0.17
+I (19558) hwj: 18682 81 40 72 73 1987 1 -65 1 0 0 1 1781 0 1 54 -1
+I (20863) hwj: 19987 81 40 72 73 1987 1 -64 1 0 0 3 2188 0 1 54 -1
+I (21073) link.heartbeat: hb t=20s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1988K tun rx+0/0B tx+0/0B drop+0
+I (21826) spykorbe: tasks 1s: swdraw/p3=56.2% swdraw/p3=38.6% lvgl/p5=22.8% orbr/p4=21.1% lcd_send/p6=21.0% IDLE1/p0=13.1% IDLE0/p0=12.7%
+I (21871) spykorbe: draw: 94 frames/10s shown, 94 drawn, render avg=27950us max=37356us scale=464852us/s smooth
+I (21873) spykorbe: draw parts us/frame: scene=13992 cloud=4800 (maths 1073) links=5150 anchors=1300 pulse=22 bursts=4; px/frame=69615 (cloud 4938) centres/frame=569 dropped=0
+I (21886) spykorbe: ui: 155 ticks/10s, interval avg=64571us max=83624us, scale 29990us/tick
+I (22167) hwj: 21292 81 40 72 73 1986 1 -61 1 0 0 5 4551 0 1 54 -1
+I (23440) hwj: 22564 81 40 72 73 1986 1 -61 1 0 0 5 5212 0 1 54 -1
+I (24750) hwj: 23874 81 40 72 73 1986 1 -61 1 0 0 5 4896 0 1 54 -1
+I (26028) hwj: 25152 81 40 72 73 1986 1 -62 1 0 0 5 4777 0 1 54 -1
+I (26106) link.heartbeat: hb t=25s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1988K tun rx+0/0B tx+0/0B drop+0
+I (27045) spykorbe: ram=83419 min=73779 block=40960 psram=2034652 stack=1140
+I (27047) spykorbe: n=100 peak_us=5913 pulse=0
+I (27296) hwj: 26420 81 40 72 73 1988 1 -61 1 0 0 1 1767 0 1 55 -1
+I (28635) hwj: 27759 81 40 72 73 1987 1 -62 1 0 0 1 1769 0 1 55 -1
+I (29974) hwj: 29098 81 40 72 73 1987 1 -62 1 1 1 2 2114 0 1 55 -1
+I (31138) link.heartbeat: hb t=30s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1988K tun rx+0/0B tx+0/0B drop+0
+I (31274) hwj: 30398 81 40 72 73 1987 1 -62 1 0 0 3 2078 0 1 55 -1
+I (31826) spykorbe: tasks 1s: swdraw/p3=56.9% swdraw/p3=38.6% lvgl/p5=23.1% orbr/p4=21.5% lcd_send/p6=21.1% IDLE1/p0=12.9% IDLE0/p0=11.5%
+I (31895) spykorbe: draw: 96 frames/10s shown, 96 drawn, render avg=27935us max=35395us scale=466849us/s smooth
+I (31896) spykorbe: draw parts us/frame: scene=13777 cloud=4638 (maths 1040) links=5538 anchors=1277 pulse=17 bursts=4; px/frame=35108 (cloud 4985) centres/frame=574 dropped=0
+I (31909) spykorbe: ui: 154 ticks/10s, interval avg=65087us max=93006us, scale 30314us/tick
+I (32564) hwj: 31689 81 40 72 73 1987 1 -62 1 0 0 2 1771 0 1 55 -1
+I (33911) hwj: 33036 81 40 72 73 1988 1 -62 1 0 0 2 1770 0 1 55 -1
+I (35209) hwj: 34334 81 40 72 73 1987 1 -62 1 0 0 2 1772 0 1 55 -1
+I (35869) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.03   .   +0.23   .     .     .     .     .     .   | pooled 2 moving: gated=+0.182 raw=+0.363 linear=-1.913 gate=0.05 step=132ms
+I (35878) spykorbe: world skill -0.03 +0.00 +0.00 +0.00 +0.00 -0.01 -0.01 +0.00 +0.00 +0.00 +0.00 surprise=0.52
+I (36159) link.heartbeat: hb t=35s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1989K tun rx+0/0B tx+0/0B drop+0
+I (36560) hwj: 35684 81 40 72 73 1987 1 -62 1 0 0 2 1763 0 1 55 -1
+I (37897) hwj: 37021 81 40 72 73 1987 1 -62 1 0 0 2 2129 0 1 55 -1
+I (39240) hwj: 38364 81 40 72 73 1986 1 -61 1 0 0 5 4918 0 1 55 -1
+I (40511) hwj: 39636 81 40 72 73 1986 1 -61 1 0 0 5 4685 0 1 55 -1
+I (41182) link.heartbeat: hb t=40s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1987K tun rx+0/0B tx+0/0B drop+0
+I (41788) hwj: 40912 81 40 72 73 1986 1 -62 1 0 0 5 4704 0 1 55 -1
+I (41826) spykorbe: tasks 1s: swdraw/p3=56.0% swdraw/p3=37.7% lvgl/p5=22.4% lcd_send/p6=21.1% orbr/p4=20.6% IDLE1/p0=13.1% IDLE0/p0=11.4%
+I (41924) spykorbe: draw: 105 frames/10s shown, 105 drawn, render avg=27727us max=35992us scale=469053us/s smooth
+I (41925) spykorbe: draw parts us/frame: scene=13719 cloud=4761 (maths 1078) links=5283 anchors=1291 pulse=15 bursts=4; px/frame=35484 (cloud 4964) centres/frame=567 dropped=0
+I (41939) spykorbe: ui: 152 ticks/10s, interval avg=65979us max=92507us, scale 30858us/tick
+I (43112) hwj: 42237 81 40 72 73 1986 1 -61 1 0 0 5 4568 0 1 55 -1
+I (43876) spykorbe: ram=83419 min=73779 block=40960 psram=2034836 stack=1140
+I (43877) spykorbe: n=100 peak_us=6052 pulse=0
+I (44414) hwj: 43538 81 40 72 73 1987 1 -62 1 0 0 3 2236 0 1 55 -1
+I (45706) hwj: 44831 81 40 72 73 1987 1 -61 1 0 0 2 1769 0 1 55 -1
+I (46236) link.heartbeat: hb t=45s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1987K tun rx+0/0B tx+0/0B drop+0
+I (47071) hwj: 46195 81 40 72 73 1987 1 -61 1 0 0 2 1787 0 1 55 -1
+I (48423) hwj: 47548 81 40 72 73 1986 1 -61 1 0 1 2 1971 0 1 55 -1
+I (49726) hwj: 48851 81 40 72 73 1987 1 -62 1 0 0 2 1771 0 1 55 -1
+I (51067) hwj: 50192 81 40 72 73 1987 1 -61 1 0 0 2 1762 0 1 55 -1
+I (51277) link.heartbeat: hb t=50s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1988K tun rx+0/0B tx+0/0B drop+0
+I (51826) spykorbe: tasks 1s: swdraw/p3=55.3% swdraw/p3=37.9% orbr/p4=23.1% lvgl/p5=22.3% lcd_send/p6=21.0% IDLE1/p0=13.0% IDLE0/p0=12.2%
+I (51961) spykorbe: draw: 109 frames/10s shown, 109 drawn, render avg=27327us max=35811us scale=470464us/s smooth
+I (51963) spykorbe: draw parts us/frame: scene=13387 cloud=4727 (maths 1058) links=5320 anchors=1242 pulse=16 bursts=4; px/frame=35486 (cloud 4953) centres/frame=574 dropped=0
+I (51976) spykorbe: ui: 152 ticks/10s, interval avg=66035us max=84624us, scale 30951us/tick
+I (52380) hwj: 51504 81 40 72 73 1987 1 -61 1 0 0 2 2184 0 1 55 -1
+I (52754) spykorbe: faces wm skill vs persistence (gated, per face):   .     .   +0.07   .   +0.34   .     .     .     .     .     .   | pooled 2 moving: gated=+0.278 raw=+0.452 linear=-2.078 gate=0.07 step=130ms
+I (52764) spykorbe: world skill -0.00 +0.00 +0.00 +0.00 +0.00 -0.00 +0.05 -0.00 +0.00 +0.00 +0.00 surprise=0.83
+I (53670) hwj: 52795 81 40 72 73 1987 1 -62 1 1 0 2 1776 0 1 55 -1
+I (54969) hwj: 54093 81 40 72 73 1988 1 -62 1 0 0 2 2146 0 1 55 -1
+I (56278) hwj: 55402 81 40 72 73 1986 1 -61 1 0 0 4 4543 0 1 56 -1
+I (56308) link.heartbeat: hb t=55s setup=done wifi=up ws=up raw=up ble=off int=81K/40K min=72K dma=73K/40K psram=1987K tun rx+0/0B tx+0/0B drop+0

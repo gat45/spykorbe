@@ -1192,6 +1192,12 @@ static void orb_render_task(void *arg) {
         if(!orb_ractive) { orb_rbusy=0; ulTaskNotifyTake(pdTRUE,portMAX_DELAY); start=xTaskGetTickCount(); continue; }
         orb_rbusy=1;
         orb_draw_frame();
+        /* 19/12 m: one frame ahead of the screen. Measured 250 drawn for 125 shown: half the drawing was thrown
+           away. Wait until the UI takes this frame (it notifies), then draw the next one, fresh for its next tick. */
+        while(orb_ractive && orb_gr>=0) {
+            ulTaskNotifyTake(pdTRUE,pdMS_TO_TICKS(50));
+            if(esp_timer_get_time()-orb_rkick_us>200000) orb_ractive=0;
+        }
         TickType_t period=pdMS_TO_TICKS(orb_budget_ok ? 40 : 100), now_t=xTaskGetTickCount();
         if(now_t-start>2*period) start=now_t;   /* 19/12 k: behind (a call took the CPU): start again, no catch-up burst (measured 90% CPU, 33 fps for 60 s) */
         vTaskDelayUntil(&start,period);   /* 25 fps; lean 10 fps (19/12 g: priority 1 measured worse, lag unchanged) */
@@ -1235,6 +1241,7 @@ _rep = [
   "    if(orb_gr>=0) { orb_gf=orb_gr; orb_gr=-1; shown=orb_gf; }\n"
   "    taskEXIT_CRITICAL(&orb_rmux);\n"
   "    if(shown>=0) { orb_front=grid_mem[shown]; core_front=shown; frames++; }   /* grid and centres together */\n"
+  "    if(shown>=0 && orb_rtask) xTaskNotifyGive(orb_rtask);   /* s3_18.py 19/12 m: the render task draws the next */\n"
   "    cost_sum=orb_rcost_sum; cost_max=orb_rcost_max;\n"),
  ('"draw: %u frames/10s scene avg=%uus max=%uus scale=%uus/s%s",\n                               frames,cost_sum/frames,cost_max,orb_scale_us/10,orb_budget_ok?" smooth":" plain");',
   '"draw: %u frames/10s shown, %u drawn, render avg=%uus max=%uus scale=%uus/s%s",\n'
@@ -1557,7 +1564,8 @@ _rep = [
   "        m=.62f*.84f/sqrtf(m);   /* on the face, just under the shell */\n"
   "        for(int k=0;k<3;k++) w[k]=(shell_R[3*k]*u[0]+shell_R[3*k+1]*u[1]+shell_R[3*k+2]*u[2])*m;\n"
   "        OrbPoint q=project(w[0],w[1],w[2],1,0);\n"
-  "        unsigned a=q.z<0 ? g : g/3;   /* the far side, dimmer */\n"
+  "        if(q.z>=0) continue;   /* 19/12 l: only the neurons on the visible side */\n"
+  "        unsigned a=g;\n"
   "        shine((int)q.x,(int)q.y,2+g/90,color[f],a);\n"
   "        light_at((int)q.x,(int)q.y,0xffff,a*3/4);\n"
   "    }\n"
@@ -1580,3 +1588,29 @@ print('s3_18: task stopwatch (FreeRTOS run time stats)')
 # Neuron time first: the worker (~3% CPU) goes to priority 5, above the render (4) and LVGL drawing (3).
 edit(px, 'xTaskCreate(orb_worker,"orbe",4096,NULL,1,NULL)', 'xTaskCreate(orb_worker,"orbe",4096,NULL,5,NULL)')
 print('s3_18: neuron worker at priority 5 (stopwatch 19/12)')
+
+# 19/12 l: only the visible neurons. The halo neurons, their strongest synapse and their glow are drawn
+# only on the near side of the sphere (depth < 0); the far side is no longer drawn (and costs nothing).
+_t = sc.read_text()
+_rep = [
+ ("    for(unsigned i=0;i<view.n;i++) if(view.active[i] || view.charge[i]>96) {\n",
+  "    for(unsigned i=0;i<view.n;i++) if((view.active[i] || view.charge[i]>96) && halo[i].z<0) {   /* s3_18.py 19/12 l: visible side */\n"),
+ ("        int x=(int)halo[i].x,y=(int)halo[i].y,on=view.active[i];\n",
+  "        if(halo[i].z>=0) continue;   /* s3_18.py 19/12 l: only the visible neurons */\n        int x=(int)halo[i].x,y=(int)halo[i].y,on=view.active[i];\n"),
+]
+for _a, _b in _rep:
+    assert _t.count(_a) == 1, (_t.count(_a), _a[:70])
+    _t = _t.replace(_a, _b)
+sc.write_text(_t)
+print('s3_18: only the visible neurons are drawn')
+
+# 19/12 n: internal RAM fragmentation (cap-pace heap tracer): at boot muse_vm frees 18 KB while tun_tx is
+# created inside that hole, and the largest internal block stays at 11.7 KB; the governor then runs 25 cells.
+# Meta's own S3-206 profile (sdkconfig.muse-waveshare-s3-206) moves these stacks and allocations to PSRAM;
+# this board meets the same conditions (code and rodata in PSRAM, FREERTOS_TASK_CREATE_ALLOW_EXT_MEM).
+dev.write_text(dev.read_text() + '\n# s3_18.py 19/12 n: as the S3-206 profile, Muse stacks and setup tasks in PSRAM, allocations of 1 KiB and up prefer PSRAM\n'
+               'CONFIG_MUSE_STACKS_IN_PSRAM=y\nCONFIG_HOMEHUB_SETUP_TASKS_IN_PSRAM=y\n')
+# 1024 tried (psram build): internal 83 KB free, but LVGL's 1-4 KB objects went to PSRAM: drawing 55%+38% vs 43%+36%. Kept at 4096.
+print('s3_18: Muse stacks and setup tasks in PSRAM, 1 KiB PSRAM threshold (S3-206 profile)')
+# 19/12 o (negative, reverted): the scaler's two row buffers moved from the (now PSRAM) draw-thread stack to
+# fixed internal slots: scale 480 ms/s and swdraw 55%+37% unchanged, internal block 34.8 -> 31.7 KB. Not kept.

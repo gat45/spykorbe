@@ -42,9 +42,26 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 | out-s318-prio5b | b234eb3fecb72b55 | + parts par image divisées par les images dessinées, chronomètre corrigé (cap-prio5b) |
 | out-s318-frag | 05128625e0784415 | + traceur de fragmentation de la RAM interne (cap-frag) |
 | out-s318-smooth2 | f66e11d2f554de71 | + déformation des faces lissée sur ~0,15 s, rendu sans rafales de rattrapage |
+| out-s318-call | d1f9ef7f2948819a | conversation → lean forcé (l'Orbe fluide tombait à 0,7 fps en appel) |
+| out-s318-visible | f782736923038686 | seuls les neurones de la face visible sont dessinés (scène 12 → 9–10 ms) |
+| out-s318-pace | adccd443303e10ac | rendu cadencé sur l'écran : dessiné = affiché, orbr 62 % → 20–24 % |
+| out-s318-psram | da62f8959c6790a2 | piles Muse en PSRAM + seuil malloc 1024 : bloc 40 Ko mais dessin 55 %+38 % (seuil annulé) |
+| out-s318-psram2 | e501a98d019ec805 | **sur la carte** : piles Muse et tâches d'installation en PSRAM (profil S3-206 de Meta), seuil 4096 |
+| out-s318-hrow | 656ae1ee17f5aa31 | tampons de ligne du zoom en RAM interne : aucun gain (résultat négatif, annulé) |
 
 ## Résultats mesurés sur la carte (pas sur P4)
 
+- Fragmentation résolue (`mesures/cap-psb1..3.txt`, 3 démarrages) : le traceur (cap-pace) a montré muse_vm
+  libérant 18 Ko au boot pendant que tun_tx (pile interne, CONFIG_MUSE_STACKS_IN_PSRAM absent) se créait dans
+  le trou → plus grand bloc 11,7 Ko et gouverneur à 25 neurones. Avec CONFIG_MUSE_STACKS_IN_PSRAM et
+  CONFIG_HOMEHUB_SETUP_TASKS_IN_PSRAM (comme le profil S3-206 de Meta) : RAM interne libre 70,8 Ko, plus grand
+  bloc 34,8 Ko aux 3 démarrages, mode fluide tenu, 11–12 fps affichés = dessinés, rendu 27 ms.
+- Seuil SPIRAM_MALLOC_ALWAYSINTERNAL 1024 (cap-psram1..3) : 83 Ko libres, bloc 40 Ko, mais le dessin LVGL
+  monte à 55 % + 38 % : annulé, seuil 4096 gardé.
+- Tampons de ligne du zoom en RAM interne (cap-hrow1..2) : zoom 480 ms/s inchangé, −3 Ko de bloc : annulé.
+- Coût restant en mode fluide (psram2) : dessin LVGL 52–56 % + 34–36 %, orbr 25–34 %, lvgl 21 %, écran 20 %,
+  temps libre 11–14 % par cœur ; le zoom bilinéaire 192→352 coûte ~475 ms de CPU par seconde.
+- Mode lean en conversation (build call) : pas encore mesuré pendant un appel.
 - Fragmentation (4 captures) : lien websocket de Muse connecté → plus grand bloc interne 25,6 Ko, pas de
   lean ; lien coupé → 12–17 Ko (8–11 Ko vus par le gouverneur), lean jusqu'à 25 neurones. Tâche fautive pas
   encore nommée (le traceur n'a vu qu'un démarrage connecté).
