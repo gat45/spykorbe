@@ -38,10 +38,15 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 | out-s318-faces2 | 71a92a89820b696f | rendu priorité 1 (mesuré pire), score des faces corrigé |
 | out-s318-axis | 1d142f1f19a50b7b | axe de rotation choisi par les neurones, spikes sur les faces, lean 10 fps |
 | out-s318-tstat | d72a4ecee1bd900a | chronomètre des tâches FreeRTOS |
-| out-s318-prio5 | 8054766cdecf0410 | worker des neurones en priorité 5 (correctif des pics de retard), pas encore testé sur la carte |
+| out-s318-prio5 | 8054766cdecf0410 | worker des neurones en priorité 5 : plus aucun pic de retard (cap-prio5) |
 
 ## Résultats mesurés sur la carte (pas sur P4)
 
+- Priorité 5 (`mesures/cap-prio5.txt`, 150 s, sans conversation) : aucun pic de retard (lag 0–6 ms) ;
+  59 s en mode fluide d'affilée, 25 images dessinées et 12 affichées par seconde. Le gouverneur repasse en
+  lean à cause du plus grand bloc de RAM interne (8 Ko < 12 Ko), pas du retard ; à l'écran en veille il
+  oscille entre 8 et 16 Ko toutes les 4–5 s. Le zoom lissé coûte ~43 ms par tick UI (dessin LVGL 42 % + 36 %).
+  World model des faces (2 faces mobiles) : gated +0,06 → +0,33, brut +0,21 → +0,49 sur 90 s.
 - Chronomètre (`mesures/cap-tstat.txt`) : en mode fluide orbr 62 %, dessin LVGL 43 % + 36 %, lvgl 20 %,
   écran 17 %, temps libre 3–5 % par cœur ; le worker des neurones « orbe » est en priorité 1 et attend
   176–214 ms, d'où le passage en lean toutes les ~20 s. En conversation : muse_chat 43–46 %, orbr 44–47 %,

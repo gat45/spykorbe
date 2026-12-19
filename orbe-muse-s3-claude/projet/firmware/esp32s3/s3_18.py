@@ -1117,10 +1117,11 @@ _rep = [
                                (unsigned)(orb_sec_us[0]/frames),(unsigned)(orb_sec_us[1]/frames),(unsigned)(orb_sec_us[2]/frames),
                                (unsigned)(orb_sec_us[3]/frames),(unsigned)(orb_sec_us[4]/frames),(unsigned)(orb_sec_us[5]/frames));
                                memset(orb_sec_us,0,sizeof orb_sec_us); }''',
-  '''        if(report_at && frames) { ESP_LOGI("spykorbe","draw parts us/frame: scene=%u cloud=%u (maths %u) links=%u anchors=%u pulse=%u bursts=%u; px/frame=%u (cloud %u) centres/frame=%u dropped=%u",
-                               (unsigned)(orb_sec_us[0]/frames),(unsigned)(orb_sec_us[1]/frames),(unsigned)(orb_sec_us[6]/frames),(unsigned)(orb_sec_us[2]/frames),
-                               (unsigned)(orb_sec_us[3]/frames),(unsigned)(orb_sec_us[4]/frames),(unsigned)(orb_sec_us[5]/frames),
-                               (unsigned)(orb_px_n/frames),orb_px_cloud/frames,core_sum/frames,core_drop);
+  '''        if(report_at && frames) { unsigned pf=orb_rframes?orb_rframes:frames;   /* 19/12 j: parts are summed over drawn frames */
+                               ESP_LOGI("spykorbe","draw parts us/frame: scene=%u cloud=%u (maths %u) links=%u anchors=%u pulse=%u bursts=%u; px/frame=%u (cloud %u) centres/frame=%u dropped=%u",
+                               (unsigned)(orb_sec_us[0]/pf),(unsigned)(orb_sec_us[1]/pf),(unsigned)(orb_sec_us[6]/pf),(unsigned)(orb_sec_us[2]/pf),
+                               (unsigned)(orb_sec_us[3]/pf),(unsigned)(orb_sec_us[4]/pf),(unsigned)(orb_sec_us[5]/pf),
+                               (unsigned)(orb_px_n/pf),orb_px_cloud/pf,core_sum/pf,core_drop);
                                memset(orb_sec_us,0,sizeof orb_sec_us); orb_px_n=orb_px_cloud=core_sum=core_drop=0; }'''),
  # One world model: forecast.h's channels (step cost, internal, PSRAM) are wm's 0, 1 and 3.
  ("        observe_device(in.u,out.rates,us);\n",

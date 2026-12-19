@@ -230,7 +230,7 @@ static void tstat_window(int64_t dt_us, unsigned lag) {
     for (int i = 0; i < n; i++) {
         configRUN_TIME_COUNTER_TYPE before = ts_now[i].ulRunTimeCounter;   /* new task: whole life */
         for (int j = 0; j < ts_np; j++) if (ts_prev[j].h == ts_now[i].xHandle) { before = ts_prev[j].rt; break; }
-        if (before == ts_now[i].ulRunTimeCounter && ts_np) before = ts_now[i].ulRunTimeCounter;
+        if (before > ts_now[i].ulRunTimeCounter) before = 0;   /* a handle reused by a new task (measured 422% for noise_ctrl) */
         pct[i] = dt_us > 0 ? (unsigned)((ts_now[i].ulRunTimeCounter - before) * 1000 / (uint64_t)dt_us) : 0;   /* per mille */
         idx[i] = i;
     }
