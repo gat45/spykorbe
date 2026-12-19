@@ -130,12 +130,12 @@ I (2067) link.wifi: starting wifi scan (ch=6)...
 I (2272) link.wifi: scan complete, 2 APs found
 I (2276) link.wifi: scan: 2 records -> 2 unique SSIDs
 I (2277) link.app: joining saved network Freebox
-I (2277) link.wifi: using cached BSSID SSID ch6 (rssi -64)
+I (2277) link.wifi: using cached BSSID <ssid> ch6 (rssi -64)
 I (2472) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
 I (2474) wifi:state: init -> auth (0xb0)
 I (2642) wifi:state: auth -> assoc (0x0)
 I (2653) wifi:state: assoc -> run (0x10)
-I (2677) wifi:connected with SSID, aid = 4, channel 6, BW20, bssid = <ssid>
+I (2677) wifi:connected with <ssid>, aid = 4, channel 6, BW20, bssid = <ssid>
 I (2679) wifi:security: WPA2-PSK, phy: bgn, rssi: -64, cipher(pairwise:0x3, group:0x3), pmf:0
 I (2692) wifi:pm start, type: 0
 

@@ -1,0 +1,38 @@
+PASS causality, finite gradients, 6 finite differences, NaN, packed roundtrip
+PASS state gate, age, clock reversal, gap, NaN, recovery; state bytes=7312
+{
+  "tokens": 320,
+  "top1_matches": 320,
+  "route_matches": 320,
+  "max_abs_error": 0.00017023086547851562,
+  "context_bytes": 41908,
+  "logits_bytes": 4096,
+  "cortex_bytes": 7296,
+  "packed_weight_bytes": 199456,
+  "host_decoder_median_us": 974.008,
+  "host_decoder_p95_us": 1432.7382000000002,
+  "host_cortex_median_us": 31.4115,
+  "legacy": {
+    "bits": 4,
+    "kv_fp16": true,
+    "params": 325264,
+    "packed_bytes": 192256,
+    "context_bytes": 41764,
+    "logits_bytes": 4096,
+    "tokens": 160,
+    "top1_matches": 160,
+    "route_matches": 160,
+    "max_abs_error": 6.946176290512085e-05,
+    "host_median_us": 457.036,
+    "host_p95_us": 849.996649999999,
+    "host_tokens_s": 1916.8767024410968
+  },
+  "tests": [
+    "real cortex gap/reset",
+    "causality",
+    "invalid state no mutation",
+    "missing state",
+    "context full",
+    "legacy parity"
+  ]
+}

@@ -1,0 +1,28 @@
+PASS 10 invalid artifacts rejected; 2 allowed configurations
+{
+  "schema": 1,
+  "architecture": "orbe_fusion_v1_cortex",
+  "vocab": 1024,
+  "context": 32,
+  "weights": "Q4-group32-FP16scale",
+  "kv": "FP16",
+  "ngram_enabled": true,
+  "artifacts": {
+    "model": {
+      "bytes": 205559,
+      "sha256": "027c7362c6b48bb01872fe7fecb55c703d6e8ccffa5f7080cca7fb84c4d26b09"
+    },
+    "tokenizer": {
+      "bytes": 28316,
+      "sha256": "d45a035df0ed1c53457afb009661932a2d70ca186ddb95212f242e9a055e6a3c"
+    },
+    "ngram": {
+      "bytes": 131072,
+      "sha256": "7b38c7619722ac27df9aebb24c37e9a9fdc5479ea1b7d23f89d78407bc25c17f"
+    }
+  },
+  "scope": "host pre-export only; no runtime SD authentication",
+  "packed_weights_bytes": 199456
+}
+tokens=128 replayed=32 context=41908 session=192
+PASS session reset/replay, mode isolation, deadline, cancel, bounds, invalid state

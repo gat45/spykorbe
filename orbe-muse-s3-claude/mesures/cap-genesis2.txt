@@ -24,7 +24,7 @@ I (7658) link.noise_ctrl: opened POST /api/gadget/control stream
 W (7662) link.ble: plaintext status suppressed: ws_connected
 I (7663) link.app: control WebSocket connected
 I (7669) link.tun: NAPT enabled on tunnel netif
-I (7672) link.tun: tunnel netif up: ip=IP mtu=1280 idx=2
+I (7672) link.tun: tunnel netif up: ip=10.42.0.1 mtu=1280 idx=2
 I (7689) link.noise_ctrl: sent link.register (2827 bytes)
 I (7690) link.stack: noise_ctrl stack high water mark: 7044 bytes free
 I (7846) link.noise_ctrl: got response status=200 on stream 1

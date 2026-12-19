@@ -2,7 +2,7 @@
 
 Apply after the fork's diff, on a disposable SDK tree:  python3 openai_local.py <sdk>/esp32
 - MUSE_OPENAI_BASE_URL (chat/completions) and MUSE_OPENAI_AUDIO_URL (audio/transcriptions,
-  audio/speech): e.g. http://IP:11434/v1 for Ollama and http://IP:8000/v1
+  audio/speech): e.g. http://192.168.1.20:11434/v1 for Ollama and http://192.168.1.20:8000/v1
   for Speaches or LocalAI. Default stays https://api.openai.com/v1.
 - The pinned OpenAI root certificate is kept for api.openai.com. A plain http:// URL on the
   LAN goes without TLS (audio, text and the key travel in clear on your network: use a

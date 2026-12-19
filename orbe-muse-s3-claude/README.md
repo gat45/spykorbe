@@ -21,12 +21,13 @@ fichiers à compiler). Rien n'a été modifié ailleurs dans ce dépôt.
 Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 `esptool --chip esp32s3 --port COM6 write-flash 0x20000 muse-gadget.bin` (NVS et appairages intacts).
 
-## Exclus volontairement
+## Inclus en clair (à la demande du propriétaire du dépôt)
 
-- Les binaires (`*.bin`, `*.elf`, `*.exe`) : reproductibles avec les scripts ; empreintes ci-dessous.
-- Les sauvegardes de flash / NVS (privées), les jeux de données tiers (`data/`), les preuves REA de
-  rétro-ingénierie (`evidence/`), les caches.
-- Logs masqués : MAC, IP, SSID et jetons `mgst_` remplacés (`MAC`, `IP`, `SSID`, `mgst_XXX`).
+- `build/bins/out-s318-*/` : chaque firmware S3 compilé (muse-gadget.bin, bootloader, table de partitions,
+  sdkconfig, flasher_args.json) ; `projet/firmware/m5stick-plus2/images*/` : les images M5StickC Plus2.
+- Logs et captures non masqués, preuves REA (`projet/firmware/orbe-optimise/rea/evidence/`), exécutables de test.
+- Toujours absents : le SDK Muse (tiers), les jeux de données tiers (`lang-fr/data/`) et les sauvegardes
+  flash/NVS (elles contiennent le mot de passe Wi-Fi et le jeton Muse) — en attente de décision.
 
 ## Builds S3 (sha256, 16 premiers caractères)
 

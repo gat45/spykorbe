@@ -4,8 +4,8 @@ set -euo pipefail
 here=/mnt/h/memllm/muse-spyke-orbe-claude/firmware/esp32s3
 diff=/mnt/e/temp/claude/s/601345956270/scratchpad/amal97-diff/openai.diff
 out=/mnt/h/memllm/.wsl-tmp/out-s318-local
-CHAT_URL=${CHAT_URL:-http://IP:11434/v1}
-AUDIO_URL=${AUDIO_URL:-http://IP:8000/v1}
+CHAT_URL=${CHAT_URL:-http://192.168.1.20:11434/v1}
+AUDIO_URL=${AUDIO_URL:-http://192.168.1.20:8000/v1}
 CHAT_MODEL=${CHAT_MODEL:-qwen2.5:3b}
 . /home/videl/spykorbe-s3/idf/export.sh >/dev/null
 dest=$(mktemp -d /dev/shm/s318l.XXXXXX); echo "SDK $dest"

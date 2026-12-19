@@ -1,0 +1,56 @@
+== environnement ==
+date 2026-12-17T20:02:06.195582+00:00
+python 3.14.2 numpy 2.4.4 os Windows-11-10.0.26300-SP0
+== corpus ==
+sha256 3fc5d31a81ff8151d0b5c09f3eb3c08f4870f9033942dcdae13467ab82d250ce recits 100 train 90 test 10
+BPE test 10 558 octets -> unites: {256: 10558, 512: 4721, 1024: 3632, 2048: 3100}
+== MLP par octet ==
+train (77106, 9) test (10478, 9) bigramme 3.323597505 bits/octet
+graine 0 fp32 b/o=2.578080893 top1=0.471846 | q8 b/o=2.579172134 top1=0.471846 | q4 b/o=2.863903522 top1=0.421741 | q2 b/o=7.723645687 top1=0.026532 (3.01s, sha 50132497ccd77ef0)
+graine 1 fp32 b/o=2.587775469 top1=0.478240 | q8 b/o=2.590870857 top1=0.475186 | q4 b/o=2.851861954 top1=0.419641 | q2 b/o=7.699196339 top1=0.045810 (2.62s, sha 149f0fc0e61577f8)
+graine 2 fp32 b/o=2.526010275 top1=0.486543 | q8 b/o=2.528353214 top1=0.486257 | q4 b/o=2.832565069 top1=0.430139 | q2 b/o=7.697319031 top1=0.051823 (2.76s, sha 21aae002fa051127)
+== routeur d'intentions ==
+char                     19/24
+language                 6/24
+lexical                  7/24
+char+language+lexical    21/24
+erreurs [['bonne nuit', 'recherche'], ['ouvre la porte', 'batterie'], ['joue de la musique', 'calcul']]
+== GRU BPE ==
+vocab 512 tokens_train 33399 chunks 2087 tokens_test 4741 parametres 42640
+  epoch 1/12 loss=5.4804
+  epoch 2/12 loss=5.3032
+  epoch 3/12 loss=4.7010
+  epoch 4/12 loss=4.2655
+  epoch 5/12 loss=4.4519
+  epoch 6/12 loss=4.1041
+  epoch 7/12 loss=3.5720
+  epoch 8/12 loss=3.6893
+  epoch 9/12 loss=3.6989
+  epoch 10/12 loss=3.6203
+  epoch 11/12 loss=3.3312
+  epoch 12/12 loss=3.1715
+fp32 train bpt=4.59245 test bpt=5.11051 acc=0.2293
+q8 test bpt=5.11143 soit 2.29091 bits/octet (6.15s) bytes=42461
+glouton: "Le petit chatu friss.\n\nLe macoup, il y avait une petite fille nommée L'avoir s'est.\n\nLe macoup,"
+echantillon: "Le petit chat sau safin, alors qu'ilures et demander et tellement s'est, Oil que que vu et Fin, la atpide propon, je pasyait, bouique de Jer"
+== memoire temporelle ==
+  parametres 1446
+  snn 0 etape 900 validation 1161
+  snn 1 etape 800 validation 1163
+  snn 2 etape 800 validation 1170
+  retenu snn 2
+  tanh 0 etape 400 validation 1200
+  tanh 1 etape 400 validation 1200
+  tanh 2 etape 300 validation 1200
+  retenu tanh 0
+  snn simple val 1161 {8: [1161, 7, 12], 16: [1049, 10, 58]}
+  tanh simple val 1200 {8: [1199, 0, 0], 16: [1181, 0, 19]}
+  snn mixte val 2270 {8: [1148, 21, 3], 16: [1121, 24, 2]}
+  tanh mixte val 2400 {8: [1198, 1, 0], 16: [1200, 0, 0]}
+  regle {8: [1200, 0, 0], 16: [1200, 0, 0]}
+  saved H:\memllm\muse-spyke-orbe-claude\firmware\orbe-optimise\lang-fr\artifacts\temporal.json
+== export C ==
+headers H:\memllm\muse-spyke-orbe-claude\firmware\orbe-optimise\lang-fr\artifacts\c\mlp_byte_q8.h H:\memllm\muse-spyke-orbe-claude\firmware\orbe-optimise\lang-fr\artifacts\c\mlp_vectors.h H:\memllm\muse-spyke-orbe-claude\firmware\orbe-optimise\lang-fr\artifacts\c\gru_q8.h H:\memllm\muse-spyke-orbe-claude\firmware\orbe-optimise\lang-fr\artifacts\c\gru_vectors.h
+mlp MLP C ok : 32/32 argmax, ecart logit max=3.8147e-06
+gru GRU C ok : 16/16 tokens, ecart logit final max=1.90735e-06
+rapport H:\memllm\muse-spyke-orbe-claude\firmware\orbe-optimise\lang-fr\artifacts\bench_report.json duree 51.71 s
