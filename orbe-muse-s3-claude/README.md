@@ -39,9 +39,14 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 | out-s318-axis | 1d142f1f19a50b7b | axe de rotation choisi par les neurones, spikes sur les faces, lean 10 fps |
 | out-s318-tstat | d72a4ecee1bd900a | chronomètre des tâches FreeRTOS |
 | out-s318-prio5 | 8054766cdecf0410 | worker des neurones en priorité 5 : plus aucun pic de retard (cap-prio5) |
+| out-s318-prio5b | b234eb3fecb72b55 | + parts par image divisées par les images dessinées, chronomètre corrigé (cap-prio5b) |
 
 ## Résultats mesurés sur la carte (pas sur P4)
 
+- prio5b (`mesures/cap-prio5b.txt`, 150 s, sans conversation) : toujours aucun pic de retard (0–7 ms).
+  Parts réelles par image dessinée : scène 12 ms, nuage 4,4 ms, liens 5,3–6,3 ms, ancres 1,2–1,5 ms.
+  Seule cause des passages en lean : plus grand bloc de RAM interne 10–11 Ko < seuil 12 Ko ; le gouverneur
+  descend jusqu'à 50 puis 25 neurones. World model des faces : gated +0,07 → +0,38, brut +0,23 → +0,54.
 - Priorité 5 (`mesures/cap-prio5.txt`, 150 s, sans conversation) : aucun pic de retard (lag 0–6 ms) ;
   59 s en mode fluide d'affilée, 25 images dessinées et 12 affichées par seconde. Le gouverneur repasse en
   lean à cause du plus grand bloc de RAM interne (8 Ko < 12 Ko), pas du retard ; à l'écran en veille il
