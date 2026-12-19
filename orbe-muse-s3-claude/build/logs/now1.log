@@ -1,0 +1,19 @@
+
+=== port open 16:55:26
+W (119790) muse_call: end-call: no answer
+W (119818) muse_call: call <m> may still be open on Muse: ending it on the next connection
+I (119923) link.heartbeat: hb t=118s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=126K tun rx+0/0B tx+0/0B drop+0
+I (124815) muse_call: call <m> ended: CALL ENDED: ALL QUIET after 64.4s; 2 audio frames played, 0 dropped, 0 bad audio, 0 bad lines, 0 long lines skipped
+W (124838) muse_call: Muse didn't confirm the end-call: dropping the connection
+I (124844) wifi:Set ps type: 1, coexist: 1
+
+W (124859) BT_HCI: hci cmd send: disconnect: hdl 0x180, rsn:0x13
+I (124861) muse_chat_session: disconnect: call send failed
+W (124868) BT_HCI: hcif disc complete: hdl 0x180, rsn 0x16 dev_find 1
+I (124872) orbe_hfp: audio=0 Hz=0
+I (124879) orbe_hfp: diag speaker calls=4120 pushed=966720 not_in_call=350720 no_sco=960 muted=0 in_peak=29205
+I (124886) orbe_hfp: controls volume=3 answer=0 hangup=0 assistant=0 dial=0
+I (124890) orbe_hfp: out_nonzero=0 out_above256=0 out_peak=0
+W (124884) BT_APPL: BTA_AG_SCO_LISTEN_ST: Ignoring event 3
+I (124894) orbe_hfp: armed=1 slc=1 call=0 Hz=0 packets=8022 mic=962600 active=10 tx=482220 lost=0/0 short=3800/0
+I (124941) link.heartbeat: hb t=123s setup=done wifi=up ws=up raw=up ble=off int=26K/19K min=25K dma=19K/19K psram=551K tun rx+0/0B tx+0/0B drop+0

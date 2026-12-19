@@ -1,0 +1,23 @@
+{
+  "dense_q4_kv16": {
+    "tokens": 640,
+    "context_bytes": 41704,
+    "median_us": 483.3545,
+    "p95_us": 1568.7059499999998,
+    "mean_tokens_s": 1588.387268909259
+  },
+  "fusion_q4_kv16": {
+    "tokens": 640,
+    "context_bytes": 41704,
+    "median_us": 482.0695,
+    "p95_us": 1207.4671499999997,
+    "mean_tokens_s": 1655.0473977904405
+  },
+  "fusion_rank16_q4_kv16": {
+    "tokens": 640,
+    "context_bytes": 41764,
+    "median_us": 459.2095,
+    "p95_us": 1483.4380999999998,
+    "mean_tokens_s": 1612.9474517849683
+  }
+}

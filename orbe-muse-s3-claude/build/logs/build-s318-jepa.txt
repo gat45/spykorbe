@@ -1,0 +1,35 @@
+Activating ESP-IDF 6.0
+Setting IDF_PATH to '/home/videl/spykorbe-s3/idf'.
+* Checking python version ... 3.14.4
+* Checking python dependencies ... OK
+* Deactivating the current ESP-IDF environment (if any) ... OK
+* Establishing a new ESP-IDF environment ... OK
+* Identifying shell ... bash
+* Detecting outdated tools in system ... OK - no outdated tools found
+* Shell completion ... Autocompletion code generated
+ESP-IDF v6.0.3
+SDK /dev/shm/s318.pj4JYD
+s3_18: Orbe memory, forecast and stats on, PSRAM scale 8 MB, view in PSRAM, 5 Hz while busy
+s3_18: hardware JEPA probe (hwj lines, 10 Hz), LWIP_STATS on
+brain=7296 growth=3 decrease=2 precision_mask=15 hits=28707
+ORB_GRAPHICS_PASS pixels=2322125
+idle radians per 12s=6.124964
+ python -m esptool --chip esp32s3 -b 460800 --before default-reset --after hard-reset write-flash --flash-mode dio --flash-size keep --flash-freq 80m 0x0 build-muse-waveshare-s3-18/bootloader/bootloader.bin 0x10000 build-muse-waveshare-s3-18/partition_table/partition-table.bin 0x1d000 build-muse-waveshare-s3-18/ota_data_initial.bin 0x20000 build-muse-waveshare-s3-18/muse-gadget.bin
+or from the "/dev/shm/s318.pj4JYD/esp32/build-muse-waveshare-s3-18" directory
+ python -m esptool --chip esp32s3 -b 460800 --before default-reset --after hard-reset write-flash "@flash_args"
+orb_worker present
+1466fb82e4706ac47c4f414ea59ae00be2b925824ceefa14fb6860a49883f5ff  muse-gadget.bin
+f5517ee816669b7743c35b54ae9134acc59c8da0e1c5c06a10690bccb20fd3b1  bootloader/bootloader.bin
+4294c3a9a4ee2882eeb99ef3a01bed674130eb8fdacac390ef4c5e4576a3afe7  partition_table/partition-table.bin
+Parsing binary partition input...
+Verifying table...
+nvs,data,nvs,0x11000,48K,
+otadata,data,ota,0x1d000,8K,
+phy_init,data,phy,0x1f000,4K,
+ota_0,app,ota_0,0x20000,4M,
+ota_1,app,ota_1,0x420000,4M,
+prod_data,data,64,0x820000,4K,
+prod_bak,data,65,0x821000,4K,
+apps,data,littlefs,0x830000,2M,
+files,data,littlefs,0xa30000,4M,
+mg_queue,data,77,0xe30000,1856K,

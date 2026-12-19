@@ -1,0 +1,32 @@
+{
+  "c_bpt": 3.051039192812829,
+  "c_bpb": 2.8791377339893476,
+  "c_top1": 0.3827058823529412,
+  "c_eval_tokens": 34000,
+  "w4a8": false,
+  "config": {
+    "V": 260,
+    "T": 16,
+    "d": 32,
+    "L": 2,
+    "H": 2,
+    "F": 16,
+    "r": 4,
+    "E": 4,
+    "p": 8,
+    "variant": "v2"
+  },
+  "params": 26240,
+  "packed_bytes": 18128,
+  "context_bytes": 9060,
+  "logits_bytes": 1040,
+  "route_bytes": 8,
+  "parity_tokens": 1056,
+  "argmax": 1056,
+  "route": 1056,
+  "max_abs_error": 6.556510925292969e-06,
+  "median_us": 20.9,
+  "p95_us": 26.9,
+  "mean_tok_s": 45209.5134237818,
+  "host_only": true
+}

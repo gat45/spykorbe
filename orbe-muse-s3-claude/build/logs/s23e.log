@@ -1,0 +1,13 @@
+
+=== port open 20:57:47
+I (1286101) link.heartbeat: hb t=1284s setup=done wifi=up ws=up raw=up ble=off int=26K/17K min=17K dma=20K/17K psram=118K tun rx+0/0B tx+0/0B drop+0
+I (1291112) link.heartbeat: hb t=1289s setup=done wifi=up ws=up raw=up ble=off int=26K/17K min=17K dma=20K/17K psram=118K tun rx+0/0B tx+0/0B drop+0
+I (1294096) muse_input: sleeping (auto-sleep)
+I (1294101) muse_voice: resting: codecs off, Wi-Fi modem sleep
+I (1294103) wifi:Set ps type: 2, coexist: 1
+
+I (1296142) link.heartbeat: hb t=1295s setup=done wifi=up ws=up raw=up ble=off int=26K/17K min=17K dma=20K/17K psram=118K tun rx+0/0B tx+0/0B drop+0
+I (1298042) spykorbe: next_us=1770 next_ram=20646 next_psram=121628
+I (1298043) spykorbe: channel=0 mse_e12=18042380288 hold_e12=21963995136
+I (1298044) spykorbe: channel=1 mse_e12=88 hold_e12=0
+I (1298056) spykorbe: channel=2 mse_e12=292702 hold_e12=272720

@@ -1,0 +1,446 @@
+I (7757) muse_chat_session: TLS in 757 ms
+W (7889) muse_chat_session: upgrade rejected: HTTP 502
+I (7890) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+W (7893) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+I (8889) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (8890) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 51 ms, last session offered
+E (8955) link.noise_ctrl: upgrade rejected: status 502
+I (8957) link.noise_ctrl: reconnect in 4375 ms (last session 118 ms)
+I (9902) hwj: 9030 57 29 19 50 3115 1 -76 1 1 0 47 46412 0 1 46 -1
+W (9964) ESP32-S3-Touch-AMOLED-1.8: Warning: Long filenames on SD card are disabled in menuconfig!
+W (10027) SD_HOST: input line delay not supported, fallback to 0 delay
+I (10030) orbsd: mounted: 7580 MB, 20000 kHz, 1 line
+I (10057) orbsd: hwj log on the card: hwj/000023.log
+I (10063) orbsd: neurons: 100 (orbe/neurons on the card)
+I (10068) orbsd: Orbe state found on the card
+I (10111) spykorbe: state from the card restored (n=100)
+I (10112) spykorbe: ram=58327 min=20139 block=29696 psram=3178204 stack=1196
+I (10139) spykorbe: n=100 peak_us=830490 pulse=0
+I (11716) link.heartbeat: hb t=10s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=19K dma=49K/29K psram=3106K tun rx+0/0B tx+0/0B drop+0
+I (11861) spykorbe: draw: 43 frames/10s shown, 242 drawn, render avg=24989us max=655335us scale=7831us/s plain
+I (11863) spykorbe: draw parts us/frame: scene=75719 cloud=21743 (maths 4919) links=23944 anchors=6322 pulse=84 bursts=28; px/frame=217695 (cloud 30623) centres/frame=130 dropped=0
+I (11877) spykorbe: ui: 205 ticks/10s, interval avg=49237us max=321037us, scale 382us/tick
+I (12087) hwj: 11216 56 29 19 49 3104 1 -78 1 0 0 23 2692 0 1 46 -1
+I (12954) muse_chat_session: TLS in 56 ms, last session offered
+W (13039) muse_chat_session: upgrade rejected: HTTP 502
+I (13040) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+W (13042) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+I (13381) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (13382) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 49 ms, last session offered
+E (13454) link.noise_ctrl: upgrade rejected: status 502
+W (13458) link.ble: plaintext status suppressed: ws_refresh_needed
+W (13459) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (13462) link.noise_ctrl: reconnect in 9226 ms (last session 124 ms)
+I (13462) link.app: refreshing VM credentials and reconnecting
+I (14228) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (14230) link.vm_api: 1 VMs found
+I (14230) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (14232) link.noise_ctrl: stopping existing session before reconnect
+I (14352) hwj: 13480 47 29 19 39 3103 1 -77 1 5 4 41 38608 0 1 47 -1
+I (14469) link.stack: noise_ctrl stack high water mark: 7172 bytes free
+I (14508) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (14509) link.stack: vm_auth_rfsh stack high water mark: 3484 bytes free
+I (14560) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (14561) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 53 ms, last session offered
+E (14638) link.noise_ctrl: upgrade rejected: status 502
+I (14640) link.noise_ctrl: reconnect in 2270 ms (last session 132 ms)
+I (14641) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (15922) link.main: boot: USB; raw 0x15/0x15
+I (16587) hwj: 15715 56 29 19 49 3103 1 -76 1 0 0 36 35970 0 1 47 -1
+I (16729) link.heartbeat: hb t=15s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=19K dma=49K/29K psram=3106K tun rx+0/0B tx+0/0B drop+0
+I (16966) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (16967) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 52 ms, last session offered
+E (17053) link.noise_ctrl: upgrade rejected: status 502
+I (17055) link.noise_ctrl: reconnect in 4952 ms (last session 140 ms)
+I (17056) link.stack: noise_ctrl stack high water mark: 7252 bytes free
+I (18832) hwj: 17958 56 29 19 49 3102 1 -77 1 0 0 31 30466 0 1 47 -1
+I (19282) spykorbe: governor level 0 (normal, 100 cells): block=29K next_block=29K next_ram=56K lag=37ms temp=47C surprise=3.16
+I (20512) hwj: 19640 56 29 19 49 3103 1 -76 1 0 0 29 28368 0 1 48 -1
+I (21757) link.heartbeat: hb t=20s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=19K dma=49K/29K psram=3103K tun rx+0/0B tx+0/0B drop+0
+I (21924) spykorbe: draw: 67 frames/10s shown, 246 drawn, render avg=22887us max=45446us scale=138136us/s smooth
+I (21925) spykorbe: draw parts us/frame: scene=40463 cloud=14776 (maths 3211) links=16797 anchors=4021 pulse=49 bursts=18; px/frame=284769 (cloud 19532) centres/frame=601 dropped=0
+I (21940) spykorbe: ui: 195 ticks/10s, interval avg=51605us max=117857us, scale 7083us/tick
+I (22062) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (22063) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 51 ms, last session offered
+E (22129) link.noise_ctrl: upgrade rejected: status 502
+W (22132) link.ble: plaintext status suppressed: ws_refresh_needed
+W (22133) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (22137) link.noise_ctrl: reconnect in 8378 ms (last session 120 ms)
+I (22137) link.app: refreshing VM credentials and reconnecting
+I (22202) hwj: 21285 33 21 19 24 3066 1 -74 1 10 11 43 43028 0 1 48 -1
+I (22935) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (22937) link.vm_api: 1 VMs found
+I (22938) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (22939) link.noise_ctrl: stopping existing session before reconnect
+I (23098) muse_chat_session: TLS in 50 ms, last session offered
+I (23143) link.stack: noise_ctrl stack high water mark: 7252 bytes free
+I (23167) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (23168) link.stack: vm_auth_rfsh stack high water mark: 3468 bytes free
+W (23179) muse_chat_session: upgrade rejected: HTTP 502
+I (23179) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+W (23183) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+I (23219) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (23220) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 55 ms, last session offered
+E (23290) link.noise_ctrl: upgrade rejected: status 502
+I (23294) link.noise_ctrl: reconnect in 2013 ms (last session 129 ms)
+I (23295) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (23959) hwj: 23044 56 29 19 49 3104 1 -76 1 0 0 31 4488 0 1 49 -1
+I (25362) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (25363) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 53 ms, last session offered
+E (25488) link.noise_ctrl: upgrade rejected: status 502
+I (25491) link.noise_ctrl: reconnect in 4490 ms (last session 181 ms)
+I (25511) hwj: 24640 56 29 19 49 3106 1 -75 1 5 4 85 34783 0 1 49 -1
+I (26761) link.heartbeat: hb t=25s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=19K dma=49K/29K psram=3103K tun rx+0/0B tx+0/0B drop+0
+I (27077) hwj: 26205 56 29 19 49 3103 1 -77 1 0 0 73 72434 0 1 50 -1
+I (28196) spykorbe: faces wm skill vs persistence (gated, per face): +1.00 +1.00 +0.00 +1.00 +0.08 +1.00 +1.00 +1.00 +1.00 +1.00 +1.00 | mean gated=+0.826 raw=+0.845 linear=+0.460 gate=0.03 step=160ms
+I (28231) spykorbe: world skill +0.08 -0.00 +0.00 +0.00 +0.00 -0.01 -0.04 +0.09 +0.00 +0.00 +0.00 surprise=0.45
+I (28676) hwj: 27804 56 29 19 49 3103 1 -77 1 0 0 72 71931 0 1 50 -1
+I (30034) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (30035) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 53 ms, last session offered
+E (30100) link.noise_ctrl: upgrade rejected: status 502
+W (30103) link.ble: plaintext status suppressed: ws_refresh_needed
+W (30104) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (30108) link.noise_ctrl: reconnect in 8642 ms (last session 121 ms)
+I (30108) link.app: refreshing VM credentials and reconnecting
+I (30682) hwj: 29810 32 21 18 24 3066 1 -76 1 26 5 237 80449 0 1 50 -1
+I (30684) spykorbe: governor level 1 (lean, 100 cells): block=21K next_block=21K next_ram=32K lag=239ms temp=50C surprise=1.82
+I (30899) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (30900) link.vm_api: 1 VMs found
+I (30901) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (30903) link.noise_ctrl: stopping existing session before reconnect
+I (31114) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (31180) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (31182) link.stack: vm_auth_rfsh stack high water mark: 3468 bytes free
+I (31229) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+I (31230) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 51 ms, last session offered
+E (31325) link.noise_ctrl: upgrade rejected: status 502
+I (31327) link.noise_ctrl: reconnect in 2420 ms (last session 148 ms)
+I (31328) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (31797) link.heartbeat: hb t=30s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3106K tun rx+0/0B tx+0/0B drop+0
+I (31927) spykorbe: draw: 108 frames/10s shown, 249 drawn, render avg=25547us max=44825us scale=457936us/s plain
+I (31929) spykorbe: draw parts us/frame: scene=28046 cloud=10204 (maths 2202) links=12073 anchors=2728 pulse=42 bursts=13; px/frame=89234 (cloud 11706) centres/frame=1273 dropped=0
+I (31943) spykorbe: ui: 131 ticks/10s, interval avg=76358us max=157790us, scale 34956us/tick
+I (32634) hwj: 31762 56 29 18 49 3103 1 -75 1 3 0 38 37209 0 1 49 -1
+I (33812) link.noise_ctrl: TLS session kept for resumption: 8 B of internal RAM
+I (33813) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 61 ms, last session offered
+E (33877) link.noise_ctrl: upgrade rejected: status 502
+I (33880) link.noise_ctrl: reconnect in 4281 ms (last session 128 ms)
+I (34642) spykorbe: ram=58095 min=19007 block=29696 psram=3177524 stack=1164
+I (34643) spykorbe: n=100 peak_us=91274 pulse=0
+I (34876) hwj: 34004 56 29 18 49 3103 1 -77 1 5 0 38 38113 0 1 49 -1
+I (36801) link.heartbeat: hb t=35s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3106K tun rx+0/0B tx+0/0B drop+0
+I (37119) hwj: 36243 56 29 18 49 3102 1 -76 1 0 0 42 41304 0 1 49 -1
+I (38216) link.noise_ctrl: TLS session kept for resumption: -8 B of internal RAM
+I (38217) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 55 ms, last session offered
+E (38287) link.noise_ctrl: upgrade rejected: status 502
+W (38290) link.ble: plaintext status suppressed: ws_refresh_needed
+W (38290) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (38295) link.noise_ctrl: reconnect in 9364 ms (last session 127 ms)
+I (38295) link.app: refreshing VM credentials and reconnecting
+I (38302) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (39050) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (39052) link.vm_api: 1 VMs found
+I (39052) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (39054) link.noise_ctrl: stopping existing session before reconnect
+I (39063) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (39133) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (39135) link.stack: vm_auth_rfsh stack high water mark: 3468 bytes free
+I (39187) link.noise_ctrl: TLS session kept for resumption: 8 B of internal RAM
+I (39187) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 56 ms, last session offered
+E (39259) link.noise_ctrl: upgrade rejected: status 502
+I (39262) link.noise_ctrl: reconnect in 2297 ms (last session 131 ms)
+I (39263) link.stack: noise_ctrl stack high water mark: 7300 bytes free
+I (39380) hwj: 38508 56 29 18 49 3103 1 -76 1 7 6 36 34793 0 1 49 -1
+I (41616) link.noise_ctrl: TLS session kept for resumption: -12 B of internal RAM
+I (41618) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 54 ms, last session offered
+I (41654) hwj: 40782 49 29 18 41 3072 1 -78 1 4 6 78 77939 0 1 49 -1
+E (41692) link.noise_ctrl: upgrade rejected: status 502
+I (41694) link.noise_ctrl: reconnect in 4852 ms (last session 131 ms)
+I (41695) link.stack: noise_ctrl stack high water mark: 7252 bytes free
+I (41850) link.heartbeat: hb t=40s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3103K tun rx+0/0B tx+0/0B drop+0
+I (42029) spykorbe: draw: 45 frames/10s shown, 245 drawn, render avg=21418us max=39305us scale=0us/s plain
+I (42031) spykorbe: draw parts us/frame: scene=57724 cloud=20130 (maths 4448) links=22043 anchors=5727 pulse=70 bursts=27; px/frame=213223 (cloud 29481) centres/frame=0 dropped=0
+I (42044) spykorbe: ui: 222 ticks/10s, interval avg=45504us max=119003us, scale 0us/tick
+I (43455) muse_chat_session: TLS in 66 ms, last session offered
+W (43531) muse_chat_session: upgrade rejected: HTTP 502
+I (43532) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+W (43535) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+I (43811) hwj: 42939 56 29 18 49 3104 1 -77 1 0 0 14 13350 0 1 49 -1
+I (46086) hwj: 45205 56 29 18 49 3103 1 -75 1 0 0 39 38565 0 1 49 -1
+I (46600) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (46601) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 50 ms, last session offered
+E (46664) link.noise_ctrl: upgrade rejected: status 502
+W (46667) link.ble: plaintext status suppressed: ws_refresh_needed
+W (46668) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (46672) link.noise_ctrl: reconnect in 8911 ms (last session 116 ms)
+I (46672) link.app: refreshing VM credentials and reconnecting
+W (46885) link.app: device token maintenance blocked; another setup operation is active
+I (46886) link.heartbeat: hb t=46s setup=done wifi=up ws=down raw=down ble=off int=32K/21K min=18K dma=24K/21K psram=3069K tun rx+0/0B tx+0/0B drop+0
+### sent >orb.n=1000
+@orb n 1000 (built at the next step)
+I (47465) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (47467) link.vm_api: 1 VMs found
+I (47467) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (47470) link.noise_ctrl: stopping existing session before reconnect
+I (47671) spykorbe: neurons: 1000 (5000 synapses, 57 KB PSRAM) in 79918 us
+I (47678) link.stack: noise_ctrl stack high water mark: 7252 bytes free
+I (47746) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (47747) link.stack: vm_auth_rfsh stack high water mark: 3516 bytes free
+I (47795) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (47796) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 49 ms, last session offered
+E (47887) link.noise_ctrl: upgrade rejected: status 502
+I (47889) link.noise_ctrl: reconnect in 2339 ms (last session 143 ms)
+I (47890) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (48745) hwj: 47874 56 29 18 49 3048 1 -76 1 1 0 468 467466 0 1 50 -1
+I (50288) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (50289) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 56 ms, last session offered
+E (50355) link.noise_ctrl: upgrade rejected: status 502
+I (50358) link.noise_ctrl: reconnect in 4178 ms (last session 125 ms)
+I (50359) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (50852) hwj: 49980 56 29 18 49 3048 1 -77 1 0 0 213 8736 0 1 50 -1
+I (51934) link.heartbeat: hb t=51s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3048K tun rx+0/0B tx+0/0B drop+0
+I (52051) spykorbe: draw: 44 frames/10s shown, 226 drawn, render avg=29398us max=69049us scale=0us/s plain
+I (52053) spykorbe: draw parts us/frame: scene=68129 cloud=19853 (maths 4315) links=21274 anchors=5807 pulse=26074 bursts=1359; px/frame=517705 (cloud 30131) centres/frame=0 dropped=0
+I (52066) spykorbe: ui: 216 ticks/10s, interval avg=46397us max=120584us, scale 0us/tick
+I (53068) hwj: 52196 56 29 18 49 3048 1 -77 1 0 0 105 104656 0 1 50 -1
+I (55324) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (55325) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 784 ms, last session offered
+E (55395) link.noise_ctrl: upgrade rejected: status 502
+W (55397) link.ble: plaintext status suppressed: ws_refresh_needed
+W (55398) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (55403) link.noise_ctrl: reconnect in 8936 ms (last session 856 ms)
+I (55409) link.stack: noise_ctrl stack high water mark: 7172 bytes free
+I (55403) link.app: refreshing VM credentials and reconnecting
+I (56180) hwj: 55308 32 21 18 25 3014 1 -79 1 2 0 78 77996 0 1 50 -1
+I (56232) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (56234) link.vm_api: 1 VMs found
+I (56234) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (56236) link.noise_ctrl: stopping existing session before reconnect
+I (56415) link.stack: noise_ctrl stack high water mark: 7172 bytes free
+I (56463) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (56464) link.stack: vm_auth_rfsh stack high water mark: 3468 bytes free
+I (56512) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (56513) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 51 ms, last session offered
+E (56586) link.noise_ctrl: upgrade rejected: status 502
+I (56588) link.noise_ctrl: reconnect in 2458 ms (last session 126 ms)
+I (56590) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (56947) link.heartbeat: hb t=56s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3048K tun rx+0/0B tx+0/0B drop+0
+I (57333) spykorbe: faces wm skill vs persistence (gated, per face): -0.00 +0.00 +0.01 +0.00 +0.21 +0.00 +0.00 +0.00 -0.00 +0.00 +0.00 | mean gated=+0.020 raw=-0.094 linear=-2.123 gate=0.05 step=264ms
+I (57341) spykorbe: world skill +0.13 +0.00 +0.00 +0.00 +0.00 +0.38 +0.16 -0.04 +0.00 +0.00 +0.00 surprise=1.44
+I (58474) hwj: 57602 56 29 18 49 3048 1 -75 1 1 0 83 82873 0 1 50 -1
+I (59103) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (59104) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 53 ms, last session offered
+E (59179) link.noise_ctrl: upgrade rejected: status 502
+I (59181) link.noise_ctrl: reconnect in 4429 ms (last session 130 ms)
+I (59182) link.stack: noise_ctrl stack high water mark: 7252 bytes free
+I (60816) hwj: 59944 56 29 18 49 3048 1 -76 1 2 0 83 83645 0 1 50 -1
+I (61979) link.heartbeat: hb t=61s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3048K tun rx+0/0B tx+0/0B drop+0
+I (62139) spykorbe: draw: 44 frames/10s shown, 231 drawn, render avg=30867us max=199168us scale=0us/s plain
+I (62141) spykorbe: draw parts us/frame: scene=95361 cloud=24140 (maths 4624) links=23138 anchors=8673 pulse=70 bursts=6778; px/frame=815381 (cloud 33459) centres/frame=0 dropped=0
+I (62154) spykorbe: ui: 211 ticks/10s, interval avg=47810us max=159994us, scale 0us/tick
+I (63142) hwj: 62270 56 29 18 49 3048 1 -74 1 1 0 82 82164 0 1 50 -1
+I (63663) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (63663) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 48 ms, last session offered
+E (63731) link.noise_ctrl: upgrade rejected: status 502
+W (63734) link.ble: plaintext status suppressed: ws_refresh_needed
+W (63735) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (63740) link.noise_ctrl: reconnect in 8918 ms (last session 119 ms)
+I (63740) link.app: refreshing VM credentials and reconnecting
+I (64528) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (64530) link.vm_api: 1 VMs found
+I (64530) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (64532) link.noise_ctrl: stopping existing session before reconnect
+I (64746) link.stack: noise_ctrl stack high water mark: 7252 bytes free
+I (64809) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (64810) link.stack: vm_auth_rfsh stack high water mark: 3628 bytes free
+I (64858) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (64859) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 50 ms, last session offered
+E (64924) link.noise_ctrl: upgrade rejected: status 502
+I (64928) link.noise_ctrl: reconnect in 2415 ms (last session 118 ms)
+I (64929) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (65412) hwj: 64540 56 29 18 49 3048 1 -76 1 0 0 83 83138 0 1 50 -1
+I (67059) link.heartbeat: hb t=66s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3048K tun rx+0/0B tx+0/0B drop+0
+I (67419) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (67420) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 74 ms, last session offered
+E (67499) link.noise_ctrl: upgrade rejected: status 502
+I (67502) link.noise_ctrl: reconnect in 4103 ms (last session 156 ms)
+I (67800) hwj: 66928 56 29 18 49 3048 1 -76 1 0 0 111 110877 0 1 50 -1
+I (70128) hwj: 69256 56 29 18 49 3048 1 -76 1 0 0 84 83599 0 1 50 -1
+I (71654) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+I (71655) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 48 ms, last session offered
+E (71724) link.noise_ctrl: upgrade rejected: status 502
+W (71728) link.ble: plaintext status suppressed: ws_refresh_needed
+W (71729) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (71732) link.noise_ctrl: reconnect in 9222 ms (last session 120 ms)
+I (71738) link.stack: noise_ctrl stack high water mark: 7252 bytes free
+I (71732) link.app: refreshing VM credentials and reconnecting
+W (72233) link.app: device token maintenance blocked; another setup operation is active
+I (72264) link.heartbeat: hb t=71s setup=done wifi=up ws=down raw=down ble=off int=32K/21K min=18K dma=24K/21K psram=3011K tun rx+0/0B tx+0/0B drop+0
+I (72323) spykorbe: draw: 44 frames/10s shown, 240 drawn, render avg=30219us max=47654us scale=0us/s plain
+I (72324) spykorbe: draw parts us/frame: scene=94424 cloud=23408 (maths 4980) links=27205 anchors=8331 pulse=74 bursts=5604; px/frame=1130262 (cloud 35037) centres/frame=0 dropped=0
+I (72338) spykorbe: ui: 206 ticks/10s, interval avg=49436us max=174294us, scale 0us/tick
+I (72477) link.vm_api: 1 VMs found
+I (72478) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (72480) link.noise_ctrl: stopping existing session before reconnect
+I (72494) link.stack: noise_ctrl stack high water mark: 7252 bytes free
+I (72557) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (72558) link.stack: vm_auth_rfsh stack high water mark: 3468 bytes free
+I (73164) hwj: 72293 53 29 18 45 3011 1 -78 1 13 11 627 610560 0 1 51 -1
+I (73352) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+I (73353) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 796 ms, last session offered
+E (73420) link.noise_ctrl: upgrade rejected: status 502
+I (73423) link.noise_ctrl: reconnect in 2048 ms (last session 866 ms)
+I (73424) link.stack: noise_ctrl stack high water mark: 7044 bytes free
+I (75115) hwj: 74243 56 29 18 49 3048 1 -78 1 0 0 109 35410 0 1 51 -1
+I (75525) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (75526) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 51 ms, last session offered
+E (75593) link.noise_ctrl: upgrade rejected: status 502
+I (75596) link.noise_ctrl: reconnect in 4951 ms (last session 121 ms)
+I (77293) link.heartbeat: hb t=76s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3048K tun rx+0/0B tx+0/0B drop+0
+I (77445) hwj: 76573 56 29 18 49 3048 1 -78 1 0 0 109 108553 0 1 51 -1
+### sent >orb.n=100
+@orb n 100 (built at the next step)
+I (77882) spykorbe: neurons: 100 (1000 synapses, 0 KB PSRAM) in 72547 us
+I (79654) hwj: 78783 56 29 18 49 3103 1 -77 1 0 0 37 36851 0 1 51 -1
+I (80599) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (80600) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 52 ms, last session offered
+E (80664) link.noise_ctrl: upgrade rejected: status 502
+W (80667) link.ble: plaintext status suppressed: ws_refresh_needed
+W (80668) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (80672) link.noise_ctrl: reconnect in 8221 ms (last session 119 ms)
+I (80672) link.app: refreshing VM credentials and reconnecting
+I (81444) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (81445) link.vm_api: 1 VMs found
+I (81446) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (81448) link.noise_ctrl: stopping existing session before reconnect
+I (81679) link.stack: noise_ctrl stack high water mark: 7044 bytes free
+I (81724) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (81726) link.stack: vm_auth_rfsh stack high water mark: 3516 bytes free
+I (81777) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+I (81777) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 53 ms, last session offered
+E (81842) link.noise_ctrl: upgrade rejected: status 502
+I (81845) link.noise_ctrl: reconnect in 2447 ms (last session 121 ms)
+I (81847) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (81882) hwj: 81010 56 29 18 49 3103 1 -74 1 11 10 43 41060 0 1 51 -1
+I (82297) link.heartbeat: hb t=81s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3106K tun rx+0/0B tx+0/0B drop+0
+I (82517) spykorbe: draw: 45 frames/10s shown, 235 drawn, render avg=28611us max=243359us scale=0us/s plain
+I (82518) spykorbe: draw parts us/frame: scene=82320 cloud=20965 (maths 4712) links=25608 anchors=9144 pulse=69 bursts=3150; px/frame=1361821 (cloud 31126) centres/frame=0 dropped=0
+I (82532) spykorbe: ui: 215 ticks/10s, interval avg=47411us max=126104us, scale 0us/tick
+I (83591) muse_chat_session: TLS in 48 ms, last session offered
+W (83692) muse_chat_session: upgrade rejected: HTTP 502
+I (83692) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+W (83695) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+I (84101) hwj: 83229 56 29 18 49 3103 1 -71 1 0 0 36 35425 0 1 51 -1
+I (84350) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+I (84351) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 55 ms, last session offered
+E (84416) link.noise_ctrl: upgrade rejected: status 502
+I (84419) link.noise_ctrl: reconnect in 4405 ms (last session 122 ms)
+I (84540) spykorbe: governor level 0 (normal, 100 cells): block=29K next_block=29K next_ram=56K lag=38ms temp=51C surprise=0.95
+I (85819) hwj: 84904 56 29 18 49 3102 1 -72 1 0 0 30 4065 0 1 51 -1
+I (86255) spykorbe: faces wm skill vs persistence (gated, per face): -0.00 +0.00 +0.03 +0.00 +0.27 +0.00 +0.00 +0.00 +0.01 +0.00 +0.00 | mean gated=+0.028 raw=-0.034 linear=-1.954 gate=0.07 step=177ms
+I (86303) spykorbe: world skill -0.14 +0.00 +0.00 +0.00 +0.00 +0.38 +0.12 -0.03 +0.00 +0.00 +0.00 surprise=0.38
+I (87417) link.heartbeat: hb t=86s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3103K tun rx+0/0B tx+0/0B drop+0
+I (87421) hwj: 86548 56 29 18 49 3103 1 -72 1 0 0 73 46021 0 1 51 -1
+I (88875) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (88876) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 52 ms, last session offered
+E (88943) link.noise_ctrl: upgrade rejected: status 502
+W (88947) link.ble: plaintext status suppressed: ws_refresh_needed
+W (88948) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (88951) link.noise_ctrl: reconnect in 9161 ms (last session 123 ms)
+I (88952) link.app: refreshing VM credentials and reconnecting
+I (89492) hwj: 88620 32 21 18 24 3066 1 -76 1 26 18 50 28596 0 1 52 -1
+I (89721) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (89723) link.vm_api: 1 VMs found
+I (89724) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (89726) link.noise_ctrl: stopping existing session before reconnect
+I (89957) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (90005) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (90007) link.stack: vm_auth_rfsh stack high water mark: 3468 bytes free
+I (90055) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (90055) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 53 ms, last session offered
+E (90129) link.noise_ctrl: upgrade rejected: status 502
+I (90133) link.noise_ctrl: reconnect in 2156 ms (last session 130 ms)
+I (90134) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (91144) hwj: 90272 56 29 18 48 3095 1 -75 1 0 0 78 50589 0 1 52 -1
+I (92341) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (92342) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 49 ms, last session offered
+E (92406) link.noise_ctrl: upgrade rejected: status 502
+I (92408) link.noise_ctrl: reconnect in 4927 ms (last session 115 ms)
+I (92409) link.stack: noise_ctrl stack high water mark: 7380 bytes free
+I (92498) link.heartbeat: hb t=91s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3103K tun rx+0/0B tx+0/0B drop+0
+I (92532) spykorbe: draw: 106 frames/10s shown, 249 drawn, render avg=26214us max=43814us scale=412445us/s smooth
+I (92533) spykorbe: draw parts us/frame: scene=27652 cloud=10456 (maths 2431) links=14461 anchors=3522 pulse=36 bursts=14; px/frame=669588 (cloud 11951) centres/frame=1163 dropped=0
+I (92548) spykorbe: ui: 140 ticks/10s, interval avg=71537us max=160597us, scale 29460us/tick
+I (92659) hwj: 91787 56 29 18 49 3104 1 -75 1 0 0 23 3091 0 1 52 -1
+I (94256) hwj: 93384 56 29 18 49 3104 1 -73 1 0 0 30 4037 0 1 52 -1
+I (95856) hwj: 94984 56 29 18 49 3104 1 -76 1 0 0 31 30079 0 1 53 -1
+I (97397) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (97398) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 58 ms, last session offered
+E (97463) link.noise_ctrl: upgrade rejected: status 502
+W (97465) link.ble: plaintext status suppressed: ws_refresh_needed
+W (97466) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (97471) link.noise_ctrl: reconnect in 8120 ms (last session 125 ms)
+I (97471) link.app: refreshing VM credentials and reconnecting
+W (97942) link.app: device token maintenance blocked; another setup operation is active
+I (97942) hwj: 97070 32 21 18 24 3065 1 -77 1 16 17 497 480849 0 1 53 -1
+I (98054) spykorbe: governor level 1 (lean, 100 cells): block=21K next_block=21K next_ram=32K lag=610ms temp=53C surprise=1.94
+I (98053) link.heartbeat: hb t=97s setup=done wifi=up ws=down raw=down ble=off int=32K/21K min=18K dma=25K/21K psram=3068K tun rx+0/0B tx+0/0B drop+0
+I (98259) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (98260) link.vm_api: 1 VMs found
+I (98261) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (98263) link.noise_ctrl: stopping existing session before reconnect
+I (98477) link.stack: noise_ctrl stack high water mark: 7380 bytes free
+I (98540) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (98541) link.stack: vm_auth_rfsh stack high water mark: 3516 bytes free
+I (98586) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (98587) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 48 ms, last session offered
+E (98659) link.noise_ctrl: upgrade rejected: status 502
+I (98662) link.noise_ctrl: reconnect in 2452 ms (last session 122 ms)
+I (98663) link.stack: noise_ctrl stack high water mark: 7380 bytes free
+I (100054) hwj: 99183 56 29 18 49 3102 1 -78 1 0 0 40 39756 0 1 52 -1
+I (101172) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (101173) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 55 ms, last session offered
+E (101240) link.noise_ctrl: upgrade rejected: status 502
+I (101242) link.noise_ctrl: reconnect in 4272 ms (last session 124 ms)
+I (101243) link.stack: noise_ctrl stack high water mark: 7364 bytes free
+I (102300) hwj: 101428 56 29 18 49 3102 1 -77 1 0 0 46 46098 0 1 52 -1
+I (102699) spykorbe: draw: 86 frames/10s shown, 252 drawn, render avg=24901us max=36693us scale=289058us/s plain
+I (102701) spykorbe: draw parts us/frame: scene=33208 cloud=12282 (maths 2813) links=16902 anchors=3992 pulse=42 bursts=16; px/frame=114565 (cloud 15126) centres/frame=1023 dropped=0
+I (102715) spykorbe: ui: 169 ticks/10s, interval avg=60162us max=182316us, scale 17104us/tick
+I (103093) link.heartbeat: hb t=102s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3106K tun rx+0/0B tx+0/0B drop+0
+I (104515) hwj: 103643 56 29 18 49 3103 1 -77 1 2 0 36 34806 0 1 51 -1
+I (105576) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (105577) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 57 ms, last session offered
+E (105641) link.noise_ctrl: upgrade rejected: status 502
+W (105645) link.ble: plaintext status suppressed: ws_refresh_needed
+W (105646) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (105650) link.noise_ctrl: reconnect in 9520 ms (last session 124 ms)
+I (105651) link.app: refreshing VM credentials and reconnecting
+I (106428) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (106430) link.vm_api: 1 VMs found
+I (106430) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (106433) link.noise_ctrl: stopping existing session before reconnect
+I (106656) link.stack: noise_ctrl stack high water mark: 7364 bytes free
+I (106710) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (106711) link.stack: vm_auth_rfsh stack high water mark: 3516 bytes free
+I (106723) hwj: 105852 45 21 18 37 3103 1 -75 1 0 1 30 29668 0 1 52 -1
+I (106761) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (106763) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 53 ms, last session offered
+E (106829) link.noise_ctrl: upgrade rejected: status 502
+I (106832) link.noise_ctrl: reconnect in 2120 ms (last session 122 ms)
+I (106833) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+### sent >orb.status
+@orb {"enabled":1,"governor":"lean","level":1,"cells":100,"force":0,"neurons":100,"switches":5,"sd":1,"sd_saves":1,"thresh":[12,24,150],"surprise":1.252,"block_kb":29,"int_kb":56,"temp_c":52,"batt_mv":0,"chg":1,"motion":-1,"next":{"us":33711,"int_kb":56,"block_kb":29,"psram_kb":3103,"rssi":-75,"rx":1.2,"tx":0.5,"lag_ms":46,"temp_c":52.0,"batt_mv":0,"motion":0},"skill":[0.39,0.00,0.00,0.00,0.00,0.39,0.35,0.26,0.00,0.00,0.00],"rates":[0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000]}
+I (108096) link.heartbeat: hb t=107s setup=done wifi=up ws=down raw=down ble=off int=56K/29K min=18K dma=49K/29K psram=3106K tun rx+0/0B tx+0/0B drop+0
+I (108984) hwj: 108089 53 29 18 45 3069 1 -75 1 0 1 50 50086 0 1 52 -1
+I (109004) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (109005) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 49 ms, last session offered
+E (109084) link.noise_ctrl: upgrade rejected: status 502
+I (109087) link.noise_ctrl: reconnect in 4245 ms (last session 131 ms)
+I (109088) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (111201) hwj: 110329 56 29 18 49 3103 1 -77 1 0 0 49 48295 0 1 51 -1
+I (111409) spykorbe: faces wm skill vs persistence (gated, per face): -0.00 +0.00 +0.07 +0.55 +0.34 +0.00 +0.00 +0.53 +0.01 +0.00 +0.00 | mean gated=+0.137 raw=-0.249 linear=-1.667 gate=0.08 step=222ms
+I (111443) spykorbe: world skill +0.39 +0.00 +0.00 +0.00 +0.00 +0.39 +0.26 +0.30 +0.00 +0.00 +0.00 surprise=0.58
+I (112714) spykorbe: draw: 45 frames/10s shown, 245 drawn, render avg=22624us max=59588us scale=0us/s plain
+I (112716) spykorbe: draw parts us/frame: scene=56929 cloud=20693 (maths 5096) links=27053 anchors=7048 pulse=71 bursts=26; px/frame=212593 (cloud 29856) centres/frame=0 dropped=0
+I (112729) spykorbe: ui: 219 ticks/10s, interval avg=45730us max=124927us, scale 0us/tick

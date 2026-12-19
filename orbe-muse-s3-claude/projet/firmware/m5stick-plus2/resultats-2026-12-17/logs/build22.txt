@@ -1,0 +1,7 @@
+﻿plus2_m6: A2DP ring 500 ms, 250 ms head start, underrun count, -6 dB
+[33/2490] Building C object <m>.dir/esp_tls_error_capture.c.obj
+[692/2490] Building C object <m>.dir/error.c.obj
+[1146/2490] Building C object <m>.dir/pngerror.c.obj
+[2450/2490] Building C object <m>.dir/error_report.c.obj
+test_recovery ok
+<m>  Muse-Plus2-M5-toutenun-M6.bin

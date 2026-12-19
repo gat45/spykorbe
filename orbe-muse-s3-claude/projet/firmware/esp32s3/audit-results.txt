@@ -1,0 +1,24 @@
+full
+smooth mse=0.00059153 persist=0.00752159 trend=0.00082385 grow=0 shrink=0 frames200=0
+muse_proxy mse=0.02505993 persist=0.02897876 trend=0.03926435 grow=14 shrink=13 frames200=4353
+noise mse=0.08522960 persist=0.16462531 trend=0.24742288 grow=1 shrink=1 frames200=128
+repeat mse=0.00000119 persist=0.15885756 trend=0.23448340 grow=0 shrink=0 frames200=0
+switch mse=0.05765919 persist=0.08962846 trend=0.13010154 grow=0 shrink=0 frames200=0
+no_spike_features
+smooth mse=0.00082385 persist=0.00752159 trend=0.00082385 grow=0 shrink=0 frames200=0
+muse_proxy mse=0.02673005 persist=0.02897876 trend=0.03926435 grow=0 shrink=0 frames200=0
+noise mse=0.08511927 persist=0.16462531 trend=0.24742288 grow=0 shrink=0 frames200=0
+repeat mse=0.00000119 persist=0.15885756 trend=0.23448340 grow=0 shrink=0 frames200=0
+switch mse=0.05794725 persist=0.08962846 trend=0.13010154 grow=0 shrink=0 frames200=0
+no_recall
+smooth mse=0.00059153 persist=0.00752159 trend=0.00082385 grow=0 shrink=0 frames200=0
+muse_proxy mse=0.02505998 persist=0.02897876 trend=0.03926435 grow=14 shrink=13 frames200=4353
+noise mse=0.08522960 persist=0.16462531 trend=0.24742288 grow=1 shrink=1 frames200=128
+repeat mse=0.04918992 persist=0.15885756 trend=0.23448340 grow=6 shrink=5 frames200=2177
+switch mse=0.05765919 persist=0.08962846 trend=0.13010154 grow=0 shrink=0 frames200=0
+fixed100
+smooth mse=0.00059153 persist=0.00752159 trend=0.00082385 grow=0 shrink=0 frames200=0
+muse_proxy mse=0.02503023 persist=0.02897876 trend=0.03926435 grow=0 shrink=0 frames200=0
+noise mse=0.08522260 persist=0.16462531 trend=0.24742288 grow=0 shrink=0 frames200=0
+repeat mse=0.00000119 persist=0.15885756 trend=0.23448340 grow=0 shrink=0 frames200=0
+switch mse=0.05765919 persist=0.08962846 trend=0.13010154 grow=0 shrink=0 frames200=0

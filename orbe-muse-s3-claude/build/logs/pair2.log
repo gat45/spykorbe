@@ -1,0 +1,1196 @@
+ets Jul 29 2019 12:21:46
+
+
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+
+configsip: 271414342, SPIWP:0xee
+
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+
+mode:DIO, clock div:1
+
+load:0x3fff0040,len:6340
+
+load:0x40078000,len:15956
+
+load:0x40080400,len:3920
+
+entry 0x40080644
+
+I (28) boot: ESP-IDF v6.0.3 2nd stage bootloader
+
+I (28) boot: compile time Dec 16 2026 18:58:17
+
+I (28) boot: Multicore bootloader
+
+I (29) boot: chip revision: v3.1
+
+I (32) boot.esp32: SPI Speed      : 80MHz
+
+I (36) boot.esp32: SPI Mode       : DIO
+
+I (40) boot.esp32: SPI Flash Size : 8MB
+
+I (43) boot: Enabling RNG early entropy source...
+
+I (48) boot: Partition Table:
+
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+
+I (57) boot:  0 nvs              WiFi data        01 02 00011000 0000c000
+
+I (63) boot:  1 otadata          OTA data         01 00 0001d000 00002000
+
+I (70) boot:  2 phy_init         RF data          01 01 0001f000 00001000
+
+I (76) boot:  3 ota_0            OTA app          00 10 00020000 003e0000
+
+I (83) boot:  4 ota_1            OTA app          00 11 00400000 003e0000
+
+I (89) boot:  5 prod_data        Unknown data     01 40 007e0000 00001000
+
+I (96) boot:  6 prod_bak         Unknown data     01 41 007e1000 00001000
+
+I (102) boot: End of partition table
+
+I (106) esp_image: segment 0: paddr=00020020 vaddr=3f400020 size=8fb1ch (588572) map
+
+I (289) esp_image: segment 1: paddr=000afb44 vaddr=3ffbdb60 size=004d4h (  1236) load
+
+I (290) esp_image: segment 2: paddr=000b0020 vaddr=400d0020 size=200be4h (2100196) map
+
+I (923) esp_image: segment 3: paddr=002b0c0c vaddr=3ffbe034 size=0695ch ( 26972) load
+
+I (932) esp_image: segment 4: paddr=002b7570 vaddr=40080000 size=1e550h (124240) load
+
+I (976) esp_image: segment 5: paddr=002d5ac8 vaddr=50000484 size=0008ch (   140) load
+
+I (976) esp_image: segment 6: paddr=002d5b5c vaddr=00000000 size=0a474h ( 42100) 
+
+I (1008) boot: Loaded app from partition at offset 0x20000
+
+I (1008) boot: Disabling RNG early entropy source...
+
+I (1019) quad_psram: This chip is ESP32-PICO-V3-02
+
+I (1019) esp_psram: Found 2MB PSRAM device
+
+I (1019) esp_psram: Speed: 80MHz
+
+I (1020) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.
+
+I (1027) cpu_start: Multicore app
+
+I (1048) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+
+I (1048) cpu_start: Pro cpu start user code
+
+I (1048) cpu_start: cpu freq: 240000000 Hz
+
+I (1051) app_init: Application information:
+
+I (1054) app_init: Project name:     muse-gadget
+
+I (1059) app_init: App version:      1.0.0+nogit
+
+I (1063) app_init: Compile time:     Dec 16 2026 18:56:51
+
+I (1068) app_init: ELF file SHA256:  54b682b4f...
+
+I (1073) app_init: ESP-IDF:          v6.0.3
+
+I (1077) efuse_init: Min chip rev:     v3.0
+
+I (1081) efuse_init: Max chip rev:     v3.99 
+
+I (1085) efuse_init: Chip rev:         v3.1
+
+I (1089) heap_init: Initializing. RAM available for dynamic allocation:
+
+I (1095) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM
+
+I (1100) heap_init: At 3FFB6BF8 len 00001408 (5 KiB): DRAM
+
+I (1105) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM
+
+I (1111) heap_init: At 3FFCB180 len 00014E80 (83 KiB): DRAM
+
+I (1116) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+
+I (1121) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+
+I (1127) heap_init: At 4009E550 len 00001AB0 (6 KiB): IRAM
+
+I (1133) esp_psram: Adding pool of 1903K of PSRAM memory to heap allocator
+
+I (1140) spi_flash: detected chip: generic
+
+I (1143) spi_flash: flash io: dio
+
+I (1153) coexist: coex firmware version: a830d28
+
+I (1154) main_task: Started on CPU0
+
+I (1154) esp_psram: Reserving pool of 64K of internal memory for DMA/internal allocations
+
+I (1161) main_task: Calling app_main()
+
+I (1165) link.main: Muse Gadget starting
+
+I (1168) link.main: boot: power-on; raw 0x01/0x0e
+
+I (1173) link.config: NVS encryption not compiled in
+
+I (1177) link.config: NVS mode: plaintext
+
+I (1195) link.identity: node_id=gadget-1721a4 ble_name=MuseGadget-1721A4
+
+I (1195) link.app: ====== Muse Gadget ======
+
+I (1196) link.app:   Node:     gadget-1721a4
+
+I (1198) link.app:   Version:  1.0.0+nogit
+
+I (1199) muse: board: M5Stack StickC Plus2
+
+I (1202) link.app:   Serial:   00000000000000
+
+I (1208) muse_settings: vol 70, mic 30 dB, bright 100, sleep 120s, wifi on (network saved by Link), ble off, muse no token
+
+I (1210) link.app:   Colour:   WHITE
+
+I (1222) muse_ui: avatar accents aren't the standard ones: the turn dot shows over the face too
+
+I (1224) link.app:   Region:   USA
+
+I (1235) link.app:   Verify:   NO FUSE DRIVER
+
+I (1240) link.app:   SDK token:  48 chars, sha256 44840880
+
+I (1245) link.app: ========================
+
+I (1249) link.pairing: community pairing: no manufacturer attestation
+
+I (1255) link.led: LED status ready: Muse display
+
+I (1259) link.app: HEAP after config+id       int=  189K/  108K  dma=  183K/  108K  psram= 1866K
+
+I (1271) wifi:wifi driver task: 3ffd1ffc, prio:23, stack:6656, core=0
+
+I (1275) wifi:wifi firmware version: da143fa
+
+I (1278) wifi:wifi certification version: v7.0
+
+I (1282) wifi:config NVS flash: disabled
+
+I (1286) wifi:config nano formatting: disabled
+
+I (1290) wifi:Init data frame dynamic rx buffer num: 32
+
+I (1295) wifi:Init static rx mgmt buffer num: 5
+
+I (1299) wifi:Init management short buffer num: 32
+
+I (1304) wifi:Init static tx buffer num: 8
+
+I (1308) wifi:Init tx cache buffer num: 32
+
+I (1311) wifi:Init static rx buffer size: 1600
+
+I (1316) wifi:Init static rx buffer num: 8
+
+I (1319) wifi:Init dynamic rx buffer num: 32
+
+I (1325) wifi_init: rx ba win: 16
+
+I (1326) wifi_init: accept mbox: 6
+
+I (1329) wifi_init: tcpip mbox: 64
+
+I (1332) wifi_init: udp mbox: 64
+
+I (1335) wifi_init: tcp mbox: 64
+
+I (1338) wifi_init: tcp tx win: 16384
+
+I (1342) wifi_init: tcp rx win: 16384
+
+I (1345) wifi_init: tcp mss: 1200
+
+I (1348) wifi_init: WiFi/LWIP prefer SPIRAM
+
+I (1353) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+
+I (1355) esp_lvgl:adapter: LVGL adapter initialized successfully
+
+I (1369) esp_lvgl:adapter: LVGL task started successfully
+
+[Warn]	(0.000, +0)	 lv_obj_remove_flag: Deprecated: use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). lv_obj.c:447
+
+[Warn]	(0.000, +0)	 lv_obj_add_flag: Deprecated: use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_st_hidden(obj, true). lv_obj.c:395
+
+[Warn]	(0.000, +0)	 lv_obj_has_flag: Deprecated: use the dedicated lv_obj_is_<flag>() getters instead, e.g. lv_obj_is_hidden(obj). lv_obj.c:861
+
+I (1423) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)
+
+[Warn]	(0.000, +0)	 lv_obj_set_flag: Deprecated: use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, en). lv_obj.c:495
+
+I (1440) wifi:mode : sta (MAC)
+
+I (1441) wifi:enable tsf
+
+I (1447) wifi:Set ps type: 0, coexist: 0
+
+
+
+I (1448) link.wifi: WIFI STA MAC: MAC
+
+I (1452) link.app: HEAP after wifi_mgr_init   int=  107K/   92K  dma=  101K/   92K  psram= 1776K
+
+I (1481) link.app: HEAP after noise_ctrl_init  int=   95K/   80K  dma=   88K/   80K  psram= 1768K
+
+I (1493) link.app: saved wifi channel available; skipping boot scan
+
+I (1493) link.app: HEAP boot scan skipped     int=   90K/   80K  dma=   84K/   80K  psram= 1768K
+
+I (1497) link.app: BLE setup disabled; long-press reset to pair again
+
+I (1503) BTDM_INIT: BT controller compile version [4a0f94d]
+
+I (1508) BTDM_INIT: Using main XTAL as clock source
+
+I (1513) BTDM_INIT: Bluetooth MAC: MAC
+
+I (1511) muse_ui: UI up: 135x240, 128 px Muse, 40 ms frames
+
+I (1521) wifi:I (1522) muse: UI built: free internal 74223
+
+Coexist!!! Wi-Fi station would only keep waked when available
+
+
+
+I (1533) muse_battery: on battery at 100% (4230 mV): measuring
+
+I (1533) board: local audio disabled: no PDM, buzzer low
+
+I (1554) Adev_Codec: Open codec device OK
+
+I (1556) Adev_Codec: Open codec device OK
+
+I (1558) muse_audio: speaker speech chain on
+
+I (1560) muse_audio: audio ready: 16000 Hz, 2 ch, vol 70, mic gain 30 dB
+
+I (1602) muse_call: orb_call ready=1 psram=1300344 largest=1277952
+
+I (1608) muse: ready: free heap 58791 internal, 1251188 psram
+
+I (1609) link.stack: muse_boot stack high water mark: 5868 bytes free
+
+I (1639) spykorbe: world phase=1 next=1 evidence=0 used=0 ram=52363 dma=51200 ext=1251368 block=1245184 cost=1898
+
+I (1968) bt_core: controller dual mode (phone setup)
+
+I (1978) link.stack: nimble_host stack high water mark: 4804 bytes free
+
+I (1986) nimble_compat: GATT table up: 2 services, 4 characteristics
+
+I (1991) link.ble: controller LL version 0x08
+
+I (1995) link.app: HEAP after ble_start       int=   40K/   34K  dma=   34K/   34K  psram= 1216K
+
+I (1997) link.app: found provisioned creds in NVS, reconnecting (first: Freebox)
+
+I (2021) link.wifi: starting wifi scan (ch=6)...
+
+I (2231) link.wifi: scan complete, 2 APs found
+
+I (2235) link.wifi: scan: 2 records -> 2 unique SSIDs
+
+I (2238) link.app: joining saved network Freebox
+
+I (2240) link.wifi: using cached BSSID SSID ch6 (rssi -75)
+
+I (2445) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+
+I (2447) wifi:state: init -> auth (0xb0)
+
+I (2517) muse_input: talk key: press
+
+I (2518) muse_input: PTT down
+
+I (3117) muse_audio: self-test @ 30 dB: mic L -100.0 dBFS (peak 0, dc 0), R -100.0 dBFS (peak 0, dc 0), corr 0.00
+
+I (3118) wifi:I (3120) muse_audio: self-test: capture 15338 Hz, playback 16000 Hz (expected 16000)
+
+state: auth -> assoc (0x0)
+
+I (3145) wifi:state: assoc -> run (0x10)
+
+I (3169) wifi:connected with SSID, aid = 4, channel 6, BW20, bssid = MAC
+
+I (3171) wifi:security: WPA2-PSK, phy: bgn, rssi: -77, cipher(pairwise:0x3, group:0x3), pmf:0
+
+I (3182) muse_audio: orb_audio mute=0 mirror=0 quiet=0
+
+I (3185) wifi:pm start, type: 0
+
+
+
+I (3187) wifi:dp: 1, bi: 122880, li: 8, scale listen interval from 1024000 us to 983040 us
+
+I (3282) wifi:Set ps type: 1, coexist: 0
+
+
+
+I (3304) wifi:Set ps type: 0, coexist: 0
+
+
+
+I (3396) spykorbe: world phase=2 next=2 evidence=0 used=0 ram=34943 dma=32768 ext=755844 block=753664 cost=45716
+
+I (3409) wifi:AP's beacon interval = 122880 us, DTIM period = 2
+
+I (3614) muse_input: talk key: release
+
+I (3615) muse_input: PTT up
+
+I (3720) wifi:<ba-add>idx:0 (ifx:0, MAC), tid:0, ssn:0, winSize:64
+
+I (3748) muse_voice: end levels: -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100
+
+I (3750) muse_voice: recorded 0.42s: rms -100.0 dBFS, peak -90.3 dBFS, floor -100.0 dBFS, loud1s -100.0 dBFS, 0 clipped, gain 30 dB
+
+I (3897) muse_voice: saved a 0.4s note to send later (1 waiting)
+
+I (3899) wifi:Set ps type: 1, coexist: 0
+
+
+
+I (3928) spykorbe: world phase=1 next=1 evidence=12 used=28 ram=34943 dma=32768 ext=979497 block=972117 cost=27342
+
+I (5883) esp_netif_handlers: sta ip: IP, mask: IP, gw: IP
+
+I (5886) link.wifi: got IP IP
+
+I (5895) link.app: found device credentials in NVS, fetching leased VM
+
+I (5904) wifi:Set ps type: 0, coexist: 0
+
+
+
+I (5906) muse_voice: sending a saved note: 0.4s, from 2s ago, try 1
+
+I (5972) spykorbe: world phase=3 next=3 evidence=0 used=0 ram=23451 dma=22528 ext=1216428 block=1212416 cost=39221
+
+I (6942) link.vm_api: HTTP 200, 1528 bytes (attempt 1)
+
+I (6946) link.vm_api: 1 VMs found
+
+I (6948) link.app: connecting to VM <masqué>
+
+I (6972) link.app: connecting to VM <masqué>
+
+I (7004) link.stack: muse_keep stack high water mark: 4272 bytes free
+
+W (7029) link.app: device token maintenance blocked; another setup operation is active
+
+I (7035) link.heartbeat: hb t=5s setup=done wifi=up ws=down raw=down ble=off int=27K/21K min=27K dma=21K/21K psram=1146K tun rx+0/0B tx+0/0B drop+0
+
+I (7066) link.stack: main stack high water mark: 3544 bytes free
+
+W (7088) link.app: device token maintenance blocked; another setup operation is active
+
+I (7091) link.heartbeat: hb t=5s setup=done wifi=up ws=down raw=down ble=off int=27K/20K min=27K dma=21K/20K psram=1102K tun rx+0/0B tx+0/0B drop+0
+
+I (8353) link.noise_ctrl: TLS session kept for resumption: 180 B of internal RAM
+
+I (8355) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (<masqué>) in 1384 ms
+
+I (8845) link.noise_ctrl: WebSocket upgraded to /v1/noise
+
+I (8932) link.noise_ctrl: handshake msg1 sent (32 bytes)
+
+I (9027) link.vm_api: HTTP 200, 1528 bytes (attempt 1)
+
+I (9031) link.vm_api: 1 VMs found
+
+I (9033) muse_chat_session: VM <masqué> (<masqué>) via device account, keyless
+
+I (9034) link.stack: muse_vm stack high water mark: 3724 bytes free
+
+I (9121) link.noise_ctrl: handshake msg2 received (132 bytes)
+
+I (9286) link.noise_ctrl: handshake msg3 sent (64 bytes), session established
+
+I (9293) link.noise_ctrl: opened POST /api/gadget/control stream
+
+W (9303) link.ble: plaintext status suppressed: ws_connected
+
+I (9304) link.app: control WebSocket connected
+
+I (9310) link.tun: NAPT enabled on tunnel netif
+
+I (9313) link.tun: tunnel netif up: ip=IP mtu=1280 idx=2
+
+I (9334) link.noise_ctrl: sent link.register (2817 bytes)
+
+I (9337) link.stack: noise_ctrl stack high water mark: 7272 bytes free
+
+I (9513) link.noise_ctrl: got response status=200 on stream 1
+
+I (9522) link.app: OTA image validated (control WS up)
+
+I (9525) link.stack: ota_verify stack high water mark: 2812 bytes free
+
+I (9549) link.noise_ctrl: link.register acked; tunnel may open
+
+I (9557) link.noise_ctrl: sent link.heartbeat (27 bytes)
+
+I (9564) link.noise_tun: tunnel stream open (stream 2)
+
+I (9756) link.noise_ctrl: got response status=200 on stream 2
+
+I (12124) link.heartbeat: hb t=10s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=571K tun rx+0/0B tx+0/0B drop+0
+
+I (16172) link.main: boot: power-on; raw 0x01/0x0e
+
+I (17138) link.heartbeat: hb t=16s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=571K tun rx+0/0B tx+0/0B drop+0
+
+I (17280) spykorbe: next_us=22556 next_ram=31151 next_psram=583063
+
+I (17281) spykorbe: channel=0 mse_e12=24633911296 hold_e12=24946397184
+
+I (17282) spykorbe: channel=1 mse_e12=23655696 hold_e12=21584602
+
+I (17294) spykorbe: channel=2 mse_e12=1175667328 hold_e12=1043416064
+
+I (17739) muse_input: talk key: press
+
+I (17740) muse_input: PTT down
+
+I (17744) muse_voice: reply interrupted
+
+I (17818) spykorbe: world phase=2 next=2 evidence=5 used=0 ram=31159 dma=21504 ext=115052 block=90112 cost=61107
+
+I (18271) spykorbe: world phase=2 next=2 evidence=5 used=0 ram=31159 dma=21504 ext=115052 block=90112 cost=7088
+
+I (18274) spykorbe: world scored=128 hits=103 hold=103 gaps=0 deferred=0
+
+I (18286) spykorbe: world metric=0 mae=1599 hold=1599
+
+I (18288) spykorbe: world metric=1 mae=1440 hold=1440
+
+I (18289) spykorbe: world metric=2 mae=131671 hold=97373
+
+I (18301) spykorbe: world metric=3 mae=124921 hold=95552
+
+I (18302) spykorbe: world metric=4 mae=27506 hold=24500
+
+I (18829) muse_input: talk key: release
+
+I (18830) muse_input: PTT up
+
+I (18966) muse_voice: end levels: -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100
+
+I (18980) muse_voice: recorded 0.96s: rms -100.0 dBFS, peak -90.3 dBFS, floor -100.0 dBFS, loud1s -100.0 dBFS, 0 clipped, gain 30 dB
+
+I (19159) spykorbe: world phase=3 next=3 evidence=95 used=0 ram=31159 dma=21504 ext=115040 block=90112 cost=8326
+
+I (20833) muse_chat_session: TLS in 11785 ms
+
+I (21472) muse_chat_session: disconnect: Out of memory
+
+W (21485) muse_chat_session: connect failed: Out of memory
+
+W (21487) muse_chat_session: turn failed: CAN'T REACH MUSE
+
+I (21706) muse_chat_session: TLS in 216 ms, last session offered
+
+I (22152) link.heartbeat: hb t=21s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=111K tun rx+0/0B tx+0/0B drop+0
+
+I (22289) muse_chat_session: disconnect: Out of memory
+
+W (22302) muse_chat_session: connect failed: Out of memory
+
+W (22304) muse_chat_session: turn failed: CAN'T REACH MUSE
+
+W (22309) muse_voice: muse: CAN'T REACH MUSE
+
+I (22313) muse_voice: saved a 1.0s note to send later (1 waiting)
+
+I (22317) wifi:Set ps type: 1, coexist: 0
+
+
+
+I (22395) muse_chat_session: TLS in 85 ms, last session offered
+
+I (22428) spykorbe: world phase=1 next=1 evidence=32 used=16 ram=30967 dma=21504 ext=567332 block=540672 cost=65959
+
+I (23812) muse_chat_session: stream 1: POST /chat/subscribe
+
+I (23813) muse_chat_session: connected to VM <masqué> in 1503 ms (tls 87, upgrade 694, noise 710, subscribe 10)
+
+I (25761) muse_input: talk key: press
+
+I (25763) muse_input: PTT down
+
+I (26026) wifi:Set ps type: 0, coexist: 0
+
+
+
+E (26029) muse_voice: no memory to keep a note
+
+I (26053) muse_chat_session: stream 2: POST /chat/stream
+
+I (26172) spykorbe: world phase=2 next=3 evidence=17 used=16 ram=31335 dma=21504 ext=174500 block=131072 cost=33669
+
+I (27505) muse_input: talk key: release
+
+I (27508) muse_input: PTT up
+
+I (27645) muse_voice: end levels: -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100
+
+I (27664) muse_voice: recorded 1.74s: rms -100.0 dBFS, peak -90.3 dBFS, floor -100.0 dBFS, loud1s -100.0 dBFS, 0 clipped, gain 30 dB
+
+I (27975) muse_chat_session: voice note: 1.74s, 74484 byte request
+
+I (27992) link.heartbeat: hb t=26s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=171K tun rx+0/0B tx+0/0B drop+0
+
+I (28035) spykorbe: world phase=3 next=3 evidence=121 used=0 ram=31335 dma=21504 ext=177088 block=131072 cost=352397
+
+I (28675) muse_chat_session: chat/stream ack: user message <masqué>
+
+I (32550) spykorbe: next_us=4234 next_ram=31335 next_psram=177715
+
+I (32551) spykorbe: channel=0 mse_e12=44030660608 hold_e12=45561024512
+
+I (32553) spykorbe: channel=1 mse_e12=22457 hold_e12=16237
+
+I (32565) spykorbe: channel=2 mse_e12=1099847424 hold_e12=1033115328
+
+I (33014) link.heartbeat: hb t=31s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=173K tun rx+0/0B tx+0/0B drop+0
+
+I (33459) spykorbe: world phase=3 next=3 evidence=163 used=16 ram=31335 dma=21504 ext=177428 block=131072 cost=27790
+
+I (33461) spykorbe: world scored=128 hits=93 hold=90 gaps=0 deferred=2
+
+I (33474) spykorbe: world metric=0 mae=33 hold=33
+
+I (33475) spykorbe: world metric=1 mae=0 hold=0
+
+I (33486) spykorbe: world metric=2 mae=39464 hold=39464
+
+I (33487) spykorbe: world metric=3 mae=38768 hold=38768
+
+I (33488) spykorbe: world metric=4 mae=38257 hold=43264
+
+I (37759) muse_chat_session: message <masqué> done (21 chars)
+
+I (37777) muse_chat_session: showing message <masqué> (21 chars)
+
+I (37783) muse_voice: reply audio after 9.91s
+
+I (37804) muse_voice: reply progress: message 0, 1% (PCM cursor 0.02s)
+
+I (37825) spykorbe: world phase=4 next=4 evidence=0 used=0 ram=31335 dma=21504 ext=177460 block=131072 cost=10840
+
+I (37938) muse_voice: reply progress: message 0, 10% (PCM cursor 0.14s)
+
+I (38026) link.heartbeat: hb t=36s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=173K tun rx+0/0B tx+0/0B drop+0
+
+I (38095) muse_voice: reply progress: message 0, 21% (PCM cursor 0.28s)
+
+I (38228) muse_voice: reply progress: message 0, 30% (PCM cursor 0.40s)
+
+I (38382) muse_voice: reply progress: message 0, 40% (PCM cursor 0.54s)
+
+I (38535) muse_voice: reply progress: message 0, 51% (PCM cursor 0.68s)
+
+I (38671) muse_voice: reply progress: message 0, 60% (PCM cursor 0.80s)
+
+I (38824) muse_voice: reply progress: message 0, 71% (PCM cursor 0.94s)
+
+I (38959) muse_voice: reply progress: message 0, 80% (PCM cursor 1.06s)
+
+I (39114) muse_voice: reply progress: message 0, 91% (PCM cursor 1.20s)
+
+I (39248) muse_voice: reply progress: message 0, 99% (PCM cursor 1.32s)
+
+I (40778) muse_chat_session: turn done: 1 message(s) in 14.7s
+
+I (40780) muse_chat_session: timing (ms after release): sent +28 ack +720 text +9229 done +9804
+
+I (41409) muse_voice: reply progress: complete
+
+I (41412) muse_voice: muse reply: 3.31s of audio, 13.54s total
+
+I (41714) muse_voice: sending a saved note: 1.0s, from 19s ago, try 2
+
+I (41743) muse_chat_session: stream 3: POST /chat/stream
+
+I (41935) spykorbe: world phase=3 next=3 evidence=211 used=16 ram=31335 dma=21504 ext=174504 block=131072 cost=49458
+
+I (42882) muse_chat_session: voice note: 0.96s, 41204 byte request
+
+I (43035) link.heartbeat: hb t=41s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=173K tun rx+0/0B tx+0/0B drop+0
+
+I (43381) muse_chat_session: chat/stream ack: user message <masqué>
+
+I (44314) muse_chat_session: message <masqué> done (13 chars)
+
+I (44333) muse_chat_session: showing message <masqué> (13 chars)
+
+I (44335) muse_voice: reply audio after 2.61s
+
+I (44356) muse_voice: reply progress: message 0, 1% (PCM cursor 0.02s)
+
+I (44435) spykorbe: world phase=4 next=4 evidence=36 used=20 ram=31335 dma=21504 ext=176447 block=131072 cost=85943
+
+I (44448) muse_voice: reply progress: message 0, 11% (PCM cursor 0.10s)
+
+I (44541) muse_voice: reply progress: message 0, 21% (PCM cursor 0.18s)
+
+I (44631) muse_voice: reply progress: message 0, 31% (PCM cursor 0.26s)
+
+I (44721) muse_voice: reply progress: message 0, 41% (PCM cursor 0.34s)
+
+I (44812) muse_voice: reply progress: message 0, 51% (PCM cursor 0.42s)
+
+I (44902) muse_voice: reply progress: message 0, 61% (PCM cursor 0.50s)
+
+I (44992) muse_voice: reply progress: message 0, 70% (PCM cursor 0.58s)
+
+I (45081) muse_voice: reply progress: message 0, 80% (PCM cursor 0.66s)
+
+I (45169) muse_voice: reply progress: message 0, 90% (PCM cursor 0.74s)
+
+I (45260) muse_voice: reply progress: message 0, 99% (PCM cursor 0.82s)
+
+I (47195) spykorbe: next_us=0 next_ram=31339 next_psram=177937
+
+I (47196) spykorbe: channel=0 mse_e12=39410180096 hold_e12=40903270400
+
+I (47197) spykorbe: channel=1 mse_e12=727 hold_e12=0
+
+I (47209) spykorbe: channel=2 mse_e12=2005509 hold_e12=59608
+
+I (47333) muse_chat_session: turn done: 1 message(s) in 5.6s
+
+I (47335) muse_chat_session: timing (ms after release): sent +24 ack +519 text +1115 done +1452
+
+I (47426) muse_voice: reply progress: complete
+
+I (47430) muse_voice: muse reply: 2.81s of audio, 5.70s total
+
+I (47731) wifi:Set ps type: 1, coexist: 0
+
+
+
+I (47806) spykorbe: world phase=1 next=1 evidence=64 used=16 ram=31335 dma=21504 ext=208200 block=131072 cost=32679
+
+I (48053) link.heartbeat: hb t=46s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (48192) spykorbe: world phase=1 next=1 evidence=64 used=16 ram=31335 dma=21504 ext=208200 block=131072 cost=43998
+
+I (48194) spykorbe: world scored=128 hits=96 hold=96 gaps=0 deferred=14
+
+I (48206) spykorbe: world metric=0 mae=0 hold=0
+
+I (48207) spykorbe: world metric=1 mae=0 hold=0
+
+I (48207) spykorbe: world metric=2 mae=442 hold=380
+
+I (48220) spykorbe: world metric=3 mae=0 hold=0
+
+I (48220) spykorbe: world metric=4 mae=22978 hold=27863
+
+I (49685) spykorbe: memory commit=ESP_OK
+
+I (49693) spykorbe: world save=ESP_OK
+
+I (53066) link.heartbeat: hb t=51s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (58074) link.heartbeat: hb t=56s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (62626) spykorbe: next_us=18491 next_ram=31332 next_psram=208288
+
+I (62628) spykorbe: channel=0 mse_e12=5898347520 hold_e12=6508184576
+
+I (62629) spykorbe: channel=1 mse_e12=393 hold_e12=0
+
+I (62641) spykorbe: channel=2 mse_e12=1986785 hold_e12=1678295
+
+I (63082) link.heartbeat: hb t=61s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (63599) spykorbe: world phase=1 next=1 evidence=186 used=0 ram=31335 dma=21504 ext=208200 block=131072 cost=17008
+
+I (63602) spykorbe: world scored=128 hits=122 hold=122 gaps=0 deferred=1
+
+I (63615) spykorbe: world metric=0 mae=0 hold=0
+
+I (63616) spykorbe: world metric=1 mae=0 hold=0
+
+I (63617) spykorbe: world metric=2 mae=56 hold=56
+
+I (63629) spykorbe: world metric=3 mae=0 hold=0
+
+I (63630) spykorbe: world metric=4 mae=9909 hold=6932
+
+I (64208) spykorbe: ram=31335 min=20428 block=21504 psram=208200 stack=1784
+
+I (64211) spykorbe: n=100 peak_us=352397 pulse=0
+
+I (68089) link.heartbeat: hb t=66s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (73098) link.heartbeat: hb t=71s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (77917) spykorbe: next_us=19254 next_ram=31338 next_psram=208074
+
+I (77918) spykorbe: channel=0 mse_e12=5099153408 hold_e12=5994048000
+
+I (77920) spykorbe: channel=1 mse_e12=18 hold_e12=0
+
+I (77932) spykorbe: channel=2 mse_e12=21955 hold_e12=6360
+
+I (78105) link.heartbeat: hb t=76s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (78891) spykorbe: world phase=1 next=1 evidence=314 used=16 ram=31335 dma=21504 ext=208200 block=131072 cost=24961
+
+I (78893) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (78905) spykorbe: world metric=0 mae=0 hold=0
+
+I (78906) spykorbe: world metric=1 mae=0 hold=0
+
+I (78907) spykorbe: world metric=2 mae=237 hold=237
+
+I (78919) spykorbe: world metric=3 mae=0 hold=0
+
+I (78920) spykorbe: world metric=4 mae=7601 hold=7419
+
+I (79501) spykorbe: ram=31335 min=20428 block=21504 psram=208200 stack=1784
+
+I (79503) spykorbe: n=100 peak_us=40813 pulse=0
+
+I (83113) link.heartbeat: hb t=81s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (88121) link.heartbeat: hb t=86s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (93128) link.heartbeat: hb t=91s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (93344) spykorbe: next_us=19322 next_ram=31333 next_psram=208256
+
+I (93345) spykorbe: channel=0 mse_e12=4727485952 hold_e12=5258077696
+
+I (93346) spykorbe: channel=1 mse_e12=19 hold_e12=0
+
+I (93358) spykorbe: channel=2 mse_e12=15796 hold_e12=8968
+
+I (94309) spykorbe: world phase=1 next=1 evidence=442 used=16 ram=31335 dma=21504 ext=208200 block=131072 cost=23089
+
+I (94311) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (94324) spykorbe: world metric=0 mae=0 hold=0
+
+I (94325) spykorbe: world metric=1 mae=0 hold=0
+
+I (94325) spykorbe: world metric=2 mae=118 hold=118
+
+I (94337) spykorbe: world metric=3 mae=0 hold=0
+
+I (94338) spykorbe: world metric=4 mae=7132 hold=6204
+
+I (94912) spykorbe: ram=31335 min=20428 block=21504 psram=208200 stack=1784
+
+I (94913) spykorbe: n=100 peak_us=41640 pulse=0
+
+I (98138) link.heartbeat: hb t=97s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (103153) link.heartbeat: hb t=102s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (108166) link.heartbeat: hb t=107s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (108866) spykorbe: next_us=20283 next_ram=31334 next_psram=208239
+
+I (108867) spykorbe: channel=0 mse_e12=3522525440 hold_e12=5004173824
+
+I (108868) spykorbe: channel=1 mse_e12=1023 hold_e12=874
+
+I (108881) spykorbe: channel=2 mse_e12=2861 hold_e12=16
+
+I (109841) spykorbe: world phase=1 next=1 evidence=570 used=16 ram=31335 dma=21504 ext=208200 block=131072 cost=28710
+
+I (109844) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (109856) spykorbe: world metric=0 mae=9 hold=9
+
+I (109857) spykorbe: world metric=1 mae=0 hold=0
+
+I (109858) spykorbe: world metric=2 mae=9 hold=9
+
+I (109870) spykorbe: world metric=3 mae=0 hold=0
+
+I (109870) spykorbe: world metric=4 mae=5395 hold=5567
+
+I (110323) spykorbe: ram=31335 min=20428 block=21504 psram=208200 stack=1784
+
+I (110325) spykorbe: n=100 peak_us=49550 pulse=0
+
+I (113172) link.heartbeat: hb t=112s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (118192) link.heartbeat: hb t=117s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (123199) link.heartbeat: hb t=122s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (124204) spykorbe: next_us=17494 next_ram=31332 next_psram=208290
+
+I (124207) spykorbe: channel=0 mse_e12=5075981824 hold_e12=6469395968
+
+I (124209) spykorbe: channel=1 mse_e12=16 hold_e12=0
+
+I (124221) spykorbe: channel=2 mse_e12=2222 hold_e12=15
+
+I (125168) spykorbe: world phase=1 next=1 evidence=698 used=0 ram=31335 dma=21504 ext=208228 block=131072 cost=18430
+
+I (125170) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (125183) spykorbe: world metric=0 mae=0 hold=0
+
+I (125183) spykorbe: world metric=1 mae=0 hold=0
+
+I (125184) spykorbe: world metric=2 mae=8 hold=8
+
+I (125196) spykorbe: world metric=3 mae=0 hold=0
+
+I (125197) spykorbe: world metric=4 mae=5835 hold=5070
+
+I (125773) spykorbe: ram=31335 min=20428 block=21504 psram=208228 stack=1784
+
+I (125774) spykorbe: n=100 peak_us=21768 pulse=0
+
+I (128206) link.heartbeat: hb t=127s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (133213) link.heartbeat: hb t=132s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (138225) link.heartbeat: hb t=137s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (139698) spykorbe: next_us=19355 next_ram=31333 next_psram=208285
+
+I (139699) spykorbe: channel=0 mse_e12=3284677120 hold_e12=4136274432
+
+I (139701) spykorbe: channel=1 mse_e12=16 hold_e12=0
+
+I (139713) spykorbe: channel=2 mse_e12=8143 hold_e12=6346
+
+I (140666) spykorbe: world phase=1 next=1 evidence=826 used=16 ram=31335 dma=21504 ext=208228 block=131072 cost=25318
+
+I (140669) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (140681) spykorbe: world metric=0 mae=0 hold=0
+
+I (140682) spykorbe: world metric=1 mae=0 hold=0
+
+I (140683) spykorbe: world metric=2 mae=103 hold=103
+
+I (140695) spykorbe: world metric=3 mae=0 hold=0
+
+I (140695) spykorbe: world metric=4 mae=3796 hold=4204
+
+I (141267) spykorbe: ram=31335 min=20428 block=21504 psram=208228 stack=1784
+
+I (141270) spykorbe: n=100 peak_us=24713 pulse=0
+
+I (143237) link.heartbeat: hb t=142s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (148244) link.heartbeat: hb t=147s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (153261) link.heartbeat: hb t=152s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (155209) spykorbe: next_us=15910 next_ram=31338 next_psram=208085
+
+I (155210) spykorbe: channel=0 mse_e12=2866873344 hold_e12=3231636480
+
+I (155212) spykorbe: channel=1 mse_e12=15 hold_e12=0
+
+I (155224) spykorbe: channel=2 mse_e12=1861 hold_e12=22
+
+I (156181) spykorbe: world phase=1 next=1 evidence=954 used=16 ram=31335 dma=21504 ext=208228 block=131072 cost=16638
+
+I (156183) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (156196) spykorbe: world metric=0 mae=0 hold=0
+
+I (156197) spykorbe: world metric=1 mae=0 hold=0
+
+I (156198) spykorbe: world metric=2 mae=16 hold=14
+
+I (156209) spykorbe: world metric=3 mae=0 hold=0
+
+I (156210) spykorbe: world metric=4 mae=3684 hold=3975
+
+I (156790) spykorbe: ram=31335 min=20428 block=21504 psram=208228 stack=1784
+
+I (156792) spykorbe: n=100 peak_us=22304 pulse=0
+
+I (158283) link.heartbeat: hb t=157s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (163290) link.heartbeat: hb t=162s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (167819) muse_input: sleeping (auto-sleep)
+
+I (167828) muse_voice: resting: codecs off, Wi-Fi modem sleep
+
+I (167831) wifi:Set ps type: 2, coexist: 0
+
+
+
+I (168296) link.heartbeat: hb t=167s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (170150) spykorbe: next_us=4293 next_ram=31313 next_psram=208280
+
+I (170151) spykorbe: channel=0 mse_e12=2635664128 hold_e12=3178293504
+
+I (170152) spykorbe: channel=1 mse_e12=26 hold_e12=11
+
+I (170165) spykorbe: channel=2 mse_e12=1895 hold_e12=16
+
+I (171051) spykorbe: world phase=1 next=1 evidence=1082 used=0 ram=31315 dma=21504 ext=208220 block=131072 cost=4506
+
+I (171053) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (171065) spykorbe: world metric=0 mae=1 hold=1
+
+I (171066) spykorbe: world metric=1 mae=0 hold=0
+
+I (171066) spykorbe: world metric=2 mae=12 hold=11
+
+I (171078) spykorbe: world metric=3 mae=0 hold=0
+
+I (171080) spykorbe: world metric=4 mae=3568 hold=3695
+
+I (171451) spykorbe: ram=31315 min=20428 block=21504 psram=208220 stack=1784
+
+I (171452) spykorbe: n=100 peak_us=19891 pulse=0
+
+I (173302) link.heartbeat: hb t=172s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (173972) muse_input: talk key: press
+
+I (173973) muse_input: waking (front)
+
+I (173974) Adev_Codec: Open codec device OK
+
+I (173976) Adev_Codec: Open codec device OK
+
+I (173977) muse_voice: awake: codecs on
+
+I (173978) muse_input: PTT down (waking)
+
+I (173989) wifi:Set ps type: 1, coexist: 0
+
+
+
+I (174234) wifi:Set ps type: 0, coexist: 0
+
+
+
+E (174237) muse_voice: no memory to keep a note
+
+I (174350) spykorbe: world phase=2 next=3 evidence=29 used=16 ram=31183 dma=21504 ext=208220 block=131072 cost=166103
+
+I (174451) muse_chat_session: stream 4: POST /chat/stream
+
+I (175592) muse_input: talk key: release
+
+I (175596) muse_input: PTT up
+
+I (175668) muse_input: talk key: press
+
+I (175670) muse_input: PTT down
+
+I (175747) muse_voice: end levels: -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100
+
+I (175755) muse_voice: recorded 1.62s: rms -100.0 dBFS, peak -90.3 dBFS, floor -100.0 dBFS, loud1s -100.0 dBFS, 0 clipped, gain 30 dB
+
+I (175972) muse_voice: reply interrupted
+
+E (175975) muse_voice: no memory to keep a note
+
+I (176079) muse_chat_session: turn cancelled
+
+I (176102) muse_chat_session: stream 5: POST /chat/stream
+
+I (176268) muse_input: talk key: release
+
+I (176269) muse_input: PTT up
+
+I (176401) muse_voice: end levels: -100 -100 -100 -100 -100 -100 -100 -100 -100 -100
+
+I (176405) muse_voice: recorded 0.20s: rms -100.0 dBFS, peak -90.3 dBFS, floor -100.0 dBFS, loud1s -100.0 dBFS, 0 clipped, gain 30 dB
+
+I (176411) orbe_hfp: call input=local
+
+I (176612) muse_chat_session: turn cancelled
+
+I (176650) muse_chat_session: stream 6: POST /voice/realtime?<masqué>
+
+I (176653) muse_call: calling: <masqué>
+
+I (176681) spykorbe: world phase=10 next=10 evidence=0 used=0 ram=31183 dma=21504 ext=206872 block=131072 cost=90435
+
+I (177000) muse_call: realtime: HTTP 200 after 376 ms
+
+I (178070) muse_call: call <masqué> live after 1446 ms
+
+I (178184) spykorbe: world phase=9 next=9 evidence=0 used=0 ram=31183 dma=21504 ext=207996 block=131072 cost=4133
+
+I (182861) link.heartbeat: hb t=181s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=185K tun rx+0/0B tx+0/0B drop+0
+
+I (184626) spykorbe: next_us=3928 next_ram=31183 next_psram=186028
+
+I (184904) spykorbe: channel=0 mse_e12=36666429440 hold_e12=37306531840
+
+I (184909) spykorbe: channel=1 mse_e12=955 hold_e12=626
+
+I (185080) spykorbe: channel=2 mse_e12=1855899 hold_e12=1733709
+
+I (186368) muse_input: talk key: press
+
+I (186370) muse_input: PTT down
+
+I (186591) spykorbe: world phase=10 next=9 evidence=15 used=0 ram=31183 dma=21504 ext=189536 block=131072 cost=167136
+
+I (186855) muse_chat_session: stream 7: POST /voice/end-call
+
+I (186857) muse_call: end-call <masqué> (CALL ENDED)
+
+I (188114) muse_input: talk key: release
+
+I (188116) muse_input: PTT up
+
+I (188302) spykorbe: world phase=10 next=10 evidence=23 used=0 ram=31183 dma=21504 ext=190080 block=131072 cost=12647
+
+I (188307) spykorbe: world scored=128 hits=86 hold=96 gaps=2 deferred=0
+
+I (188320) spykorbe: world metric=0 mae=14 hold=14
+
+I (188321) spykorbe: world metric=1 mae=0 hold=0
+
+I (188322) spykorbe: world metric=2 mae=3654 hold=3710
+
+I (188400) spykorbe: world metric=3 mae=0 hold=0
+
+I (188409) spykorbe: world metric=4 mae=30978 hold=33800
+
+I (192115) link.heartbeat: hb t=190s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=182K tun rx+0/0B tx+0/0B drop+0
+
+I (194420) muse_call: response done: completed
+
+I (195665) muse_call: response done: cancelled
+
+I (195674) muse_call: realtime stream ended (HTTP 200)
+
+I (195696) muse_call: end-call confirmed
+
+I (195720) muse_call: call <masqué> ended: CALL ENDED after 19.1s; 73 audio frames played, 0 dropped, 0 bad audio, 0 bad lines, 0 long lines skipped
+
+I (195787) wifi:Set ps type: 1, coexist: 0
+
+
+
+I (195881) spykorbe: world phase=1 next=1 evidence=1123 used=4 ram=31183 dma=21504 ext=207432 block=131072 cost=14857
+
+I (197939) link.heartbeat: hb t=196s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (200032) spykorbe: next_us=16332 next_ram=31180 next_psram=208233
+
+I (200034) spykorbe: channel=0 mse_e12=30043133952 hold_e12=31217397760
+
+I (200047) spykorbe: channel=1 mse_e12=498 hold_e12=130
+
+I (200048) spykorbe: channel=2 mse_e12=2040177 hold_e12=1866434
+
+I (202947) link.heartbeat: hb t=201s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (203178) spykorbe: world phase=1 next=1 evidence=1175 used=0 ram=31183 dma=21504 ext=208200 block=131072 cost=16267
+
+I (203180) spykorbe: world scored=128 hits=113 hold=118 gaps=0 deferred=0
+
+I (203192) spykorbe: world metric=0 mae=3 hold=3
+
+I (203193) spykorbe: world metric=1 mae=0 hold=0
+
+I (203194) spykorbe: world metric=2 mae=2054 hold=1964
+
+I (203206) spykorbe: world metric=3 mae=0 hold=0
+
+I (203207) spykorbe: world metric=4 mae=5581 hold=5789
+
+I (207953) link.heartbeat: hb t=206s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (212380) spykorbe: ram=31183 min=20428 block=21504 psram=208200 stack=1784
+
+I (212382) spykorbe: n=100 peak_us=313092 pulse=0
+
+I (212962) link.heartbeat: hb t=211s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (215544) spykorbe: next_us=14557 next_ram=31185 next_psram=208073
+
+I (215546) spykorbe: channel=0 mse_e12=3209336064 hold_e12=4108147712
+
+I (215559) spykorbe: channel=1 mse_e12=1008 hold_e12=874
+
+I (215559) spykorbe: channel=2 mse_e12=15806 hold_e12=12728
+
+I (217976) link.heartbeat: hb t=216s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (218714) spykorbe: world phase=1 next=1 evidence=1303 used=0 ram=31183 dma=21504 ext=208200 block=131072 cost=8878
+
+I (218716) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (218728) spykorbe: world metric=0 mae=9 hold=9
+
+I (218729) spykorbe: world metric=1 mae=0 hold=0
+
+I (218729) spykorbe: world metric=2 mae=116 hold=116
+
+I (218741) spykorbe: world metric=3 mae=0 hold=0
+
+I (218742) spykorbe: world metric=4 mae=3611 hold=3611
+
+I (222986) link.heartbeat: hb t=221s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (227927) spykorbe: ram=31183 min=20428 block=21504 psram=208200 stack=1784
+
+I (227930) spykorbe: n=100 peak_us=22224 pulse=0
+
+I (227994) link.heartbeat: hb t=226s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (231061) spykorbe: next_us=8147 next_ram=31182 next_psram=208279
+
+I (231063) spykorbe: channel=0 mse_e12=2116832000 hold_e12=2913015296
+
+I (231064) spykorbe: channel=1 mse_e12=20 hold_e12=0
+
+I (231076) spykorbe: channel=2 mse_e12=1774 hold_e12=34
+
+I (233001) link.heartbeat: hb t=231s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+
+I (234211) spykorbe: world phase=1 next=1 evidence=1431 used=16 ram=31183 dma=21504 ext=208200 block=131072 cost=7124
+
+I (234213) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (234225) spykorbe: world metric=0 mae=0 hold=0
+
+I (234226) spykorbe: world metric=1 mae=0 hold=0
+
+I (234226) spykorbe: world metric=2 mae=14 hold=14
+
+I (234238) spykorbe: world metric=3 mae=0 hold=0
+
+I (234239) spykorbe: world metric=4 mae=3594 hold=3711
+
+I (238008) link.heartbeat: hb t=236s setup=done wifi=up ws=up raw=up ble=off int=36K/21K min=26K dma=30K/21K psram=203K tun rx+0/0B tx+0/0B drop+0
+

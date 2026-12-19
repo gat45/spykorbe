@@ -1,0 +1,80 @@
+{
+  "seed": 0,
+  "steps": 400,
+  "train_s": 7.024370705000365,
+  "corpus_sha256": "743722d08f1ccad03282cb9b0f9fef3809437a4b45b19bff18ad8b9d86fc2a71",
+  "base_sha256": "aeec60476ba188eaff43808edc6ad0432a4f0bebac90f3911b745c7d93d2ff9f",
+  "params": 327064,
+  "adapter_params": 1800,
+  "packed_bytes": 199456,
+  "cortex_bytes": 7296,
+  "sensor_scores": {
+    "base": {
+      "top1": 0.0,
+      "forced_choice": 0.25,
+      "answer_bpt": 9.850478310818227,
+      "n": 160
+    },
+    "train": {
+      "top1": 1.0,
+      "forced_choice": 1.0,
+      "answer_bpt": 0.63608277871731,
+      "n": 320
+    },
+    "real": {
+      "top1": 1.0,
+      "forced_choice": 1.0,
+      "answer_bpt": 0.6631500532450396,
+      "n": 160
+    },
+    "missing": {
+      "top1": 0.0,
+      "forced_choice": 0.25,
+      "answer_bpt": 9.850478310818227,
+      "n": 160
+    },
+    "shuffled": {
+      "top1": 0.0,
+      "forced_choice": 0.0,
+      "answer_bpt": 7.18190606905244,
+      "n": 160
+    },
+    "rates_only": {
+      "top1": 0.01875,
+      "forced_choice": 0.425,
+      "answer_bpt": 5.779064223882614,
+      "n": 160
+    },
+    "pred_only": {
+      "top1": 1.0,
+      "forced_choice": 1.0,
+      "answer_bpt": 0.8351750118399605,
+      "n": 160
+    },
+    "metadata_only": {
+      "top1": 0.03125,
+      "forced_choice": 0.25625,
+      "answer_bpt": 6.139998709803563,
+      "n": 160
+    }
+  },
+  "language_base": {
+    "bpt": 6.490889471054145,
+    "bpb": 2.3169586677757277,
+    "top1": 0.1566948944526264,
+    "tokens": 65184,
+    "bytes": 182611,
+    "eval_tokens_s": 40854.90132032346
+  },
+  "language_v1": {
+    "bpt": 6.490889471054145,
+    "bpb": 2.3169586677757277,
+    "top1": 0.1566948944526264,
+    "tokens": 65184,
+    "bytes": 182611,
+    "eval_tokens_s": 40658.33258049725
+  },
+  "missing_state_logit_max_error": 0.0,
+  "prediction_argmax_oracle": 1.0,
+  "traces": "synthetic normalized input to actual C cortex; independent seeds, held-out prompts"
+}

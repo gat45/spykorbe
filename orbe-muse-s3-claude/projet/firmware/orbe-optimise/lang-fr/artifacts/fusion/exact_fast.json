@@ -1,0 +1,27 @@
+{
+  "model_sha256": "027c7362c6b48bb01872fe7fecb55c703d6e8ccffa5f7080cca7fb84c4d26b09",
+  "host_only": true,
+  "head_w4a8": false,
+  "tokens_parity": 1088,
+  "top1_matches": 1088,
+  "route_matches": 1088,
+  "bitwise_logits_tokens": 1088,
+  "max_abs_error": 0.0,
+  "timings": {
+    "ref": {
+      "tokens": 1024,
+      "context_bytes": 41908,
+      "median_us": 481.0735,
+      "p95_us": 1087.4433,
+      "mean_tokens_s": 1738.610581950756
+    },
+    "fast": {
+      "tokens": 1024,
+      "context_bytes": 41908,
+      "median_us": 309.797,
+      "p95_us": 714.4591499999992,
+      "mean_tokens_s": 2693.5682304401494
+    }
+  },
+  "median_speedup": 1.5528668773422596
+}

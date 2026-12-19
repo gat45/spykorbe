@@ -1,0 +1,30 @@
+[
+  {
+    "bits": 8,
+    "params": 380560,
+    "packed_bytes": 412288,
+    "context_bytes": 78564,
+    "logits_bytes": 4096,
+    "tokens": 160,
+    "top1_matches": 160,
+    "route_matches": 160,
+    "max_abs_error": 4.76837158203125e-06,
+    "host_median_us": 334.7135,
+    "host_p95_us": 750.9640999999997,
+    "host_tokens_s": 2487.8698850269807
+  },
+  {
+    "bits": 4,
+    "params": 380560,
+    "packed_bytes": 223360,
+    "context_bytes": 78564,
+    "logits_bytes": 4096,
+    "tokens": 160,
+    "top1_matches": 160,
+    "route_matches": 160,
+    "max_abs_error": 4.291534423828125e-06,
+    "host_median_us": 518.699,
+    "host_p95_us": 785.35615,
+    "host_tokens_s": 1786.6544328482137
+  }
+]

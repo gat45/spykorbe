@@ -1,0 +1,258 @@
+I (14655) hwj: 13790 47 22 18 40 1957 1 -73 1 0 0 1 1697 0 1 53 -1
+I (15915) link.main: boot: USB; raw 0x15/0x15
+I (16126) link.heartbeat: hb t=15s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (16803) hwj: 15938 47 22 18 40 1957 1 -73 1 1 0 2 1711 0 1 54 -1
+I (17849) spykorbe: governor level 0 (normal, 100 cells): block=22K next_block=22K next_ram=47K lag=2ms temp=54C surprise=0.98
+I (18724) hwj: 17859 47 22 18 40 1957 1 -73 1 1 0 2 1724 0 1 54 -1
+I (20487) hwj: 19622 47 22 18 40 1957 1 -75 1 0 0 1 1695 0 1 55 -1
+I (21135) link.heartbeat: hb t=20s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1955K tun rx+0/0B tx+0/0B drop+0
+I (21902) spykorbe: draw: 74 frames/10s scene avg=14305us max=14980us scale=82672us/s smooth
+I (22242) hwj: 21378 47 22 18 40 1957 1 -73 1 0 0 2 1722 0 1 55 -1
+I (23997) hwj: 23132 47 22 18 40 1957 1 -75 1 0 0 1 1691 0 1 55 -1
+I (25222) spykorbe: world skill -0.03 +0.00 +0.00 +0.00 +0.00 +0.20 -0.03 -0.03 +0.00 +0.00 +0.00 surprise=0.08
+I (25745) hwj: 24880 47 22 18 40 1957 1 -78 1 1 0 2 1721 0 1 55 -1
+I (25746) spykorbe: next_us=1720 next_ram=48931 next_psram=2004656
+I (25747) spykorbe: channel=0 mse_e12=8579180544 hold_e12=8579180544
+I (25753) spykorbe: channel=1 mse_e12=84055184 hold_e12=42416460
+I (25758) spykorbe: channel=2 mse_e12=427877760 hold_e12=427877760
+I (26178) link.heartbeat: hb t=25s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1954K tun rx+0/0B tx+0/0B drop+0
+I (27507) hwj: 26643 47 22 18 40 1957 1 -76 1 1 1 4 4379 0 1 56 -1
+I (29277) hwj: 28413 47 22 18 40 1957 1 -76 1 1 0 5 4686 0 1 56 -1
+I (31044) hwj: 30179 47 22 18 40 1957 1 -74 1 0 0 4 4369 0 1 56 -1
+I (31191) link.heartbeat: hb t=30s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1955K tun rx+0/0B tx+0/0B drop+0
+I (31941) spykorbe: draw: 114 frames/10s scene avg=14414us max=15358us scale=205636us/s smooth
+I (32818) hwj: 31954 47 22 18 40 1957 1 -74 1 0 0 5 4700 0 1 56 -1
+I (33875) spykorbe: ram=48931 min=19059 block=22528 psram=2004656 stack=148
+I (33876) spykorbe: n=100 peak_us=5444 pulse=0
+I (34577) hwj: 33713 47 22 18 40 1957 1 -74 1 0 0 2 1720 0 1 56 -1
+I (36225) link.heartbeat: hb t=35s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1955K tun rx+0/0B tx+0/0B drop+0
+I (36337) hwj: 35472 47 22 18 40 1957 1 -72 1 0 0 2 1726 0 1 56 -1
+I (38085) hwj: 37220 47 22 18 40 1957 1 -73 1 0 0 2 1721 0 1 57 -1
+I (39849) hwj: 38984 47 22 18 40 1957 1 -75 1 0 0 2 2015 0 1 57 -1
+I (41250) link.heartbeat: hb t=40s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (41607) hwj: 40743 47 22 18 40 1957 1 -73 1 1 0 2 2021 0 1 57 -1
+I (41971) spykorbe: draw: 114 frames/10s scene avg=14292us max=15258us scale=205206us/s smooth
+I (43360) hwj: 42496 47 22 18 40 1957 1 -73 1 0 0 2 1695 0 1 57 -1
+I (45151) hwj: 44264 47 22 18 40 1957 1 -73 1 0 0 15 15008 0 1 57 -1
+I (46253) link.heartbeat: hb t=45s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (46874) hwj: 46009 47 22 18 40 1957 1 -74 1 0 0 1 1691 0 1 57 -1
+I (47752) spykorbe: world skill -0.00 +0.00 +0.00 +0.00 +0.00 +0.28 -0.01 -0.00 +0.00 +0.00 +0.00 surprise=3.62
+I (48286) spykorbe: next_us=1693 next_ram=48931 next_psram=2004656
+I (48287) spykorbe: channel=0 mse_e12=293473504 hold_e12=293473504
+I (48287) spykorbe: channel=1 mse_e12=0 hold_e12=0
+I (48292) spykorbe: channel=2 mse_e12=1897 hold_e12=1897
+I (48640) hwj: 47775 47 22 18 40 1957 1 -75 1 2 1 1 1693 0 1 57 -1
+I (50405) hwj: 49540 47 22 18 40 1957 1 -74 1 2 0 4 4690 0 1 57 -1
+I (51257) link.heartbeat: hb t=50s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1955K tun rx+0/0B tx+0/0B drop+0
+I (52005) spykorbe: draw: 114 frames/10s scene avg=14374us max=15184us scale=204111us/s smooth
+I (52174) hwj: 51309 47 22 18 40 1957 1 -74 1 0 0 5 4893 0 1 58 -1
+I (53937) hwj: 53072 47 22 18 40 1957 1 -74 1 1 0 5 4679 0 1 58 -1
+I (55699) hwj: 54835 47 22 18 40 1957 1 -76 1 1 0 4 4389 0 1 58 -1
+I (56286) link.heartbeat: hb t=55s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1954K tun rx+0/0B tx+0/0B drop+0
+I (56404) spykorbe: ram=48931 min=19059 block=22528 psram=2004656 stack=148
+I (56405) spykorbe: n=100 peak_us=15008 pulse=0
+I (57458) hwj: 56594 47 22 18 40 1957 1 -75 1 0 0 2 1718 0 1 58 -1
+I (58715) muse_ui: touch: a swipe (53 px), the control under its start gets no tap or hold
+I (59260) hwj: 58395 47 22 18 40 1957 1 -82 1 0 0 2 1683 0 1 58 -1
+I (60478) muse_ui: touch: a swipe (55 px), the control under its start gets no tap or hold
+I (61105) hwj: 60240 47 22 18 40 1957 1 -69 1 0 0 1 1704 0 1 58 -1
+I (61124) muse_input: talk key: press
+I (61125) muse_input: PTT down
+I (61292) link.heartbeat: hb t=60s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1955K tun rx+0/0B tx+0/0B drop+0
+I (61409) muse_input: talk key: release
+I (61409) muse_input: PTT up
+I (61544) muse_voice: end levels: -49 -45 -52 -55 -54 -52 -51 -50 -50 -48 -43 -43 -13 -37 -41 -41 -43 -46 -54 -48
+I (61546) muse_voice: recorded 0.40s: rms -25.7 dBFS, peak 0.0 dBFS, floor -54.7 dBFS, loud1s -25.7 dBFS, 4 clipped, gain 30 dB
+I (61573) muse_chat_session: stream 2: POST /chat/stream
+I (61687) muse_chat_session: voice note: 0.40s, 17312 byte request
+I (62025) spykorbe: draw: 111 frames/10s scene avg=14468us max=28674us scale=201778us/s smooth
+I (62477) muse_chat_session: chat/stream ack: user message b5724ef2-bb28-4513-b162-21552405d4af
+### sent orb.n
+I (63679) hwj: 62814 47 22 18 40 1485 1 -68 3 1 0 3 2288 0 1 58 -1
+I (66125) hwj: 65261 47 22 18 40 1485 1 -66 3 0 0 2 2053 0 1 58 -1
+### sent orb.n=1000
+I (68621) hwj: 67756 47 22 18 40 1485 1 -79 3 1 0 2 1681 0 1 58 -1
+I (69109) muse_chat_session: message assistant-msg-01a28d6d-f4f2-7d1d-aa58-996eb9841655 done (122 chars)
+I (69115) muse_chat_session: showing message assistant-msg-01a28d6d-f4f2-7d1d-aa58-996eb9841655 (122 chars)
+I (69118) muse_voice: reply audio after 7.50s
+I (69122) muse_voice: reply progress: message 0, 0% (PCM cursor 0.02s)
+I (69820) muse_voice: reply progress: message 0, 10% (PCM cursor 0.78s)
+I (70585) muse_voice: reply progress: message 0, 20% (PCM cursor 1.54s)
+I (71306) link.heartbeat: hb t=70s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1480K tun rx+0/0B tx+0/0B drop+0
+I (71350) muse_voice: reply progress: message 0, 30% (PCM cursor 2.30s)
+I (72100) muse_voice: reply progress: message 0, 40% (PCM cursor 3.06s)
+I (72865) muse_voice: reply progress: message 0, 50% (PCM cursor 3.82s)
+I (73630) muse_voice: reply progress: message 0, 60% (PCM cursor 4.58s)
+I (74380) muse_voice: reply progress: message 0, 70% (PCM cursor 5.34s)
+I (75065) spykorbe: draw: 121 frames/10s scene avg=15863us max=28655us scale=194020us/s smooth
+I (75145) muse_voice: reply progress: message 0, 80% (PCM cursor 6.10s)
+I (75281) hwj: 74416 47 22 18 40 1485 1 -69 4 0 0 1 1845 0 1 57 -1
+I (75925) muse_voice: reply progress: message 0, 90% (PCM cursor 6.88s)
+I (76309) link.heartbeat: hb t=75s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1485K tun rx+0/0B tx+0/0B drop+0
+I (76600) muse_voice: reply progress: message 0, 99% (PCM cursor 7.56s)
+I (76662) muse_chat_session: turn done: 1 message(s) in 15.3s
+I (76663) muse_chat_session: timing (ms after release): sent +7 ack +796 text +5387 done +7427
+I (77448) hwj: 76583 47 22 18 40 1485 1 -66 4 0 0 2 1667 0 1 57 -1
+I (77463) muse_ui: touch: a swipe (166 px), the control under its start gets no tap or hold
+I (78125) spykorbe: world skill -0.00 +0.00 +0.00 +0.00 +0.00 -0.42 -0.05 -0.00 +0.00 +0.00 +0.00 surprise=0.87
+I (78673) muse_voice: reply progress: complete
+I (78673) muse_voice: muse reply: 9.62s of audio, 17.06s total
+I (79244) hwj: 78380 47 22 18 40 1957 1 -82 1 0 0 2 2213 0 1 58 -1
+I (79610) spykorbe: next_us=1678 next_ram=48799 next_psram=2004140
+I (79611) spykorbe: channel=0 mse_e12=1025574272 hold_e12=1025574272
+I (79612) spykorbe: channel=1 mse_e12=495 hold_e12=495
+I (79617) spykorbe: channel=2 mse_e12=52488464 hold_e12=52488464
+I (81082) hwj: 80217 47 22 18 40 1957 1 -67 1 0 0 2 2027 0 1 58 -1
+I (81322) link.heartbeat: hb t=80s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1954K tun rx+0/0B tx+0/0B drop+0
+I (82839) hwj: 81974 47 22 18 40 1957 1 -67 1 0 0 1 1701 0 1 58 -1
+I (84601) hwj: 83736 47 22 18 40 1957 1 -70 1 1 0 2 2031 0 1 58 -1
+I (85139) spykorbe: draw: 128 frames/10s scene avg=16551us max=20834us scale=215277us/s smooth
+I (86357) link.heartbeat: hb t=85s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (86362) hwj: 85498 47 22 18 40 1957 1 -70 1 1 0 2 2031 0 1 58 -1
+I (88124) hwj: 87259 47 22 18 40 1957 1 -70 1 1 1 2 2201 0 1 58 -1
+I (89889) hwj: 89024 47 22 18 40 1957 1 -70 1 3 0 2 2194 0 1 58 -1
+I (91367) link.heartbeat: hb t=90s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1954K tun rx+0/0B tx+0/0B drop+0
+I (91656) hwj: 90792 47 22 18 40 1957 1 -71 1 1 0 4 4373 0 1 58 -1
+I (93426) hwj: 92561 47 22 18 40 1957 1 -71 1 0 0 5 4407 0 1 58 -1
+I (95188) spykorbe: draw: 113 frames/10s scene avg=15292us max=20890us scale=203828us/s smooth
+I (95269) hwj: 94404 47 22 18 40 1957 1 -80 1 0 0 5 5198 0 1 58 -1
+I (96395) link.heartbeat: hb t=95s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1954K tun rx+0/0B tx+0/0B drop+0
+I (97037) hwj: 96172 47 22 18 40 1957 1 -78 1 0 0 5 4248 0 1 59 -1
+I (97053) muse_ui: touch: double tap, talk key tap (starts a conversation)
+I (97056) muse_input: talk key: press
+I (97057) muse_input: PTT down
+I (97237) muse_input: talk key: release
+I (97238) muse_input: PTT up
+I (97242) muse_voice: tap: under 250 ms, nothing sent
+I (97421) muse_chat_session: stream 3: POST /voice/realtime?call_id=71fbd89c-b270-4469-9f2a-1e98759a85cb
+I (97422) muse_call: calling: 71fbd89c-b270-4469-9f2a-1e98759a85cb
+I (97762) muse_call: realtime: HTTP 200 after 346 ms
+I (98419) spykorbe: ram=48799 min=19059 block=22528 psram=2004160 stack=148
+I (98420) spykorbe: n=100 peak_us=27217 pulse=0
+I (98603) muse_call: call 71fbd89c-b270-4469-9f2a-1e98759a85cb live after 1187 ms
+I (99211) spykorbe: governor level 1 (lean, 100 cells): block=22K next_block=22K next_ram=47K lag=270ms temp=59C surprise=69.06
+I (99451) hwj: 98586 47 22 18 40 1953 1 -70 2 10 8 5 2231 0 1 59 -1
+I (101433) link.heartbeat: hb t=100s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1955K tun rx+0/0B tx+0/0B drop+0
+I (101525) hwj: 100660 47 22 18 40 1951 1 -69 2 21 15 18 17813 0 1 60 -1
+I (101886) spykorbe: world skill +0.07 +0.00 +0.00 +0.00 +0.00 -0.08 -0.06 -0.00 +0.00 +0.00 +0.00 surprise=18.93
+I (103608) hwj: 102744 47 22 18 40 1951 1 -66 2 20 15 3 2505 0 1 59 -1
+I (103610) spykorbe: next_us=2505 next_ram=48799 next_psram=1998768
+I (103610) spykorbe: channel=0 mse_e12=62134448128 hold_e12=62134448128
+I (103617) spykorbe: channel=1 mse_e12=0 hold_e12=0
+I (103730) spykorbe: channel=2 mse_e12=62004 hold_e12=62004
+I (105282) spykorbe: draw: 75 frames/10s scene avg=17662us max=22806us scale=84470us/s plain
+I (105684) hwj: 104819 47 22 18 40 1954 1 -64 2 8 8 2 2130 0 1 60 -1
+I (106473) link.heartbeat: hb t=105s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1951K tun rx+0/0B tx+0/0B drop+0
+I (108032) hwj: 107167 47 22 18 40 1951 1 -64 2 24 20 148 29397 0 1 60 -1
+### sent orb.n
+I (109958) hwj: 109093 47 22 18 40 1954 1 -65 2 21 14 2 1829 0 1 60 -1
+I (111494) link.heartbeat: hb t=110s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1951K tun rx+0/0B tx+0/0B drop+0
+I (112114) hwj: 111250 47 22 18 40 1955 1 -66 2 21 15 5 1960 0 1 60 -1
+### sent orb.n=4000
+I (114196) hwj: 113331 47 22 18 40 1951 1 -81 2 23 14 5 1647 0 1 61 -1
+I (115457) spykorbe: draw: 48 frames/10s scene avg=18090us max=21319us scale=0us/s plain
+I (116342) hwj: 115478 47 22 18 40 1949 1 -84 2 27 19 66 62932 0 1 62 -1
+I (116644) link.heartbeat: hb t=115s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1951K tun rx+0/0B tx+0/0B drop+0
+I (118480) hwj: 117615 47 22 18 40 1957 1 -80 4 19 9 19 18494 0 1 61 -1
+I (120649) hwj: 119784 47 22 18 40 1957 1 -84 4 17 8 2 1899 0 1 60 -1
+I (121682) link.heartbeat: hb t=120s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (122523) muse_call: response done: completed
+I (122852) hwj: 121987 47 22 18 40 1954 1 -81 2 17 11 22 2243 0 1 60 -1
+I (125012) hwj: 124147 47 22 18 40 1954 1 -76 2 21 15 19 2573 0 1 61 -1
+I (125646) spykorbe: draw: 47 frames/10s scene avg=20460us max=24243us scale=0us/s plain
+I (125851) spykorbe: ram=48799 min=19059 block=22528 psram=2000112 stack=148
+I (125853) spykorbe: n=100 peak_us=161018 pulse=0
+I (126685) link.heartbeat: hb t=125s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (127116) hwj: 126251 47 22 18 40 1957 1 -71 4 18 9 7 1926 0 1 61 -1
+I (129104) spykorbe: world skill +0.33 +0.00 +0.00 +0.00 +0.00 +0.48 +0.44 +0.32 +0.00 +0.00 +0.00 surprise=0.36
+I (129778) hwj: 128913 47 22 18 40 1956 1 -72 4 68 50 122 2031 0 1 61 -1
+I (131650) spykorbe: next_us=6038 next_ram=48799 next_psram=2004180
+I (131651) spykorbe: channel=0 mse_e12=133802860544 hold_e12=157965041664
+I (131652) spykorbe: channel=1 mse_e12=22508 hold_e12=15134
+I (131658) spykorbe: channel=2 mse_e12=167399 hold_e12=167399
+I (131739) link.heartbeat: hb t=130s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (131888) hwj: 131023 47 22 18 40 1957 1 -74 4 18 10 2 1872 0 1 60 -1
+I (133535) muse_call: response done: completed
+I (134191) hwj: 133327 47 22 18 40 1951 1 -74 2 27 19 2 1909 0 1 61 -1
+I (135753) spykorbe: draw: 45 frames/10s scene avg=21042us max=24969us scale=0us/s plain
+I (136518) hwj: 135653 47 22 18 40 1951 1 -71 2 19 11 136 75164 0 1 62 -1
+I (136765) link.heartbeat: hb t=135s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1954K tun rx+0/0B tx+0/0B drop+0
+I (138614) hwj: 137749 47 22 18 40 1951 1 -72 2 36 25 161 55571 0 1 62 -1
+I (140675) hwj: 139810 47 22 18 40 1953 1 -73 2 21 14 140 30080 0 1 62 -1
+I (141882) link.heartbeat: hb t=141s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1950K tun rx+0/0B tx+0/0B drop+0
+I (142753) hwj: 141889 47 22 18 40 1954 1 -71 2 38 24 151 150859 0 1 62 -1
+I (144801) hwj: 143936 47 22 18 40 1948 1 -73 2 33 18 110 1678 0 1 62 -1
+I (145956) spykorbe: draw: 49 frames/10s scene avg=17873us max=21047us scale=0us/s plain
+I (146885) hwj: 145957 47 22 18 40 1951 1 -71 2 25 17 58 44474 0 1 62 -1
+I (146915) link.heartbeat: hb t=146s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1953K tun rx+0/0B tx+0/0B drop+0
+I (148841) hwj: 147977 47 22 18 40 1955 1 -71 2 26 15 20 2544 0 1 62 -1
+I (150902) hwj: 150037 47 22 18 40 1953 1 -71 2 22 15 11 1747 0 1 62 -1
+I (151919) link.heartbeat: hb t=151s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1953K tun rx+0/0B tx+0/0B drop+0
+I (152967) hwj: 152102 47 22 18 40 1954 1 -74 2 19 10 2 1895 0 1 62 -1
+### sent orb.n
+I (155055) hwj: 154191 47 22 18 40 1951 1 -69 2 5 5 2 1882 0 1 62 -1
+I (156009) spykorbe: draw: 48 frames/10s scene avg=18797us max=27049us scale=0us/s plain
+I (156845) spykorbe: world skill +0.48 +0.00 +0.00 +0.01 +0.00 +0.74 +0.73 +0.53 +0.00 +0.00 +0.00 surprise=1.07
+I (156927) spykorbe: ram=48799 min=19059 block=22528 psram=2000584 stack=148
+I (156928) spykorbe: n=100 peak_us=227706 pulse=0
+I (157117) link.heartbeat: hb t=156s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1954K tun rx+0/0B tx+0/0B drop+0
+I (157397) hwj: 156533 47 22 18 40 1955 1 -72 2 8 4 11 1921 0 1 62 -1
+I (158841) spykorbe: next_us=9392 next_ram=48799 next_psram=2001500
+I (158842) spykorbe: channel=0 mse_e12=201784918016 hold_e12=306654576640
+I (158843) spykorbe: channel=1 mse_e12=0 hold_e12=0
+I (158890) spykorbe: channel=2 mse_e12=146980 hold_e12=145641
+I (159601) hwj: 158736 47 22 18 40 1953 1 -78 2 35 21 141 34526 0 1 63 -1
+I (161681) hwj: 160817 47 22 18 40 1948 1 -75 2 36 24 108 102360 0 1 63 -1
+I (162162) link.heartbeat: hb t=161s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1955K tun rx+0/0B tx+0/0B drop+0
+I (163802) hwj: 162937 47 22 18 40 1957 1 -80 4 15 7 8 2116 0 1 62 -1
+I (165855) muse_ui: touch: a swipe (23 px), the control under its start gets no tap or hold
+I (166042) hwj: 165178 47 22 18 40 1957 1 -82 4 15 8 8 1849 0 1 62 -1
+I (166055) spykorbe: draw: 46 frames/10s scene avg=20541us max=24989us scale=0us/s plain
+I (167197) link.heartbeat: hb t=166s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (168316) hwj: 167451 47 22 18 40 1957 1 -75 4 18 9 20 19817 0 1 62 -1
+I (170498) hwj: 169631 47 22 18 40 1957 1 -75 4 15 8 2 1913 0 1 62 -1
+I (171323) muse_call: response done: completed
+I (172322) link.heartbeat: hb t=171s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1951K tun rx+0/0B tx+0/0B drop+0
+I (173005) hwj: 172075 47 22 18 40 1950 1 -74 4 13 8 5 2516 0 1 62 -1
+I (175206) hwj: 174342 47 22 18 40 1948 1 -74 2 21 12 113 62811 0 1 62 -1
+I (176189) spykorbe: draw: 45 frames/10s scene avg=21225us max=25133us scale=0us/s plain
+I (177207) hwj: 176343 47 22 18 40 1955 1 -81 2 20 11 2 1867 0 1 62 -1
+I (177453) link.heartbeat: hb t=176s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1957K tun rx+0/0B tx+0/0B drop+0
+I (179371) hwj: 178506 47 22 18 40 1957 1 -80 4 17 10 1 1660 0 1 62 -1
+I (180971) muse_call: response done: completed
+I (181528) hwj: 180663 47 22 18 40 1953 1 -77 3 19 12 2 1612 0 1 62 -1
+I (182458) link.heartbeat: hb t=181s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1951K tun rx+0/0B tx+0/0B drop+0
+I (183619) hwj: 182755 47 22 18 40 1951 1 -75 3 24 16 3 3278 0 1 62 -1
+I (184770) spykorbe: world skill +0.41 +0.00 +0.00 +0.19 +0.00 +0.64 +0.54 +0.26 +0.00 +0.00 +0.00 surprise=0.45
+I (184771) spykorbe: ram=48799 min=19059 block=22528 psram=1998792 stack=148
+I (184776) spykorbe: n=100 peak_us=322571 pulse=0
+I (185722) hwj: 184858 47 22 18 40 1951 1 -76 3 25 17 2 1846 0 1 62 -1
+I (186351) spykorbe: draw: 48 frames/10s scene avg=21093us max=23485us scale=0us/s plain
+I (186776) spykorbe: next_us=55988 next_ram=48799 next_psram=1999970
+I (186776) spykorbe: channel=0 mse_e12=86942834688 hold_e12=162272264192
+I (186778) spykorbe: channel=1 mse_e12=0 hold_e12=0
+I (186855) spykorbe: channel=2 mse_e12=67722 hold_e12=79766
+I (187496) link.heartbeat: hb t=186s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1951K tun rx+0/0B tx+0/0B drop+0
+I (187915) hwj: 187050 47 22 18 40 1955 1 -80 3 20 13 88 78710 0 1 62 -1
+I (189933) hwj: 189068 47 22 18 40 1951 1 -80 3 20 15 2 1919 0 1 62 -1
+I (191970) hwj: 191105 47 22 18 40 1955 1 -79 3 21 16 9 3312 0 1 62 -1
+I (192529) link.heartbeat: hb t=191s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1951K tun rx+0/0B tx+0/0B drop+0
+I (194060) hwj: 193196 47 22 18 40 1948 1 -78 3 20 17 73 22827 0 1 63 -1
+I (196331) hwj: 195466 47 22 18 40 1951 1 -78 3 20 16 23 17512 0 1 63 -1
+I (196451) muse_ui: touch: a swipe (301 px), the control under its start gets no tap or hold
+I (196533) spykorbe: draw: 48 frames/10s scene avg=21859us max=23226us scale=0us/s plain
+I (197542) link.heartbeat: hb t=196s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=1950K tun rx+0/0B tx+0/0B drop+0
+### sent orb.n=100
+### sent orb.n
+I (203019) spykorbe: governor level 0 (normal, 100 cells): block=22K next_block=22K next_ram=47K lag=0ms temp=63C idle surprise=23.19
+I (203021) link.heartbeat: hb t=202s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=2393K tun rx+0/0B tx+0/0B drop+0
+I (203097) hwj: 202232 47 22 18 40 2391 1 -75 3 42 36 265 73973 0 1 62 -1
+I (203098) spykorbe: governor level 1 (lean, 100 cells): block=22K next_block=22K next_ram=47K lag=267ms temp=62C surprise=21.38
+I (204998) hwj: 204134 47 22 18 40 2395 1 -80 3 28 21 53 1346 0 1 62 -1
+I (206464) muse_ui: touch: a swipe (15 px), the control under its start gets no tap or hold
+I (206645) spykorbe: draw: 23 frames/10s scene avg=21947us max=23852us scale=3294us/s plain
+I (207055) hwj: 206190 47 22 18 40 2397 1 -67 4 15 8 2 1859 0 1 62 -1
+I (208121) link.heartbeat: hb t=207s setup=done wifi=up ws=up raw=up ble=off int=47K/22K min=18K dma=40K/22K psram=2397K tun rx+0/0B tx+0/0B drop+0
+I (209119) hwj: 208254 47 22 18 40 2397 1 -72 4 15 8 10 2036 0 1 61 -1
+I (210713) muse_call: response done: completed
+I (211258) hwj: 210394 47 22 18 40 2392 1 -73 4 23 15 83 16558 0 1 61 -1

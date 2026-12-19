@@ -1,0 +1,1 @@
+idf_component_register(SRCS "main.c" "world_guard.c" "lang_model.c" "transformer_step.c" INCLUDE_DIRS ".")

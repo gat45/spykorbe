@@ -1,0 +1,194 @@
+
+=== port open 20:35:37
+I (314596) link.heartbeat: hb t=313s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (316137) muse_input: talk key: press
+I (316138) muse_input: PTT down
+I (316389) wifi:Set ps type: 0, coexist: 1
+
+I (316390) wifi:Coexist!!! Wi-Fi station would only keep waked when available
+
+I (316392) orbe_hfp: call input=headset
+I (316394) orbe_hfp: SCO request ESP_OK
+W (316404) BT_BTM: BTM Remote does not support 3-EDR eSCO
+I (316407) orbe_hfp: audio=1 Hz=0
+I (316625) muse_chat_session: stream 7: POST /chat/stream
+W (317374) BT_HCI: hci cmd send: unsniff: hdl 0x80
+W (317381) BT_HCI: opcode=0x0804, status= 0c: Cmd Disallowed
+I (317361) orbe_hfp: audio=2 Hz=8000
+I (317385) orbe_hfp: control gain=speaker level=14
+W (317464) BT_HCI: hcif mode change: hdl 0x80, mode 0, intv 0, status 0x0
+I (318851) muse_input: talk key: release
+I (318853) muse_input: PTT up
+I (319002) muse_voice: end levels: -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100
+I (319007) muse_voice: recorded 2.76s: rms -28.9 dBFS, peak -12.3 dBFS, floor -100.0 dBFS, loud1s -24.5 dBFS, 0 clipped, gain 30 dB
+I (321713) muse_chat_session: voice note: 2.76s, 118004 byte request
+I (321767) link.heartbeat: hb t=320s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=192K tun rx+0/0B tx+0/0B drop+0
+I (322598) muse_chat_session: chat/stream ack: user message <m>
+W (324672) BT_HCI: hci cmd send: sniff: hdl 0x80, intv(400 800)
+W (324680) BT_HCI: hcif mode change: hdl 0x80, mode 0, intv 0, status 0x24
+E (324685) BT_APPL: bta_dm_pm_btm_status hci_status=36
+I (325028) muse_chat_session: message <m> done (45 chars)
+I (325059) muse_chat_session: showing message <m> (45 chars)
+I (325065) muse_voice: reply audio after 5.85s
+I (325091) muse_voice: reply progress: message 0, 0% (PCM cursor 0.02s)
+I (325410) muse_voice: reply progress: message 0, 10% (PCM cursor 0.30s)
+I (325735) muse_voice: reply progress: message 0, 20% (PCM cursor 0.58s)
+I (325927) spykorbe: next_us=16240 next_ram=19545 next_psram=197392
+I (325973) spykorbe: channel=0 mse_e12=44682977280 hold_e12=57983303680
+I (325974) spykorbe: channel=1 mse_e12=2869 hold_e12=2622
+I (325975) spykorbe: channel=2 mse_e12=242922 hold_e12=225136
+I (326053) muse_voice: reply progress: message 0, 30% (PCM cursor 0.86s)
+I (326376) muse_voice: reply progress: message 0, 40% (PCM cursor 1.14s)
+I (326701) muse_voice: reply progress: message 0, 50% (PCM cursor 1.42s)
+I (326823) link.heartbeat: hb t=325s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=192K tun rx+0/0B tx+0/0B drop+0
+I (327028) muse_voice: reply progress: message 0, 60% (PCM cursor 1.70s)
+I (327351) muse_voice: reply progress: message 0, 70% (PCM cursor 1.98s)
+I (327680) muse_voice: reply progress: message 0, 80% (PCM cursor 2.26s)
+I (327998) muse_voice: reply progress: message 0, 90% (PCM cursor 2.54s)
+I (328302) muse_voice: reply progress: message 0, 99% (PCM cursor 2.80s)
+I (329454) muse_chat_session: turn done: 1 message(s) in 13.0s
+I (329460) muse_chat_session: timing (ms after release): sent +180 ack +1064 text +3091 done +3494
+I (330599) muse_voice: reply progress: complete
+I (330603) muse_voice: muse reply: 4.81s of audio, 11.39s total
+I (330907) wifi:Set ps type: 1, coexist: 1
+
+I (331854) link.heartbeat: hb t=330s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=192K tun rx+0/0B tx+0/0B drop+0
+I (336883) link.heartbeat: hb t=335s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=192K tun rx+0/0B tx+0/0B drop+0
+I (339015) orbe_hfp: diag speaker calls=1470 pushed=465024 not_in_call=0 no_sco=0 muted=0 in_peak=29205
+W (339017) BT_HCI: hci cmd send: disconnect: hdl 0x180, rsn:0x13
+I (339019) orbe_hfp: controls volume=5 answer=0 hangup=0 assistant=0 dial=0
+W (339022) BT_APPL: BTA_AG_SCO_CLOSING_ST: Ignoring event 3
+I (339033) orbe_hfp: out_nonzero=4272 out_above256=2910 out_peak=6643
+W (339037) BT_HCI: hcif disc complete: hdl 0x180, rsn 0x16 dev_find 1
+I (339047) orbe_hfp: armed=1 slc=1 call=0 Hz=8000 packets=19764 mic=858000 active=347 tx=232512 lost=756840/0 short=4080/959088
+I (339049) orbe_hfp: audio=0 Hz=0
+I (341896) link.heartbeat: hb t=340s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (344850) muse_input: talk key: press
+I (344851) muse_input: PTT down
+I (345101) wifi:Set ps type: 0, coexist: 1
+
+I (345103) wifi:Coexist!!! Wi-Fi station would only keep waked when available
+
+I (345104) orbe_hfp: call input=headset
+W (345124) BT_BTM: BTM Remote does not support 3-EDR eSCO
+I (345129) orbe_hfp: audio=1 Hz=0
+I (345132) orbe_hfp: SCO request ESP_OK
+I (345166) orbe_hfp: audio=2 Hz=8000
+I (345194) orbe_hfp: control gain=speaker level=14
+I (345375) muse_chat_session: stream 8: POST /chat/stream
+W (348210) muse_chat_session: mic backlog full, dropped audio
+W (348226) muse_chat_session: mic backlog full, dropped audio
+W (348252) muse_chat_session: mic backlog full, dropped audio
+W (348277) muse_chat_session: mic backlog full, dropped audio
+W (348287) muse_chat_session: mic backlog full, dropped audio
+W (348309) muse_chat_session: mic backlog full, dropped audio
+W (348329) muse_chat_session: mic backlog full, dropped audio
+W (348350) muse_chat_session: mic backlog full, dropped audio
+W (348549) muse_chat_session: mic backlog full, dropped audio
+W (348571) muse_chat_session: mic backlog full, dropped audio
+W (348586) muse_chat_session: mic backlog full, dropped audio
+W (348609) muse_chat_session: mic backlog full, dropped audio
+W (348633) muse_chat_session: mic backlog full, dropped audio
+W (348645) muse_chat_session: mic backlog full, dropped audio
+W (348672) muse_chat_session: mic backlog full, dropped audio
+W (348698) muse_chat_session: mic backlog full, dropped audio
+W (348704) muse_chat_session: mic backlog full, dropped audio
+W (348731) muse_chat_session: mic backlog full, dropped audio
+W (348750) muse_chat_session: mic backlog full, dropped audio
+W (348947) muse_chat_session: mic backlog full, dropped audio
+W (348969) muse_chat_session: mic backlog full, dropped audio
+W (348998) muse_chat_session: mic backlog full, dropped audio
+W (349006) muse_chat_session: mic backlog full, dropped audio
+W (349029) muse_chat_session: mic backlog full, dropped audio
+W (349053) muse_chat_session: mic backlog full, dropped audio
+W (349065) muse_chat_session: mic backlog full, dropped audio
+W (349088) muse_chat_session: mic backlog full, dropped audio
+W (349110) muse_chat_session: mic backlog full, dropped audio
+W (349125) muse_chat_session: mic backlog full, dropped audio
+W (349149) muse_chat_session: mic backlog full, dropped audio
+W (349176) muse_chat_session: mic backlog full, dropped audio
+W (349188) muse_chat_session: mic backlog full, dropped audio
+W (349208) muse_chat_session: mic backlog full, dropped audio
+W (349411) muse_chat_session: mic backlog full, dropped audio
+W (349425) muse_chat_session: mic backlog full, dropped audio
+W (349448) muse_chat_session: mic backlog full, dropped audio
+W (349473) muse_chat_session: mic backlog full, dropped audio
+W (349488) muse_chat_session: mic backlog full, dropped audio
+W (349515) muse_chat_session: mic backlog full, dropped audio
+W (349537) muse_chat_session: mic backlog full, dropped audio
+W (349547) muse_chat_session: mic backlog full, dropped audio
+W (349567) muse_chat_session: mic backlog full, dropped audio
+W (349592) muse_chat_session: mic backlog full, dropped audio
+W (349606) muse_chat_session: mic backlog full, dropped audio
+W (349630) muse_chat_session: mic backlog full, dropped audio
+I (349679) muse_input: talk key: release
+I (349681) muse_input: PTT up
+I (349809) muse_voice: end levels: -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100 -100
+I (349816) muse_voice: recorded 4.96s: rms -28.8 dBFS, peak -12.3 dBFS, floor -100.0 dBFS, loud1s -22.4 dBFS, 0 clipped, gain 30 dB
+W (352385) BT_HCI: hci cmd send: sniff: hdl 0x80, intv(400 800)
+W (352394) BT_HCI: hcif mode change: hdl 0x80, mode 0, intv 0, status 0x24
+E (352396) BT_APPL: bta_dm_pm_btm_status hci_status=36
+I (354085) muse_chat_session: voice note: 4.10s, 175120 byte request
+I (354127) link.heartbeat: hb t=352s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=192K tun rx+0/0B tx+0/0B drop+0
+I (354444) spykorbe: next_us=18015 next_ram=19547 next_psram=197289
+I (354461) spykorbe: channel=0 mse_e12=41452736512 hold_e12=47048404992
+I (354463) spykorbe: channel=1 mse_e12=965 hold_e12=874
+I (354475) spykorbe: channel=2 mse_e12=161045 hold_e12=143739
+I (355133) muse_chat_session: chat/stream ack: user message <m>
+I (357135) muse_chat_session: message <m> done (49 chars)
+I (357167) muse_chat_session: showing message <m> (49 chars)
+I (357174) muse_voice: reply audio after 7.15s
+I (357201) muse_voice: reply progress: message 0, 0% (PCM cursor 0.02s)
+I (357548) muse_voice: reply progress: message 0, 10% (PCM cursor 0.32s)
+I (357894) muse_voice: reply progress: message 0, 20% (PCM cursor 0.62s)
+I (358240) muse_voice: reply progress: message 0, 30% (PCM cursor 0.92s)
+I (358605) muse_voice: reply progress: message 0, 40% (PCM cursor 1.24s)
+I (358952) muse_voice: reply progress: message 0, 50% (PCM cursor 1.54s)
+I (359162) link.heartbeat: hb t=358s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=192K tun rx+0/0B tx+0/0B drop+0
+I (359298) muse_voice: reply progress: message 0, 60% (PCM cursor 1.84s)
+I (359668) muse_voice: reply progress: message 0, 70% (PCM cursor 2.16s)
+I (360016) muse_voice: reply progress: message 0, 80% (PCM cursor 2.46s)
+I (360360) muse_voice: reply progress: message 0, 90% (PCM cursor 2.76s)
+I (360681) muse_voice: reply progress: message 0, 99% (PCM cursor 3.04s)
+I (361853) muse_chat_session: turn done: 1 message(s) in 16.7s
+I (361855) muse_chat_session: timing (ms after release): sent +178 ack +1204 text +2645 done +3207
+I (362981) muse_voice: reply progress: complete
+I (362986) muse_voice: muse reply: 5.06s of audio, 12.96s total
+I (363290) wifi:Set ps type: 1, coexist: 1
+
+I (364181) link.heartbeat: hb t=363s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=192K tun rx+0/0B tx+0/0B drop+0
+I (369211) link.heartbeat: hb t=368s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=192K tun rx+0/0B tx+0/0B drop+0
+I (371355) orbe_hfp: diag speaker calls=1731 pushed=547528 not_in_call=0 no_sco=0 muted=0 in_peak=29205
+W (371357) BT_HCI: hci cmd send: disconnect: hdl 0x180, rsn:0x13
+I (371358) orbe_hfp: controls volume=6 answer=0 hangup=0 assistant=0 dial=0
+W (371361) BT_APPL: BTA_AG_SCO_CLOSING_ST: Ignoring event 3
+I (371372) orbe_hfp: out_nonzero=4984 out_above256=3395 out_peak=6643
+W (371375) BT_HCI: hcif disc complete: hdl 0x180, rsn 0x16 dev_find 1
+I (371386) orbe_hfp: armed=1 slc=1 call=0 Hz=8000 packets=23252 mic=1062480 active=475 tx=273764 lost=863880/0 short=5040/1128556
+I (371389) orbe_hfp: audio=0 Hz=0
+I (374220) link.heartbeat: hb t=373s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+W (378590) BT_HCI: hci cmd send: sniff: hdl 0x80, intv(400 800)
+W (378600) BT_HCI: hcif mode change: hdl 0x80, mode 2, intv 800, status 0x0
+I (379235) link.heartbeat: hb t=378s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (379619) spykorbe: next_us=7430 next_ram=19548 next_psram=201109
+I (379620) spykorbe: channel=0 mse_e12=53462814720 hold_e12=68486733824
+I (379622) spykorbe: channel=1 mse_e12=2869 hold_e12=2622
+I (379634) spykorbe: channel=2 mse_e12=332867 hold_e12=303382
+I (384253) link.heartbeat: hb t=383s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (389260) link.heartbeat: hb t=388s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (394268) link.heartbeat: hb t=393s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (399276) link.heartbeat: hb t=398s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (403132) spykorbe: next_us=12691 next_ram=19544 next_psram=200970
+I (403133) spykorbe: channel=0 mse_e12=4865399296 hold_e12=16285201408
+I (403134) spykorbe: channel=1 mse_e12=6 hold_e12=0
+I (403146) spykorbe: channel=2 mse_e12=962 hold_e12=10
+I (404284) link.heartbeat: hb t=403s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (409292) link.heartbeat: hb t=408s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (414298) link.heartbeat: hb t=413s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (419306) link.heartbeat: hb t=418s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (424312) link.heartbeat: hb t=423s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (426659) spykorbe: next_us=14700 next_ram=19548 next_psram=201127
+I (426661) spykorbe: channel=0 mse_e12=2398901248 hold_e12=13257618432
+I (426673) spykorbe: channel=1 mse_e12=6 hold_e12=0
+I (426674) spykorbe: channel=2 mse_e12=849 hold_e12=1
+I (429319) link.heartbeat: hb t=428s setup=done wifi=up ws=up raw=up ble=off int=25K/8K min=14K dma=19K/8K psram=196K tun rx+0/0B tx+0/0B drop+0

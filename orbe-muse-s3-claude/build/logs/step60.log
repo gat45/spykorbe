@@ -1,0 +1,18 @@
+I (33610603) link.heartbeat: hb t=33609s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33611462) hwj: 33610596 52 21 17 45 2818 1 -75 -1 1 0 0 0 0 1 51 -1
+I (33615606) link.heartbeat: hb t=33614s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33620610) link.heartbeat: hb t=33619s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33621463) hwj: 33620597 52 21 17 45 2818 1 -71 -1 1 0 0 0 0 1 51 -1
+I (33625613) link.heartbeat: hb t=33624s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33630617) link.heartbeat: hb t=33629s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33631464) hwj: 33630598 52 21 17 45 2818 1 -70 -1 2 0 0 0 0 1 51 -1
+I (33635620) link.heartbeat: hb t=33634s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33640624) link.heartbeat: hb t=33639s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33641465) hwj: 33640599 52 21 17 45 2818 1 -70 -1 2 0 0 0 0 1 51 -1
+I (33645628) link.heartbeat: hb t=33644s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33650631) link.heartbeat: hb t=33649s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33651466) hwj: 33650600 52 21 17 45 2818 1 -71 -1 1 0 0 0 0 1 51 -1
+I (33655635) link.heartbeat: hb t=33654s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33660639) link.heartbeat: hb t=33659s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0
+I (33661467) hwj: 33660601 52 21 17 45 2818 1 -71 -1 1 0 0 0 0 1 51 -1
+I (33665642) link.heartbeat: hb t=33664s setup=done wifi=up ws=up raw=up ble=off int=52K/21K min=17K dma=45K/21K psram=2818K tun rx+0/0B tx+0/0B drop+0

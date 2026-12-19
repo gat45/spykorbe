@@ -1,0 +1,54 @@
+Activating ESP-IDF 6.0
+Setting IDF_PATH to '/home/videl/spykorbe-s3/idf'.
+* Checking python version ... 3.14.4
+* Checking python dependencies ... OK
+* Deactivating the current ESP-IDF environment (if any) ... OK
+* Establishing a new ESP-IDF environment ... OK
+* Identifying shell ... bash
+* Detecting outdated tools in system ... OK - no outdated tools found
+* Shell completion ... Autocompletion code generated
+ESP-IDF v6.0.3
+Workspace /dev/shm/aio.grAyc6 (reused)
+Bootloader binary size 0x66c0 bytes. 0x8940 bytes (57%) free.
+muse-gadget.bin binary size 0x2c1000 bytes. Smallest app partition is 0x3e0000 bytes. 0x11f000 bytes (29%) free.
+Project build complete. To flash, run:
+ok BTDM_CTRL_MODE_BTDM
+ok BT_BLE_ENABLED
+ok BT_CLASSIC_ENABLED
+ok BT_A2DP_ENABLE
+ok BT_HFP_AG_ENABLE
+ok BT_GATTS_ENABLE
+ok BT_BLE_SMP_ENABLE
+ok MUSE_REALTIME_VOICE
+ok HOMEHUB_OTA_ENABLED
+CONFIG_BT_SMP_MAX_BONDS=3
+CONFIG_BTDM_CTRL_BLE_MAX_CONN=1
+CONFIG_BTDM_CTRL_BR_EDR_MAX_SYNC_CONN=1
+Unnamed device, HFP and A2DP reconnect, explicit cancel, retry exhaustion OK
+test_recovery ok
+                             Memory Type Usage Summary                              
+┏━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Memory Type/Section   ┃ Used [bytes] ┃ Used [%] ┃ Remain [bytes] ┃ Total [bytes] ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ Flash Code            │      2097372 │          │                │               │
+│    .text              │      2097372 │          │                │               │
+│ Flash Data            │       587900 │          │                │               │
+│    .rodata            │       587564 │          │                │               │
+│    .appdesc           │          320 │          │                │               │
+│    .tdata             │           16 │          │                │               │
+│ SPI DRAM              │       150988 │          │                │               │
+│    .bss               │       150988 │          │                │               │
+│ IRAM                  │       124239 │    94.79 │           6833 │        131072 │
+│    .text              │       123211 │     94.0 │                │               │
+│    .vectors           │         1028 │     0.78 │                │               │
+│ DRAM                  │        54719 │    43.92 │          69861 │        124580 │
+│    .data              │        28191 │    22.63 │                │               │
+│    .bss               │        26528 │    21.29 │                │               │
+│ RTC SLOW              │         1320 │    16.11 │           6872 │          8192 │
+│    .rtc_noinit        │         1156 │    14.11 │                │               │
+│    .force_slow        │          140 │     1.71 │                │               │
+│    .rtc_slow_reserved │           24 │     0.29 │                │               │
+└───────────────────────┴──────────────┴──────────┴────────────────┴───────────────┘
+Total image size: 2837842 bytes (.bin may be padded larger)
+a23d273515d961dbf76ee9bbb4238825697fb1b9bd22ed91a9600480d082ad4e  Muse-Plus2-M5-toutenun-M6.bin
+Workspace kept: /dev/shm/aio.grAyc6

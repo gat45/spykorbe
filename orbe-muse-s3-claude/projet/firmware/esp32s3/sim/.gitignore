@@ -1,0 +1,4 @@
+build/
+opi/
+sdkconfig
+sdkconfig.old

@@ -1,0 +1,14 @@
+radio: Wi-Fi task on core 1
+[30/2490] Building C object esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_error_capture.c.obj
+[691/2490] Building C object esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/error.c.obj
+[1141/2490] Building C object esp-idf/espressif__libpng/libpng/CMakeFiles/png_static.dir/pngerror.c.obj
+[2451/2490] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/error_report.c.obj
+test_recovery ok
+6d5345ca6db3b9e3af5b9fd711a9f5b2b4cd522db93723162e3528bef130c2d5  Muse-Plus2-M5-toutenun-M6.bin
+# CONFIG_ESP_WIFI_TASK_PINNED_TO_CORE_0 is not set
+CONFIG_ESP_WIFI_TASK_PINNED_TO_CORE_1=y
+CONFIG_LWIP_TCP_SND_BUF_DEFAULT=16384
+CONFIG_LWIP_TCP_WND_DEFAULT=16384
+# CONFIG_ESP32_WIFI_TASK_PINNED_TO_CORE_0 is not set
+CONFIG_ESP32_WIFI_TASK_PINNED_TO_CORE_1=y
+workspace sdkconfig restored to s20

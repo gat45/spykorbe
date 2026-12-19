@@ -1,0 +1,51 @@
+# Orbe + Muse sur Waveshare ESP32-S3-Touch-AMOLED-1.8 — version Claude (19/12/2026)
+
+Dossier dédié : tout le travail firmware de la session Claude (code, scripts, logs, mesures, rapports,
+fichiers à compiler). Rien n'a été modifié ailleurs dans ce dépôt.
+
+## Contenu
+
+| Dossier | Ce qu'il contient |
+|---|---|
+| `projet/` | Copie du projet `muse-spyke-orbe-claude` : sources firmware (`firmware/esp32s3`, `firmware/m5stick-plus2`, `firmware/orbe-optimise`), `spykorbe/`, `src/`, `tests/`, rapports |
+| `projet/firmware/esp32s3/` | **Fichiers à compiler pour la S3** : `s3_18.py` (patcheur du SDK Muse), `integrate.py`, `check.c`, `avatar/` (SNN, scène, coque 11 faces), `jepa_hw/` (gouverneur, world model, chronomètre des tâches) |
+| `build/` | Scripts de compilation (`build-s318.sh` …) et `build/logs/` : journaux de compilation et de démarrage |
+| `mesures/` | Captures série de la carte (`cap-*.txt`) et banc hôte du world model (`bench_wm.json`) |
+| `scripts/` | Scripts de la session : capture série (`seq_n.py`), vérification du polyèdre (`geo11*.py`), banc world model (`bench_wm.py`), patchs successifs (`add_1912*.py`), outils divers |
+| `resultats/` | Résultats JEPA matériel (`jepa-m5/result.json`) |
+
+## Compiler (WSL Ubuntu, ESP-IDF v6.0.3)
+
+`build/build-s318.sh` : décompresse le SDK Muse 5e011153 dans `/dev/shm` (arbre jetable), applique
+`integrate.py` puis `s3_18.py`, vérifie `check.c`, compile `board.sh build s3-18`. Régler `out=`.
+Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
+`esptool --chip esp32s3 --port COM6 write-flash 0x20000 muse-gadget.bin` (NVS et appairages intacts).
+
+## Exclus volontairement
+
+- Les binaires (`*.bin`, `*.elf`, `*.exe`) : reproductibles avec les scripts ; empreintes ci-dessous.
+- Les sauvegardes de flash / NVS (privées), les jeux de données tiers (`data/`), les preuves REA de
+  rétro-ingénierie (`evidence/`), les caches.
+- Logs masqués : MAC, IP, SSID et jetons `mgst_` remplacés (`MAC`, `IP`, `SSID`, `mgst_XXX`).
+
+## Builds S3 (sha256, 16 premiers caractères)
+
+| Build | sha256 | Contenu |
+|---|---|---|
+| out-s318-pipe2 | 785828dbf256a293 | tâche de rendu séparée, 3 grilles |
+| out-s318-faces | 310f45585c939408 | world model des faces + porte de confiance, cadence UI |
+| out-s318-faces2 | 71a92a89820b696f | rendu priorité 1 (mesuré pire), score des faces corrigé |
+| out-s318-axis | 1d142f1f19a50b7b | axe de rotation choisi par les neurones, spikes sur les faces, lean 10 fps |
+| out-s318-tstat | d72a4ecee1bd900a | chronomètre des tâches FreeRTOS |
+
+## Résultats mesurés sur la carte (pas sur P4)
+
+- Rendu : 245 images dessinées / 10 s (≈25 fps, 22–30 ms) ; affiché 4,5 à 10 fps selon le mode du gouverneur.
+- Le gouverneur passe en « lean » sur des pics de retard du worker des neurones (160–610 ms) ; baisser la
+  priorité du rendu ne les supprime pas (résultat négatif, gardé) : cause hors Orbe, à identifier.
+- Version axis : 9–10 fps affichés hors conversation (contre 4,5) ; 3 fps pendant une conversation vocale.
+- World model des faces : au repos seules 2 faces sur 11 bougent ; sur elles, skill vs persistance
+  +0,07 → +0,29 (gated), +0,22 → +0,47 (brut), extrapolation linéaire ≈ −2. Fenêtre courte (70 s).
+- Banc hôte JEPA (`scripts/bench_wm.py`) : le 0,449 venait d'une sonde de niveau absolu sous décalage de
+  session ; persistance 0,0183 imbattue sur ces données quasi constantes. Les données ne valident pas B2–B9.
+- Polyèdre 11 faces (`geo11.py`) : Euler 18−27+11=2, faces planes, convexe jusqu'à un déplacement de 0,20.

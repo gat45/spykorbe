@@ -1,0 +1,14 @@
+radio: Wi-Fi task on core 1
+[30/2490] Building C object <m>.dir/esp_tls_error_capture.c.obj
+[691/2490] Building C object <m>.dir/error.c.obj
+[1141/2490] Building C object <m>.dir/pngerror.c.obj
+[2451/2490] Building C object <m>.dir/error_report.c.obj
+test_recovery ok
+<m>  Muse-Plus2-M5-toutenun-M6.bin
+# <m> is not set
+<m>
+<m>
+<m>
+# <m> is not set
+<m>
+workspace sdkconfig restored to s20

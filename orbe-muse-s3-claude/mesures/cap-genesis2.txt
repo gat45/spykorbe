@@ -1,0 +1,140 @@
+I (5343) link.vm_api: HTTP 200, 1532 bytes (attempt 1)
+I (5345) link.vm_api: 1 VMs found
+I (5346) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (5367) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (5375) link.stack: muse_keep stack high water mark: 4108 bytes free
+W (5381) link.app: device token maintenance blocked; another setup operation is active
+I (5382) link.heartbeat: hb t=4s setup=done wifi=up ws=down raw=down ble=off int=32K/14K min=20K dma=25K/14K psram=3383K tun rx+0/0B tx+0/0B drop+0
+I (5402) link.stack: main stack high water mark: 3372 bytes free
+W (5404) link.app: device token maintenance blocked; another setup operation is active
+I (5512) link.heartbeat: hb t=4s setup=done wifi=up ws=down raw=down ble=off int=32K/14K min=20K dma=23K/14K psram=3299K tun rx+0/0B tx+0/0B drop+0
+I (6219) link.noise_ctrl: TLS session kept for resumption: 180 B of internal RAM
+I (6220) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 853 ms
+I (6286) spykorbe: governor level 1 (lean, 100 cells): block=10K next_block=10K next_ram=28K lag=845ms temp=54C surprise=7813.18
+I (6622) link.vm_api: HTTP 200, 1532 bytes (attempt 1)
+I (6624) link.vm_api: 1 VMs found
+I (6625) muse_chat_session: VM 97d7408f-ec56-4779-8801-b612dfe67ee0 (97d7408f-ec56-4779-8801-b612dfe67ee0) via device account, keyless
+I (6625) link.stack: muse_vm stack high water mark: 3508 bytes free
+I (7262) link.noise_ctrl: WebSocket upgraded to /v1/noise
+I (7373) link.noise_ctrl: handshake msg1 sent (32 bytes)
+I (7414) muse_chat_session: TLS in 782 ms
+I (7560) link.noise_ctrl: handshake msg2 received (132 bytes)
+I (7656) link.noise_ctrl: handshake msg3 sent (64 bytes), session established
+I (7658) link.noise_ctrl: opened POST /api/gadget/control stream
+W (7662) link.ble: plaintext status suppressed: ws_connected
+I (7663) link.app: control WebSocket connected
+I (7669) link.tun: NAPT enabled on tunnel netif
+I (7672) link.tun: tunnel netif up: ip=IP mtu=1280 idx=2
+I (7689) link.noise_ctrl: sent link.register (2827 bytes)
+I (7690) link.stack: noise_ctrl stack high water mark: 7044 bytes free
+I (7846) link.noise_ctrl: got response status=200 on stream 1
+I (7888) link.noise_ctrl: link.register acked; tunnel may open
+I (7890) link.noise_ctrl: sent link.heartbeat (27 bytes)
+I (7892) link.noise_tun: tunnel stream open (stream 2)
+I (8075) link.noise_ctrl: got response status=200 on stream 2
+I (8158) link.app: OTA image validated (control WS up)
+I (8158) link.stack: ota_verify stack high water mark: 2776 bytes free
+I (8177) hwj: 7312 50 22 20 43 2381 1 -66 1 4 2 2 1681 0 1 55 -1
+I (8313) muse_chat_session: stream 1: POST /chat/subscribe
+I (8314) muse_chat_session: connected to VM 97d7408f-ec56-4779-8801-b612dfe67ee0 in 1682 ms (tls 782, upgrade 528, noise 368, subscribe 2)
+W (9795) ESP32-S3-Touch-AMOLED-1.8: Warning: Long filenames on SD card are disabled in menuconfig!
+W (9862) SD_HOST: input line delay not supported, fallback to 0 delay
+I (9865) orbsd: mounted: 7580 MB, 20000 kHz, 1 line
+I (9889) orbsd: hwj log on the card: hwj/000013.log
+I (9898) orbsd: Orbe state found on the card
+I (10007) spykorbe: state from the card restored (n=100)
+I (10008) spykorbe: ram=50919 min=20819 block=22528 psram=2425796 stack=1328
+I (10009) spykorbe: n=100 peak_us=836216 pulse=0
+I (10479) hwj: 9614 49 22 20 42 2368 1 -66 1 0 0 2 1691 0 1 55 -1
+I (10869) link.heartbeat: hb t=10s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=42K/22K psram=2368K tun rx+0/0B tx+0/0B drop+0
+I (11934) spykorbe: draw: 73 frames/10s scene avg=40967us max=49894us scale=104998us/s plain
+I (12842) hwj: 11976 49 22 20 42 2368 1 -66 1 1 0 2 1949 0 1 54 -1
+I (15205) hwj: 14339 49 22 20 41 2368 1 -65 1 1 0 1 1660 0 1 54 -1
+I (15872) link.heartbeat: hb t=15s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2368K tun rx+0/0B tx+0/0B drop+0
+I (15916) link.main: boot: USB; raw 0x15/0x15
+I (17537) hwj: 16671 49 22 20 41 2368 1 -66 1 0 0 1 1661 0 1 54 -1
+I (19899) hwj: 19034 49 22 20 41 2368 1 -66 1 1 0 2 1693 0 1 54 -1
+I (20607) spykorbe: governor level 0 (normal, 100 cells): block=22K next_block=22K next_ram=49K lag=2ms temp=54C surprise=0.26
+I (20875) link.heartbeat: hb t=20s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2368K tun rx+0/0B tx+0/0B drop+0
+I (21782) hwj: 20916 49 22 20 41 2368 1 -66 1 1 0 2 1687 0 1 55 -1
+I (21990) spykorbe: draw: 53 frames/10s scene avg=40261us max=40961us scale=30600us/s smooth
+I (23469) hwj: 22603 49 22 20 41 2368 1 -66 1 0 0 2 2006 0 1 55 -1
+I (25155) hwj: 24289 49 22 20 41 2368 1 -66 1 0 0 2 1896 0 1 56 -1
+I (25884) link.heartbeat: hb t=25s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2366K tun rx+0/0B tx+0/0B drop+0
+I (26840) hwj: 25975 49 22 20 41 2368 1 -65 1 1 0 2 1687 0 1 56 -1
+I (28029) spykorbe: world skill +0.03 -0.10 +0.00 -0.00 +0.00 +0.23 -0.00 +0.09 +0.00 +0.00 +0.00 surprise=1.16
+I (28543) hwj: 27677 49 22 20 41 2368 1 -66 1 1 1 5 5147 0 1 56 -1
+I (28544) spykorbe: next_us=5147 next_ram=50699 next_psram=2425808
+I (28545) spykorbe: channel=0 mse_e12=7584240640 hold_e12=7584240640
+I (28550) spykorbe: channel=1 mse_e12=24360224 hold_e12=24360224
+I (28556) spykorbe: channel=2 mse_e12=405829408 hold_e12=405829408
+I (30232) hwj: 29366 49 22 20 41 2368 1 -65 1 0 0 5 4700 0 1 57 -1
+### sent >orb.n=1000
+@orb n 1000 (built at the next step)
+I (30582) spykorbe: neurons: 1000 (5000 synapses, 57 KB PSRAM) in 17781 us
+I (30915) link.heartbeat: hb t=30s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2308K tun rx+0/0B tx+0/0B drop+0
+I (31689) hwj: 30824 49 22 20 41 2310 1 -63 1 0 0 12 12229 0 1 57 -1
+I (32103) spykorbe: draw: 116 frames/10s scene avg=43142us max=73971us scale=223256us/s smooth
+I (32871) hwj: 32006 49 22 20 41 2310 1 -65 1 0 0 12 12180 0 1 57 -1
+I (34119) hwj: 33253 49 22 20 41 2310 1 -65 1 0 0 12 12259 0 1 57 -1
+I (35927) link.heartbeat: hb t=35s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2310K tun rx+0/0B tx+0/0B drop+0
+I (36004) hwj: 35138 49 22 20 41 2310 1 -65 1 0 0 13 12168 0 1 57 -1
+I (37880) hwj: 37015 49 22 20 41 2310 1 -64 1 0 0 12 12289 0 1 57 -1
+I (39754) hwj: 38889 49 22 20 41 2310 1 -64 1 0 0 12 12016 0 1 57 -1
+I (40939) link.heartbeat: hb t=40s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2308K tun rx+0/0B tx+0/0B drop+0
+I (41641) hwj: 40776 49 22 20 41 2310 1 -64 1 1 0 13 12512 0 1 57 -1
+I (42152) spykorbe: draw: 103 frames/10s scene avg=53649us max=75661us scale=196961us/s smooth
+I (43533) hwj: 42668 49 22 20 41 2310 1 -64 1 0 0 12 12209 0 1 58 -1
+I (45424) hwj: 44558 49 22 20 41 2310 1 -65 1 0 0 13 12249 0 1 58 -1
+### sent >orb.n=4000
+@orb n 4000 (built at the next step)
+I (45704) spykorbe: neurons: 4000 (20000 synapses, 231 KB PSRAM) in 102402 us
+I (45812) spykorbe: governor level 1 (lean, 100 cells): block=22K next_block=22K next_ram=49K lag=209ms temp=58C surprise=114.77
+I (45954) link.heartbeat: hb t=45s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2136K tun rx+0/0B tx+0/0B drop+0
+I (47534) hwj: 46668 49 22 20 41 2136 1 -64 1 0 0 55 55045 0 1 57 -1
+I (49780) hwj: 48915 49 22 20 41 2136 1 -66 1 1 0 57 56599 0 1 57 -1
+I (50869) spykorbe: world skill -0.00 +0.00 +0.00 -0.00 -0.02 +0.23 -0.38 -0.00 +0.00 +0.00 +0.00 surprise=9.93
+I (50960) link.heartbeat: hb t=50s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2136K tun rx+0/0B tx+0/0B drop+0
+I (51523) spykorbe: next_us=55218 next_ram=50699 next_psram=2188236
+I (51523) spykorbe: channel=0 mse_e12=6049943040 hold_e12=6049943040
+I (51524) spykorbe: channel=1 mse_e12=0 hold_e12=0
+I (51530) spykorbe: channel=2 mse_e12=3916264 hold_e12=3916264
+I (51959) hwj: 51093 49 22 20 41 2136 1 -64 1 0 0 55 55314 0 1 57 -1
+I (52183) spykorbe: draw: 67 frames/10s scene avg=59562us max=83757us scale=75352us/s plain
+I (54143) hwj: 53277 49 22 20 41 2136 1 -66 1 2 0 55 54999 0 1 57 -1
+I (55963) link.heartbeat: hb t=55s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2136K tun rx+0/0B tx+0/0B drop+0
+I (56330) hwj: 55465 49 22 20 41 2136 1 -66 1 0 0 56 55445 0 1 57 -1
+I (56770) spykorbe: governor level 0 (normal, 200 cells): block=22K next_block=22K next_ram=49K lag=58ms temp=57C surprise=0.92
+I (57625) hwj: 56759 49 22 20 41 2136 1 -65 1 0 0 56 55500 0 1 58 -1
+I (58702) hwj: 57836 49 22 20 41 2136 1 -67 1 0 0 55 55373 0 1 58 -1
+I (59776) hwj: 58911 49 22 20 41 2136 1 -66 1 0 0 55 55122 0 1 58 -1
+### sent >orb.n=100
+@orb n 100 (built at the next step)
+I (60582) spykorbe: neurons: 100 (1000 synapses, 0 KB PSRAM) in 57 us
+I (60949) hwj: 60084 49 22 20 41 2368 1 -66 1 0 0 5 4690 0 1 58 -1
+I (60966) link.heartbeat: hb t=60s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2368K tun rx+0/0B tx+0/0B drop+0
+I (62180) spykorbe: draw: 75 frames/10s scene avg=58024us max=64765us scale=103428us/s smooth
+I (62655) hwj: 61789 49 22 20 41 2368 1 -66 1 0 0 5 4355 0 1 58 -1
+I (64363) hwj: 63497 49 22 20 41 2368 1 -66 1 1 0 5 4344 0 1 58 -1
+I (64706) spykorbe: ram=50699 min=20819 block=22528 psram=2425816 stack=1264
+I (64707) spykorbe: n=100 peak_us=87126 pulse=0
+I (65970) link.heartbeat: hb t=65s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2366K tun rx+0/0B tx+0/0B drop+0
+I (66071) hwj: 65206 49 22 20 41 2368 1 -66 1 0 0 2 1992 0 1 58 -1
+I (67790) hwj: 66924 49 22 20 41 2368 1 -65 1 0 0 1 1657 0 1 58 -1
+I (69510) hwj: 68644 49 22 20 41 2368 1 -66 1 0 0 1 1651 0 1 58 -1
+I (70983) link.heartbeat: hb t=70s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2368K tun rx+0/0B tx+0/0B drop+0
+I (71224) hwj: 70358 49 22 20 41 2368 1 -65 1 0 0 2 1991 0 1 58 -1
+I (71739) spykorbe: world skill -0.00 +0.00 +0.00 +0.00 -0.00 -0.00 -0.03 -0.00 +0.00 +0.00 +0.00 surprise=0.39
+I (72208) spykorbe: draw: 117 frames/10s scene avg=41818us max=43035us scale=224472us/s smooth
+I (72256) spykorbe: next_us=1694 next_ram=50699 next_psram=2425816
+I (72257) spykorbe: channel=0 mse_e12=3174554880 hold_e12=3174554880
+I (72258) spykorbe: channel=1 mse_e12=0 hold_e12=0
+I (72262) spykorbe: channel=2 mse_e12=6267430 hold_e12=6267430
+I (72942) hwj: 72076 49 22 20 41 2368 1 -65 1 0 0 2 1666 0 1 58 -1
+I (74665) hwj: 73800 49 22 20 41 2368 1 -65 1 2 0 2 1689 0 1 58 -1
+### sent >orb.status
+@orb {"enabled":1,"governor":"normal","level":0,"cells":100,"force":0,"neurons":100,"switches":4,"sd":1,"sd_saves":1,"thresh":[12,24,150],"surprise":0.080,"block_kb":22,"int_kb":49,"temp_c":58,"batt_mv":0,"chg":1,"motion":-1,"next":{"us":1692,"int_kb":49,"block_kb":22,"psram_kb":2368,"rssi":-65,"rx":0.4,"tx":0.0,"lag_ms":3,"temp_c":58.0,"batt_mv":0,"motion":0},"skill":[-0.00,0.00,0.00,0.00,-0.00,0.13,-0.03,-0.00,0.00,0.00,0.00],"rates":[0.000,0.000,0.000,0.000,0.020,0.000,0.000,0.000,0.000,0.000,0.000]}
+I (75986) link.heartbeat: hb t=75s setup=done wifi=up ws=up raw=up ble=off int=49K/22K min=20K dma=41K/22K psram=2368K tun rx+0/0B tx+0/0B drop+0
+I (76395) hwj: 75529 49 22 20 41 2368 1 -65 1 1 0 2 1987 0 1 58 -1
+I (78113) hwj: 77247 49 22 20 41 2368 1 -65 1 0 0 1 1659 0 1 58 -1
+I (79823) hwj: 78957 49 22 20 41 2368 1 -64 1 2 0 2 1688 0 1 58 -1

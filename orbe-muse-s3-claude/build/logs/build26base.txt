@@ -1,0 +1,81 @@
+Activating ESP-IDF 6.0
+Setting IDF_PATH to '/home/videl/spykorbe-s3/idf'.
+* Checking python version ... 3.14.4
+* Checking python dependencies ... OK
+* Deactivating the current ESP-IDF environment (if any) ... OK
+* Establishing a new ESP-IDF environment ... OK
+* Identifying shell ... bash
+* Detecting outdated tools in system ... OK - no outdated tools found
+* Shell completion ... Autocompletion code generated
+ESP-IDF v6.0.3
+Workspace /dev/shm/aio.ryVa8x
+M5 tout-en-un applied
+plus2_m6: notes off, SNN interrupt, headset autopilot
+plus2_m6: headset button starts a call (BVRA 0/1)
+plus2_m6: speaker diagnostic counters
+plus2_m6: push-to-talk notes through the headset
+plus2_m6: headset not muted by the local speaker flag
+plus2_m6: HFP narrowband CVSD
+plus2_m6: note replies paced
+plus2_m6: headset mic -12 dB
+plus2_m6: headset voice at full Muse volume
+plus2_m6: reply ring 150 ms with prime
+plus2_m6: replies over A2DP, SCO for the mic only
+plus2_m6: shell turns freely, against the neurons
+plus2_m6: A2DP reply without the HFP link, mic gain 8/15
+plus2_m6: HFP outgoing sends whole voice packets only
+plus2_m6: SCO only while audio flows, mic from the press, no A2DP note reply
+plus2_m6: headset autopilot retries every 60 s
+plus2_m6: 4 s note backlog, upload-rate log
+plus2_m6: A2DP ring 500 ms, 250 ms head start, underrun count, -6 dB
+plus2_m6: autopilot routes over A2DP, no SCO
+plus2_m6: A2DP packet buffers 1296 B (was 4112)
+plus2_m6: SBC mono bitpool<=24, A2DP parked while Muse is silent
+plus2_m6: Orbe forecast v2, 100 ms throttle, 5 Hz redraw while busy, NaN guard
+[34/2522] Building C object esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_error_capture.c.obj
+[699/2522] Building C object esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/error.c.obj
+[1160/2522] Building C object esp-idf/espressif__libpng/libpng/CMakeFiles/png_static.dir/pngerror.c.obj
+[2479/2522] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/error_report.c.obj
+Bootloader binary size 0x66c0 bytes. 0x8940 bytes (57%) free.
+muse-gadget.bin binary size 0x2c1000 bytes. Smallest app partition is 0x3e0000 bytes. 0x11f000 bytes (29%) free.
+Project build complete. To flash, run:
+ok BTDM_CTRL_MODE_BTDM
+ok BT_BLE_ENABLED
+ok BT_CLASSIC_ENABLED
+ok BT_A2DP_ENABLE
+ok BT_HFP_AG_ENABLE
+ok BT_GATTS_ENABLE
+ok BT_BLE_SMP_ENABLE
+ok MUSE_REALTIME_VOICE
+ok HOMEHUB_OTA_ENABLED
+CONFIG_BT_SMP_MAX_BONDS=3
+CONFIG_BTDM_CTRL_BLE_MAX_CONN=1
+CONFIG_BTDM_CTRL_BR_EDR_MAX_SYNC_CONN=1
+Unnamed device, HFP and A2DP reconnect, explicit cancel, retry exhaustion OK
+test_recovery ok
+                             Memory Type Usage Summary                              
+┏━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Memory Type/Section   ┃ Used [bytes] ┃ Used [%] ┃ Remain [bytes] ┃ Total [bytes] ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ Flash Code            │      2116316 │          │                │               │
+│    .text              │      2116316 │          │                │               │
+│ Flash Data            │       594048 │          │                │               │
+│    .rodata            │       593712 │          │                │               │
+│    .appdesc           │          320 │          │                │               │
+│    .tdata             │           16 │          │                │               │
+│ SPI DRAM              │       163972 │          │                │               │
+│    .bss               │       163972 │          │                │               │
+│ IRAM                  │       124955 │    95.33 │           6117 │        131072 │
+│    .text              │       123927 │    94.55 │                │               │
+│    .vectors           │         1028 │     0.78 │                │               │
+│ DRAM                  │        55711 │    44.72 │          68869 │        124580 │
+│    .data              │        28319 │    22.73 │                │               │
+│    .bss               │        27392 │    21.99 │                │               │
+│ RTC SLOW              │         1320 │    16.11 │           6872 │          8192 │
+│    .rtc_noinit        │         1156 │    14.11 │                │               │
+│    .force_slow        │          140 │     1.71 │                │               │
+│    .rtc_slow_reserved │           24 │     0.29 │                │               │
+└───────────────────────┴──────────────┴──────────┴────────────────┴───────────────┘
+Total image size: 2863778 bytes (.bin may be padded larger)
+af55966aae4f56e85d9164361f029dec1286560f851a03f6fbd4e0b575aa9620  Muse-Plus2-M5-toutenun-M6.bin
+Workspace kept: /dev/shm/aio.ryVa8x

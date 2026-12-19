@@ -1,0 +1,130 @@
+I (307560) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+I (307561) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 48 ms, last session offered
+E (307625) link.noise_ctrl: upgrade rejected: status 502
+W (307627) link.ble: plaintext status suppressed: ws_refresh_needed
+W (307628) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (307633) link.noise_ctrl: reconnect in 8367 ms (last session 114 ms)
+I (307633) link.app: refreshing VM credentials and reconnecting
+I (307640) link.stack: noise_ctrl stack high water mark: 7348 bytes free
+I (308401) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (308403) link.vm_api: 1 VMs found
+I (308403) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (308406) link.noise_ctrl: stopping existing session before reconnect
+I (308652) link.stack: noise_ctrl stack high water mark: 7348 bytes free
+I (308682) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (308683) link.stack: vm_auth_rfsh stack high water mark: 3464 bytes free
+I (308730) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+I (308731) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 49 ms, last session offered
+E (308795) link.noise_ctrl: upgrade rejected: status 502
+I (308797) link.noise_ctrl: reconnect in 2071 ms (last session 115 ms)
+I (308798) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (310861) link.heartbeat: hb t=310s setup=done wifi=up ws=down raw=down ble=off int=73K/22K min=30K dma=65K/22K psram=3407K tun rx+0/0B tx+0/0B drop+0
+I (310924) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (310924) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 51 ms, last session offered
+E (310997) link.noise_ctrl: upgrade rejected: status 502
+I (310999) link.noise_ctrl: reconnect in 4742 ms (last session 126 ms)
+I (311000) link.stack: noise_ctrl stack high water mark: 7380 bytes free
+I (315794) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+I (315795) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 49 ms, last session offered
+E (315858) link.noise_ctrl: upgrade rejected: status 502
+W (315860) link.ble: plaintext status suppressed: ws_refresh_needed
+W (315860) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (315866) link.noise_ctrl: reconnect in 8919 ms (last session 114 ms)
+I (315866) link.app: refreshing VM credentials and reconnecting
+W (315866) link.app: device token maintenance blocked; another setup operation is active
+I (315886) link.heartbeat: hb t=315s setup=done wifi=up ws=down raw=down ble=off int=49K/22K min=30K dma=41K/22K psram=3406K tun rx+0/0B tx+0/0B drop+0
+I (316538) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (316540) link.vm_api: 1 VMs found
+I (316540) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (316543) link.noise_ctrl: stopping existing session before reconnect
+I (316622) link.stack: noise_ctrl stack high water mark: 7380 bytes free
+I (316669) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (316670) link.stack: vm_auth_rfsh stack high water mark: 3464 bytes free
+I (316716) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+I (316717) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 48 ms, last session offered
+E (316784) link.noise_ctrl: upgrade rejected: status 502
+I (316786) link.noise_ctrl: reconnect in 2200 ms (last session 117 ms)
+I (316787) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (319038) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (319039) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 48 ms, last session offered
+E (319106) link.noise_ctrl: upgrade rejected: status 502
+I (319108) link.noise_ctrl: reconnect in 4277 ms (last session 117 ms)
+I (320900) link.heartbeat: hb t=320s setup=done wifi=up ws=down raw=down ble=off int=73K/22K min=30K dma=65K/22K psram=3407K tun rx+0/0B tx+0/0B drop+0
+I (323451) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+I (323452) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 66 ms, last session offered
+E (323530) link.noise_ctrl: upgrade rejected: status 502
+W (323532) link.ble: plaintext status suppressed: ws_refresh_needed
+W (323533) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (323539) link.noise_ctrl: reconnect in 8318 ms (last session 146 ms)
+I (323539) link.app: refreshing VM credentials and reconnecting
+I (323545) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (324554) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (324556) link.vm_api: 1 VMs found
+I (324556) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (324558) link.noise_ctrl: stopping existing session before reconnect
+I (324807) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (324834) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (324835) link.stack: vm_auth_rfsh stack high water mark: 3464 bytes free
+I (324880) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+I (324880) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 46 ms, last session offered
+E (324946) link.noise_ctrl: upgrade rejected: status 502
+I (324947) link.noise_ctrl: reconnect in 2169 ms (last session 113 ms)
+I (324948) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (325903) link.heartbeat: hb t=325s setup=done wifi=up ws=down raw=down ble=off int=73K/22K min=30K dma=65K/22K psram=3407K tun rx+0/0B tx+0/0B drop+0
+I (327167) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (327168) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 46 ms, last session offered
+E (327230) link.noise_ctrl: upgrade rejected: status 502
+I (327232) link.noise_ctrl: reconnect in 4591 ms (last session 110 ms)
+I (330906) link.heartbeat: hb t=330s setup=done wifi=up ws=down raw=down ble=off int=73K/22K min=30K dma=65K/22K psram=3407K tun rx+0/0B tx+0/0B drop+0
+I (331882) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+I (331883) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 59 ms, last session offered
+E (331945) link.noise_ctrl: upgrade rejected: status 502
+W (331947) link.ble: plaintext status suppressed: ws_refresh_needed
+W (331948) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (331953) link.noise_ctrl: reconnect in 9986 ms (last session 123 ms)
+I (331953) link.app: refreshing VM credentials and reconnecting
+I (331959) link.stack: noise_ctrl stack high water mark: 7380 bytes free
+I (332625) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (332627) link.vm_api: 1 VMs found
+I (332627) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (332630) link.noise_ctrl: stopping existing session before reconnect
+I (332721) link.stack: noise_ctrl stack high water mark: 7380 bytes free
+I (332756) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (332757) link.stack: vm_auth_rfsh stack high water mark: 3464 bytes free
+I (332804) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+I (332805) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 48 ms, last session offered
+E (332872) link.noise_ctrl: upgrade rejected: status 502
+I (332874) link.noise_ctrl: reconnect in 2476 ms (last session 118 ms)
+I (332875) link.stack: noise_ctrl stack high water mark: 7396 bytes free
+I (335404) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (335405) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 50 ms, last session offered
+E (335473) link.noise_ctrl: upgrade rejected: status 502
+I (335476) link.noise_ctrl: reconnect in 4184 ms (last session 121 ms)
+I (335909) link.heartbeat: hb t=335s setup=done wifi=up ws=down raw=down ble=off int=73K/22K min=30K dma=65K/22K psram=3407K tun rx+0/0B tx+0/0B drop+0
+I (339708) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+I (339709) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 48 ms, last session offered
+E (339773) link.noise_ctrl: upgrade rejected: status 502
+W (339775) link.ble: plaintext status suppressed: ws_refresh_needed
+W (339775) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (339781) link.noise_ctrl: reconnect in 9014 ms (last session 113 ms)
+I (339781) link.app: refreshing VM credentials and reconnecting
+I (339787) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (340765) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (340766) link.vm_api: 1 VMs found
+I (340767) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (340769) link.noise_ctrl: stopping existing session before reconnect
+I (340799) link.stack: noise_ctrl stack high water mark: 7332 bytes free
+I (340845) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (340846) link.stack: vm_auth_rfsh stack high water mark: 3448 bytes free
+I (340896) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+I (340897) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 52 ms, last session offered
+I (340912) link.heartbeat: hb t=340s setup=done wifi=up ws=down raw=down ble=off int=66K/22K min=30K dma=58K/22K psram=3369K tun rx+0/0B tx+0/0B drop+0
+E (340968) link.noise_ctrl: upgrade rejected: status 502
+I (340970) link.noise_ctrl: reconnect in 2118 ms (last session 124 ms)
+I (340970) link.stack: noise_ctrl stack high water mark: 7348 bytes free
+I (343143) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (343144) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 50 ms, last session offered
+E (343207) link.noise_ctrl: upgrade rejected: status 502
+I (343209) link.noise_ctrl: reconnect in 4211 ms (last session 116 ms)
+I (343210) link.stack: noise_ctrl stack high water mark: 7300 bytes free
+I (345920) link.heartbeat: hb t=345s setup=done wifi=up ws=down raw=down ble=off int=73K/22K min=30K dma=65K/22K psram=3407K tun rx+0/0B tx+0/0B drop+0

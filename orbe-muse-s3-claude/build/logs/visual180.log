@@ -1,0 +1,356 @@
+I (6632) link.vm_api: HTTP 200, 1532 bytes (attempt 1)
+
+I (6633) link.vm_api: 1 VMs found
+
+I (6634) muse_chat_session: VM 97d7408f-ec56-4779-8801-b612dfe67ee0 (97d7408f-ec56-4779-8801-b612dfe67ee0) via device account, keyless
+
+I (6634) link.stack: muse_vm stack high water mark: 3504 bytes free
+
+I (6840) link.noise_ctrl: WebSocket upgraded to /v1/noise
+
+I (6907) link.noise_ctrl: handshake msg1 sent (32 bytes)
+
+I (7087) link.noise_ctrl: handshake msg2 received (132 bytes)
+
+I (7191) link.noise_ctrl: handshake msg3 sent (64 bytes), session established
+
+I (7194) link.noise_ctrl: opened POST /api/gadget/control stream
+
+W (7197) link.ble: plaintext status suppressed: ws_connected
+
+I (7199) link.app: control WebSocket connected
+
+I (7204) link.tun: NAPT enabled on tunnel netif
+
+I (7207) link.tun: tunnel netif up: ip=IP mtu=1280 idx=2
+
+I (7226) link.noise_ctrl: sent link.register (2827 bytes)
+
+I (7227) link.stack: noise_ctrl stack high water mark: 7092 bytes free
+
+I (7380) link.noise_ctrl: got response status=200 on stream 1
+
+I (7453) link.noise_ctrl: link.register acked; tunnel may open
+
+I (7456) link.noise_ctrl: sent link.heartbeat (27 bytes)
+
+I (7459) link.noise_tun: tunnel stream open (stream 2)
+
+I (7504) muse_chat_session: TLS in 863 ms
+
+I (7664) link.noise_ctrl: got response status=200 on stream 2
+
+I (8163) link.app: OTA image validated (control WS up)
+
+I (8164) link.stack: ota_verify stack high water mark: 2664 bytes free
+
+I (8434) muse_chat_session: stream 1: POST /chat/subscribe
+
+I (8434) muse_chat_session: connected to VM 97d7408f-ec56-4779-8801-b612dfe67ee0 in 1793 ms (tls 863, upgrade 549, noise 376, subscribe 3)
+
+I (8820) hwj: 7955 48 23 18 41 2377 1 -72 1 36 21 48 9473 0 1 53 -1
+
+W (9741) ESP32-S3-Touch-AMOLED-1.8: Warning: Long filenames on SD card are disabled in menuconfig!
+
+W (9806) SD_HOST: input line delay not supported, fallback to 0 delay
+
+I (9809) orbsd: mounted: 7580 MB, 20000 kHz, 1 line
+
+I (9860) orbsd: hwj log on the card: hwj/000010.log
+
+I (9868) orbsd: Orbe state found on the card
+
+I (10288) spykorbe: state from the card restored (n=100)
+
+I (10289) spykorbe: ram=49175 min=19071 block=23552 psram=2005896 stack=1372
+
+I (10290) spykorbe: n=100 peak_us=349253 pulse=0
+
+I (10486) link.avatar: ready 466x466; ms=2082 peak=678474 saved=0
+
+I (10591) link.heartbeat: hb t=9s setup=done wifi=up ws=up raw=up ble=off int=48K/23K min=18K dma=40K/23K psram=1955K tun rx+0/0B tx+0/0B drop+0
+
+I (10981) hwj: 10116 48 23 18 40 1958 1 -72 1 1 0 1 1790 0 1 53 -1
+
+I (11857) spykorbe: draw: 87 frames/10s scene avg=14815us max=16625us scale=233971us/s plain
+
+I (13136) hwj: 12271 48 23 18 40 1958 1 -71 1 4 0 1 1799 0 1 53 -1
+
+I (15265) hwj: 14401 47 23 18 40 1958 1 -71 1 0 0 2 1822 0 1 54 -1
+
+I (15601) link.heartbeat: hb t=14s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (15915) link.main: boot: USB; raw 0x15/0x15
+
+I (17361) hwj: 16496 47 23 18 40 1958 1 -72 1 0 0 2 1789 0 1 54 -1
+
+I (19534) hwj: 18669 47 23 18 40 1958 1 -72 1 0 0 2 1741 0 1 54 -1
+
+I (20604) link.heartbeat: hb t=19s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (20811) spykorbe: governor level 0 (normal, 100 cells): block=23K next_block=23K next_ram=47K lag=2ms temp=54C surprise=0.29
+
+I (21570) hwj: 20705 47 23 18 40 1958 1 -72 1 0 0 2 1815 0 1 55 -1
+
+I (21868) spykorbe: draw: 53 frames/10s scene avg=14416us max=14989us scale=34023us/s smooth
+
+I (23486) hwj: 22622 47 23 18 40 1958 1 -73 1 0 0 2 1918 0 1 55 -1
+
+I (25381) hwj: 24516 47 23 18 40 1958 1 -72 1 0 0 2 1817 0 1 56 -1
+
+I (25609) link.heartbeat: hb t=24s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (26719) spykorbe: world skill -0.03 +0.00 +0.00 +0.00 +0.00 -0.00 -0.03 -0.03 +0.00 +0.00 +0.00 surprise=0.24
+
+I (27291) hwj: 26426 47 23 18 40 1958 1 -73 1 0 0 2 1815 0 1 56 -1
+
+I (27292) spykorbe: next_us=1815 next_ram=48955 next_psram=2005904
+
+I (27293) spykorbe: channel=0 mse_e12=22332485632 hold_e12=22970810368
+
+I (27299) spykorbe: channel=1 mse_e12=22001628 hold_e12=22001628
+
+I (27304) spykorbe: channel=2 mse_e12=417182976 hold_e12=417182976
+
+I (29212) hwj: 28346 47 23 18 40 1958 1 -71 1 0 0 5 5051 0 1 56 -1
+
+I (30639) link.heartbeat: hb t=29s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (31123) hwj: 30258 47 23 18 40 1958 1 -71 1 0 0 5 4731 0 1 56 -1
+
+I (31896) spykorbe: draw: 105 frames/10s scene avg=14404us max=15409us scale=320581us/s smooth
+
+I (33038) hwj: 32174 47 23 18 40 1958 1 -71 1 0 0 5 5040 0 1 57 -1
+
+I (34945) hwj: 34080 47 23 18 40 1958 1 -73 1 0 0 5 5045 0 1 57 -1
+
+I (35519) spykorbe: ram=48955 min=19071 block=23552 psram=2005904 stack=1372
+
+I (35520) spykorbe: n=100 peak_us=6051 pulse=0
+
+I (35650) link.heartbeat: hb t=34s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (36849) hwj: 35984 47 23 18 40 1958 1 -71 1 2 0 2 1812 0 1 57 -1
+
+I (38757) hwj: 37892 47 23 18 40 1958 1 -71 1 9 0 2 1795 0 1 57 -1
+
+I (40667) hwj: 39803 47 23 18 40 1958 1 -71 1 0 0 2 1814 0 1 57 -1
+
+I (40680) link.heartbeat: hb t=39s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (41924) spykorbe: draw: 105 frames/10s scene avg=14350us max=15395us scale=320904us/s smooth
+
+I (42580) hwj: 41715 47 23 18 40 1958 1 -71 1 0 0 2 1825 0 1 57 -1
+
+I (44486) hwj: 43621 47 23 18 40 1958 1 -71 1 0 0 2 1883 0 1 57 -1
+
+I (45713) link.heartbeat: hb t=44s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1955K tun rx+0/0B tx+0/0B drop+0
+
+I (46400) hwj: 45535 47 23 18 40 1958 1 -71 1 1 0 2 1814 0 1 58 -1
+
+I (48311) hwj: 47447 47 23 18 40 1958 1 -71 1 0 0 2 1815 0 1 58 -1
+
+I (50220) hwj: 49355 47 23 18 40 1958 1 -72 1 0 0 2 1891 0 1 58 -1
+
+I (50740) link.heartbeat: hb t=49s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (51178) spykorbe: world skill -0.03 +0.00 +0.00 +0.00 +0.00 +0.26 +0.65 -0.03 +0.00 +0.00 +0.00 surprise=0.38
+
+I (51755) spykorbe: next_us=1785 next_ram=48955 next_psram=2005912
+
+I (51756) spykorbe: channel=0 mse_e12=24893730 hold_e12=24893730
+
+I (51757) spykorbe: channel=1 mse_e12=0 hold_e12=0
+
+I (51761) spykorbe: channel=2 mse_e12=398 hold_e12=398
+
+I (51957) spykorbe: draw: 105 frames/10s scene avg=14328us max=16297us scale=319658us/s smooth
+
+I (52134) hwj: 51269 47 23 18 40 1958 1 -72 1 0 0 3 2088 0 1 58 -1
+
+I (54042) hwj: 53177 47 23 18 40 1958 1 -71 1 0 0 5 5037 0 1 58 -1
+
+I (55793) link.heartbeat: hb t=54s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (55948) hwj: 55083 47 23 18 40 1958 1 -72 1 1 0 5 4742 0 1 58 -1
+
+I (57863) hwj: 56998 47 23 18 40 1958 1 -72 1 1 0 5 4972 0 1 58 -1
+
+I (59773) hwj: 58908 47 23 18 40 1958 1 -72 1 1 0 5 4734 0 1 58 -1
+
+I (59964) spykorbe: ram=48955 min=19071 block=23552 psram=2005904 stack=1340
+
+I (59966) spykorbe: n=100 peak_us=6221 pulse=0
+
+I (60823) link.heartbeat: hb t=59s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (61680) hwj: 60815 47 23 18 40 1958 1 -72 1 1 0 2 2051 0 1 58 -1
+
+I (61976) spykorbe: draw: 105 frames/10s scene avg=14403us max=15447us scale=321352us/s smooth
+
+I (63574) hwj: 62710 47 23 18 40 1958 1 -72 1 0 0 2 2110 0 1 58 -1
+
+I (65484) hwj: 64619 47 23 18 40 1958 1 -72 1 0 0 1 1775 0 1 58 -1
+
+I (65839) link.heartbeat: hb t=64s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (67392) hwj: 66528 47 23 18 40 1958 1 -72 1 0 0 2 1818 0 1 58 -1
+
+I (69301) hwj: 68436 47 23 18 40 1958 1 -71 1 0 0 3 1743 0 1 58 -1
+
+I (70865) link.heartbeat: hb t=70s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1957K tun rx+0/0B tx+0/0B drop+0
+
+I (71204) hwj: 70339 47 23 18 40 1958 1 -71 1 0 0 2 1860 0 1 58 -1
+
+I (72066) spykorbe: draw: 106 frames/10s scene avg=14306us max=14954us scale=324590us/s smooth
+
+I (73098) hwj: 72233 47 23 18 40 1958 1 -72 1 0 0 1 1800 0 1 58 -1
+
+I (74996) hwj: 74131 47 23 18 40 1958 1 -72 1 0 0 2 1814 0 1 58 -1
+
+I (75568) spykorbe: world skill -0.01 +0.00 +0.00 +0.00 +0.00 +0.39 +0.53 -0.02 +0.00 +0.00 +0.00 surprise=0.26
+
+I (75894) link.heartbeat: hb t=75s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1957K tun rx+0/0B tx+0/0B drop+0
+
+I (76143) spykorbe: next_us=1768 next_ram=48955 next_psram=2005904
+
+I (76144) spykorbe: channel=0 mse_e12=23298308 hold_e12=23298308
+
+I (76145) spykorbe: channel=1 mse_e12=0 hold_e12=0
+
+I (76149) spykorbe: channel=2 mse_e12=0 hold_e12=0
+
+I (76913) hwj: 76049 47 23 18 40 1958 1 -72 1 2 0 5 5099 0 1 59 -1
+
+I (78821) hwj: 77957 47 23 18 40 1958 1 -72 1 1 0 5 5035 0 1 59 -1
+
+I (80732) hwj: 79867 47 23 18 40 1958 1 -72 1 1 0 5 5041 0 1 59 -1
+
+I (80925) link.heartbeat: hb t=80s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (82076) spykorbe: draw: 105 frames/10s scene avg=14391us max=15570us scale=321166us/s smooth
+
+I (82549) hwj: 81684 47 23 18 40 1958 1 -72 1 0 0 6 5240 0 1 59 -1
+
+I (84272) spykorbe: ram=48955 min=19071 block=23552 psram=2005916 stack=1340
+
+I (84273) spykorbe: n=100 peak_us=5279 pulse=0
+
+I (84458) hwj: 83594 47 23 18 40 1958 1 -72 1 0 0 2 2274 0 1 59 -1
+
+I (85929) link.heartbeat: hb t=85s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1957K tun rx+0/0B tx+0/0B drop+0
+
+I (86366) hwj: 85501 47 23 18 40 1958 1 -72 1 0 0 2 1816 0 1 59 -1
+
+I (88282) hwj: 87417 47 23 18 40 1958 1 -72 1 2 1 2 2045 0 1 59 -1
+
+I (90190) hwj: 89325 47 23 18 40 1958 1 -73 1 0 0 2 1833 0 1 59 -1
+
+I (90957) link.heartbeat: hb t=90s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (92099) hwj: 91234 47 23 18 40 1958 1 -72 1 0 0 2 2153 0 1 59 -1
+
+I (92111) spykorbe: draw: 105 frames/10s scene avg=14327us max=16330us scale=321423us/s smooth
+
+I (94007) hwj: 93143 47 23 18 40 1958 1 -69 1 0 0 2 1816 0 1 59 -1
+
+I (95907) hwj: 95043 47 23 18 40 1958 1 -70 1 0 0 2 1804 0 1 59 -1
+
+I (95976) link.heartbeat: hb t=95s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (97812) hwj: 96948 47 23 18 40 1958 1 -71 1 1 0 2 1815 0 1 59 -1
+
+I (99715) hwj: 98850 47 23 18 40 1958 1 -71 1 0 0 2 1814 0 1 59 -1
+
+I (99908) spykorbe: world skill -0.00 +0.00 +0.00 +0.00 +0.00 +0.39 -0.01 -0.00 +0.00 +0.00 +0.00 surprise=0.21
+
+I (100481) spykorbe: next_us=2131 next_ram=48955 next_psram=2005904
+
+I (100482) spykorbe: channel=0 mse_e12=20825718 hold_e12=20825718
+
+I (100483) spykorbe: channel=1 mse_e12=0 hold_e12=0
+
+I (100488) spykorbe: channel=2 mse_e12=0 hold_e12=0
+
+I (101027) link.heartbeat: hb t=100s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (101630) hwj: 100765 47 23 18 40 1958 1 -72 1 0 0 5 4709 0 1 59 -1
+
+I (102117) spykorbe: draw: 105 frames/10s scene avg=14319us max=15567us scale=321343us/s smooth
+
+I (103547) hwj: 102682 47 23 18 40 1958 1 -71 1 0 0 5 4662 0 1 59 -1
+
+I (105454) hwj: 104589 47 23 18 40 1958 1 -73 1 2 0 5 5053 0 1 59 -1
+
+I (106070) link.heartbeat: hb t=105s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1957K tun rx+0/0B tx+0/0B drop+0
+
+I (107366) hwj: 106502 47 23 18 40 1958 1 -72 1 0 0 5 4991 0 1 59 -1
+
+I (108709) spykorbe: ram=48955 min=19071 block=23552 psram=2005904 stack=1340
+
+I (108710) spykorbe: n=100 peak_us=5367 pulse=0
+
+I (109278) hwj: 108413 47 23 18 40 1958 1 -71 1 3 0 1 1788 0 1 59 -1
+
+I (111121) link.heartbeat: hb t=110s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (111179) hwj: 110314 47 23 18 40 1958 1 -72 1 0 0 2 1788 0 1 59 -1
+
+I (112142) spykorbe: draw: 105 frames/10s scene avg=14394us max=15329us scale=320331us/s smooth
+
+I (113086) hwj: 112221 47 23 18 40 1958 1 -71 1 0 0 2 2062 0 1 59 -1
+
+I (114996) hwj: 114131 47 23 18 40 1958 1 -71 1 0 0 2 1820 0 1 59 -1
+
+I (116151) link.heartbeat: hb t=115s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (116904) hwj: 116039 47 23 18 40 1958 1 -72 1 1 0 2 2392 0 1 60 -1
+
+I (118813) hwj: 117949 47 23 18 40 1958 1 -71 1 1 0 2 1810 0 1 60 -1
+
+I (120720) hwj: 119856 47 23 18 40 1958 1 -71 1 0 0 2 2114 0 1 59 -1
+
+I (121174) link.heartbeat: hb t=120s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1956K tun rx+0/0B tx+0/0B drop+0
+
+I (121361) muse_input: sleeping (auto-sleep)
+
+I (126197) link.heartbeat: hb t=125s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (128299) hwj: 127434 47 23 18 40 1958 1 -71 -1 1 0 0 0 0 1 56 -1
+
+I (131200) link.heartbeat: hb t=130s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (136203) link.heartbeat: hb t=135s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (137300) spykorbe: world skill -0.00 +0.00 +0.00 +0.00 +0.00 +0.34 -0.02 -0.00 +0.00 +0.00 +0.00 surprise=2.87
+
+I (138302) hwj: 137437 47 23 18 40 1958 1 -72 -1 1 0 0 0 0 1 55 -1
+
+I (141206) link.heartbeat: hb t=140s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (146209) link.heartbeat: hb t=145s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (148303) hwj: 147438 47 23 18 40 1958 1 -71 -1 2 0 0 0 0 1 55 -1
+
+I (151212) link.heartbeat: hb t=150s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (156215) link.heartbeat: hb t=155s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (158304) hwj: 157439 47 23 18 40 1958 1 -71 -1 1 0 0 0 0 1 55 -1
+
+I (161218) link.heartbeat: hb t=160s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (166221) link.heartbeat: hb t=165s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (168305) hwj: 167440 47 23 18 40 1958 1 -71 -1 1 0 0 0 0 1 54 -1
+
+I (171224) link.heartbeat: hb t=170s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (176227) link.heartbeat: hb t=175s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (178306) hwj: 177441 47 23 18 40 1958 1 -72 -1 5 0 0 0 0 1 54 -1
+
+I (181230) link.heartbeat: hb t=180s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+
+I (186233) link.heartbeat: hb t=185s setup=done wifi=up ws=up raw=up ble=off int=47K/23K min=18K dma=40K/23K psram=1958K tun rx+0/0B tx+0/0B drop+0
+

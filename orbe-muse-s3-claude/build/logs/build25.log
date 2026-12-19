@@ -1,0 +1,33 @@
+Activating ESP-IDF 6.0
+Setting IDF_PATH to '/home/videl/spykorbe-s3/idf'.
+* Checking python version ... 3.14.4
+* Checking python dependencies ... OK
+* Deactivating the current ESP-IDF environment (if any) ... OK
+* Establishing a new ESP-IDF environment ... OK
+* Identifying shell ... bash
+* Detecting outdated tools in system ... OK - no outdated tools found
+* Shell completion ... Autocompletion code generated
+ESP-IDF v6.0.3
+Workspace /dev/shm/aio.XgDZ2Y
+M5 tout-en-un applied
+plus2_m6: notes off, SNN interrupt, headset autopilot
+plus2_m6: headset button starts a call (BVRA 0/1)
+plus2_m6: speaker diagnostic counters
+plus2_m6: push-to-talk notes through the headset
+plus2_m6: headset not muted by the local speaker flag
+plus2_m6: HFP narrowband CVSD
+plus2_m6: note replies paced
+plus2_m6: headset mic -12 dB
+plus2_m6: headset voice at full Muse volume
+plus2_m6: reply ring 150 ms with prime
+plus2_m6: replies over A2DP, SCO for the mic only
+plus2_m6: shell turns freely, against the neurons
+plus2_m6: A2DP reply without the HFP link, mic gain 8/15
+plus2_m6: HFP outgoing sends whole voice packets only
+plus2_m6: SCO only while audio flows, mic from the press, no A2DP note reply
+plus2_m6: headset autopilot retries every 60 s
+plus2_m6: 4 s note backlog, upload-rate log
+plus2_m6: A2DP ring 500 ms, 250 ms head start, underrun count, -6 dB
+plus2_m6: autopilot routes over A2DP, no SCO
+plus2_m6: A2DP packet buffers 1296 B (was 4112)
+plus2_m6: SBC mono bitpool<=24, A2DP parked while Muse is silent

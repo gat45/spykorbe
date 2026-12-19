@@ -1,0 +1,111 @@
+{
+  "model_sha256": "027c7362c6b48bb01872fe7fecb55c703d6e8ccffa5f7080cca7fb84c4d26b09",
+  "corpus_sha256": "743722d08f1ccad03282cb9b0f9fef3809437a4b45b19bff18ad8b9d86fc2a71",
+  "tokens": 65184,
+  "head_mac": 98304,
+  "base": {
+    "bpb": 2.3169586706689325,
+    "top1": 0.1566948944526264,
+    "greedy_agreement": 1.0,
+    "logit_rmse": 0.0
+  },
+  "ranks": [
+    {
+      "rank": 16,
+      "head_mac": 17920,
+      "head_mac_reduction": 0.8177083333333334,
+      "additional_q4_bytes": 10080,
+      "fp32": {
+        "bpb": 2.473828836719597,
+        "top1": 0.13196489936180658,
+        "greedy_agreement": 0.4737665684830633,
+        "logit_rmse": 0.4965775863856261
+      },
+      "q4": {
+        "bpb": 2.4730591313893044,
+        "top1": 0.13418937162493863,
+        "greedy_agreement": 0.4889390034364261,
+        "logit_rmse": 0.5428493090858421
+      }
+    },
+    {
+      "rank": 32,
+      "head_mac": 35840,
+      "head_mac_reduction": 0.6354166666666667,
+      "additional_q4_bytes": 20160,
+      "fp32": {
+        "bpb": 2.411732922185535,
+        "top1": 0.14409977908689248,
+        "greedy_agreement": 0.6080479872361315,
+        "logit_rmse": 0.3897231395193513
+      },
+      "q4": {
+        "bpb": 2.4162243074656717,
+        "top1": 0.14190598919980363,
+        "greedy_agreement": 0.5860180412371134,
+        "logit_rmse": 0.4492047587127953
+      }
+    },
+    {
+      "rank": 48,
+      "head_mac": 53760,
+      "head_mac_reduction": 0.453125,
+      "additional_q4_bytes": 30240,
+      "fp32": {
+        "bpb": 2.3674523375269017,
+        "top1": 0.148303264604811,
+        "greedy_agreement": 0.6613892979872361,
+        "logit_rmse": 0.3040244784450462
+      },
+      "q4": {
+        "bpb": 2.3755295336015174,
+        "top1": 0.14520434462444773,
+        "greedy_agreement": 0.616439617083947,
+        "logit_rmse": 0.38243672494068354
+      }
+    },
+    {
+      "rank": 64,
+      "head_mac": 71680,
+      "head_mac_reduction": 0.27083333333333337,
+      "additional_q4_bytes": 40320,
+      "fp32": {
+        "bpb": 2.342676167478033,
+        "top1": 0.15077319587628865,
+        "greedy_agreement": 0.7775987972508591,
+        "logit_rmse": 0.21696852758875856
+      },
+      "q4": {
+        "bpb": 2.3513460381276885,
+        "top1": 0.14758222876779578,
+        "greedy_agreement": 0.6907830142366225,
+        "logit_rmse": 0.3197297496582666
+      }
+    },
+    {
+      "rank": 80,
+      "head_mac": 89600,
+      "head_mac_reduction": 0.08854166666666663,
+      "additional_q4_bytes": 50400,
+      "fp32": {
+        "bpb": 2.3264057540286127,
+        "top1": 0.15414825724104075,
+        "greedy_agreement": 0.8619139666175749,
+        "logit_rmse": 0.13971295411254347
+      },
+      "q4": {
+        "bpb": 2.335547840744023,
+        "top1": 0.15287493863524793,
+        "greedy_agreement": 0.7558603338242513,
+        "logit_rmse": 0.27488738684021097
+      }
+    }
+  ],
+  "note": "diagnostic on reused corpus; factorized output is separate from unchanged input embedding; extra storage rather than savings unless jointly retrained/tied",
+  "w4a8_simulated": {
+    "bpb": 2.316936134545919,
+    "top1": 0.1568176239567992,
+    "greedy_agreement": 0.9935260186548847,
+    "logit_rmse": 0.00807957718325942
+  }
+}

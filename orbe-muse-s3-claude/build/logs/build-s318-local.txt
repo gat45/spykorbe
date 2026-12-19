@@ -1,0 +1,48 @@
+Activating ESP-IDF 6.0
+Setting IDF_PATH to '/home/videl/spykorbe-s3/idf'.
+* Checking python version ... 3.14.4
+* Checking python dependencies ... OK
+* Deactivating the current ESP-IDF environment (if any) ... OK
+* Establishing a new ESP-IDF environment ... OK
+* Identifying shell ... bash
+* Detecting outdated tools in system ... OK - no outdated tools found
+* Shell completion ... Autocompletion code generated
+SDK /dev/shm/s318l.2TyVgl
+error: patch failed: esp32/AGENTS.md:70
+error: esp32/AGENTS.md: patch does not apply
+error: patch failed: esp32/README.md:154
+error: esp32/README.md: patch does not apply
+error: patch failed: esp32/components/muse/CMakeLists.txt:42
+error: esp32/components/muse/CMakeLists.txt: patch does not apply
+error: patch failed: esp32/components/muse/Kconfig:105
+error: esp32/components/muse/Kconfig: patch does not apply
+error: patch failed: esp32/components/muse/muse_app.c:51
+error: esp32/components/muse/muse_app.c: patch does not apply
+error: patch failed: esp32/components/muse/muse_ble.c:32
+error: esp32/components/muse/muse_ble.c: patch does not apply
+error: patch failed: esp32/components/muse/muse_input.c:669
+error: esp32/components/muse/muse_input.c: patch does not apply
+error: patch failed: esp32/components/muse/muse_settings.c:44
+error: esp32/components/muse/muse_settings.c: patch does not apply
+error: patch failed: esp32/components/muse/muse_settings.h:45
+error: esp32/components/muse/muse_settings.h: patch does not apply
+error: patch failed: esp32/components/muse/muse_settings_ui.c:38
+error: esp32/components/muse/muse_settings_ui.c: patch does not apply
+error: patch failed: esp32/components/muse/muse_ui.c:1196
+error: esp32/components/muse/muse_ui.c: patch does not apply
+error: patch failed: esp32/components/muse/muse_voice.c:52
+error: esp32/components/muse/muse_voice.c: patch does not apply
+error: patch failed: esp32/main/app.c:73
+error: esp32/main/app.c: patch does not apply
+error: patch failed: esp32/main/muse_glue.c:371
+error: esp32/main/muse_glue.c: patch does not apply
+Traceback (most recent call last):
+  File "/mnt/h/memllm/muse-spyke-orbe-claude/firmware/esp32s3/openai_local.py", line 24, in <module>
+    edit(kc, 'depends on SPIRAM && (MUSE_BOARD_WAVESHARE_S3_175C || MUSE_BOARD_WAVESHARE_S3_175)',
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         'depends on SPIRAM && (MUSE_BOARD_WAVESHARE_S3_175C || MUSE_BOARD_WAVESHARE_S3_175 || MUSE_BOARD_WAVESHARE_S3_18)')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/h/memllm/muse-spyke-orbe-claude/firmware/esp32s3/openai_local.py", line 20, in edit
+    assert text.count(old) == count, f'{path.name}: {old!r} found {text.count(old)}x'
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Kconfig: 'depends on SPIRAM && (MUSE_BOARD_WAVESHARE_S3_175C || MUSE_BOARD_WAVESHARE_S3_175)' found 0x

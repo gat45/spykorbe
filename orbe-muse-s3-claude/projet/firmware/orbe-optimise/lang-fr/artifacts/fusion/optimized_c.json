@@ -1,0 +1,70 @@
+[
+  {
+    "bits": 4,
+    "kv_fp16": false,
+    "params": 380560,
+    "packed_bytes": 223360,
+    "context_bytes": 78568,
+    "logits_bytes": 4096,
+    "tokens": 160,
+    "top1_matches": 160,
+    "route_matches": 160,
+    "max_abs_error": 4.291534423828125e-06,
+    "host_median_us": 482.6245,
+    "host_p95_us": 780.73595,
+    "host_tokens_s": 1892.7153349630007
+  },
+  {
+    "bits": 4,
+    "kv_fp16": true,
+    "params": 380560,
+    "packed_bytes": 223360,
+    "context_bytes": 41704,
+    "logits_bytes": 4096,
+    "tokens": 160,
+    "top1_matches": 160,
+    "route_matches": 160,
+    "max_abs_error": 6.996840238571167e-05,
+    "host_median_us": 528.6385,
+    "host_p95_us": 1106.0458,
+    "host_tokens_s": 1548.094392075475,
+    "heldout": {
+      "bpt": 6.481096729944977,
+      "bpb": 2.3134630950201984,
+      "top1": 0.15798355424644084,
+      "tokens": 65184,
+      "bytes": 182611,
+      "eval_tokens_s": 39110.44218452857
+    }
+  },
+  {
+    "bits": 4,
+    "kv_fp16": false,
+    "params": 325152,
+    "packed_bytes": 191808,
+    "context_bytes": 78568,
+    "logits_bytes": 4096,
+    "tokens": 160,
+    "top1_matches": 160,
+    "route_matches": 160,
+    "max_abs_error": 4.291534423828125e-06,
+    "host_median_us": 493.1285,
+    "host_p95_us": 902.3945499999998,
+    "host_tokens_s": 1733.5438635678445
+  },
+  {
+    "bits": 4,
+    "kv_fp16": true,
+    "params": 325152,
+    "packed_bytes": 191808,
+    "context_bytes": 41704,
+    "logits_bytes": 4096,
+    "tokens": 160,
+    "top1_matches": 160,
+    "route_matches": 160,
+    "max_abs_error": 0.0001590251922607422,
+    "host_median_us": 499.425,
+    "host_p95_us": 804.2239,
+    "host_tokens_s": 1720.807852605494
+  }
+]

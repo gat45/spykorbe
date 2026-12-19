@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "experts": [
+    {
+      "name": "mlp",
+      "file": "mlp.bin",
+      "bytes": 25612,
+      "meta": {
+        "type": "mlp",
+        "bits": 8,
+        "params": 25600,
+        "shapes": [
+          [
+            256,
+            12
+          ],
+          [
+            96,
+            64
+          ],
+          [
+            64,
+            256
+          ]
+        ]
+      }
+    },
+    {
+      "name": "gru",
+      "file": "gru.bin",
+      "bytes": 42688,
+      "meta": {
+        "type": "gru",
+        "bits": 8,
+        "params": 42640,
+        "vocab": 512,
+        "emb": 16,
+        "hid": 48,
+        "names": [
+          "E",
+          "Wz",
+          "Uz",
+          "bz",
+          "Wr",
+          "Ur",
+          "br",
+          "Wn",
+          "Un",
+          "bn",
+          "Wo",
+          "bo"
+        ]
+      }
+    },
+    {
+      "name": "transformer",
+      "file": "transformer.bin",
+      "bytes": 340958,
+      "meta": {
+        "type": "transformer",
+        "bits": 8,
+        "params": 327840,
+        "T": 64,
+        "d": 96,
+        "L": 3,
+        "H": 4,
+        "F": 192,
+        "V": 1024
+      }
+    }
+  ]
+}

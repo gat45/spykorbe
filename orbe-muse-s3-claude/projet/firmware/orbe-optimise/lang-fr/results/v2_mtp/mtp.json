@@ -1,0 +1,16 @@
+{
+  "corpus_sha256": "743722d08f1ccad03282cb9b0f9fef3809437a4b45b19bff18ad8b9d86fc2a71",
+  "rank": 8,
+  "params": 512,
+  "q4_bytes": 320,
+  "test_tokens": 31875,
+  "second_token_top1": 0.2175058823529412,
+  "second_token_bpt": 4.314887421018937,
+  "greedy_acceptance": 0.3984375,
+  "accepted": 408,
+  "verified": 1024,
+  "first_target_top1": 0.3544921875,
+  "extra_head_mac": 8832,
+  "target_head_mac": 8320,
+  "note": "Frozen target, independent t+2 head, Q4 draft; no parallel verify runtime, no speedup claimed."
+}

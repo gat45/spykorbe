@@ -1,0 +1,209 @@
+{
+  "env": {
+    "python": "3.14.2",
+    "numpy": "2.4.4"
+  },
+  "bpe": {
+    "vocab": 512,
+    "merges": 256,
+    "test_units": {
+      "256": 10558,
+      "512": 4721,
+      "1024": 3632,
+      "2048": 3100
+    }
+  },
+  "mlp": {
+    "bigram_bits": 3.323597504839164,
+    "seeds": {
+      "0": {
+        "fp32_bits": 2.578080892562866,
+        "fp32_top1": 0.47184577209391104,
+        "q8_bits": 2.579172134399414,
+        "q8_top1": 0.47184577209391104,
+        "q4_bits": 2.863903522491455,
+        "q4_top1": 0.42174079022714256,
+        "q2_bits": 7.7236456871032715,
+        "q2_top1": 0.026531780874212638,
+        "sha256": "50132497ccd77ef07a018e958a0c5f6821875b73c07dd9a7236ab9bb8f814f70",
+        "bytes": 25612,
+        "seconds": 3.01
+      },
+      "1": {
+        "fp32_bits": 2.587775468826294,
+        "fp32_top1": 0.4782401221607177,
+        "q8_bits": 2.5908708572387695,
+        "q8_top1": 0.47518610421836227,
+        "q4_bits": 2.8518619537353516,
+        "q4_top1": 0.41964115289177323,
+        "q2_bits": 7.6991963386535645,
+        "q2_top1": 0.04581026913533117,
+        "sha256": "149f0fc0e61577f820a61fe1dc74be53394ba2fdd87977540ab21de3e7d54783",
+        "bytes": 25612,
+        "seconds": 2.62
+      },
+      "2": {
+        "fp32_bits": 2.526010274887085,
+        "fp32_top1": 0.48654323344149647,
+        "q8_bits": 2.528353214263916,
+        "q8_top1": 0.4862569192594006,
+        "q4_bits": 2.8325650691986084,
+        "q4_top1": 0.43013933956861994,
+        "q2_bits": 7.697319030761719,
+        "q2_top1": 0.051822866959343385,
+        "sha256": "21aae002fa05112740708256718822d1028d50311bac307f1f282dc9b04a1153",
+        "bytes": 25612,
+        "seconds": 2.76
+      }
+    }
+  },
+  "router": {
+    "char": 19,
+    "language": 6,
+    "lexical": 7,
+    "char+language+lexical": 21,
+    "errors": [
+      [
+        "bonne nuit",
+        "recherche"
+      ],
+      [
+        "ouvre la porte",
+        "batterie"
+      ],
+      [
+        "joue de la musique",
+        "calcul"
+      ]
+    ]
+  },
+  "gru": {
+    "vocab": 512,
+    "params": 42640,
+    "epochs": 12,
+    "seconds": 6.15,
+    "train_bits_per_token": 4.59245491027832,
+    "test_bits_per_token": 5.110509395599365,
+    "test_top1": 0.22930743243243243,
+    "q8_test_bits_per_token": 5.11143159866333,
+    "test_bits_per_byte_fp32": 2.290501516783569,
+    "test_bits_per_byte_q8": 2.2909148430008366,
+    "train_bytes": 78006,
+    "test_bytes": 10578,
+    "greedy_sample": "Le petit chatu friss.\n\nLe macoup, il y avait une petite fille nommée L'avoir s'est.\n\nLe macoup,",
+    "sampled": "Le petit chat sau safin, alors qu'ilures et demander et tellement s'est, Oil que que vu et Fin, la atpide propon, je pasyait, bouique de Jer",
+    "bytes": 42461,
+    "sha256": "81b11f8290355d72af6af2869f2977f5cb809156bf2e31567373f4862ed21aa0"
+  },
+  "temporal": {
+    "snn_simple": {
+      "8": {
+        "fp32": [
+          1161,
+          7,
+          12
+        ],
+        "q8": [
+          1159,
+          7,
+          15
+        ]
+      },
+      "16": {
+        "fp32": [
+          1049,
+          10,
+          58
+        ],
+        "q8": [
+          1049,
+          7,
+          80
+        ]
+      }
+    },
+    "tanh_simple": {
+      "8": {
+        "fp32": [
+          1199,
+          0,
+          0
+        ],
+        "q8": [
+          1199,
+          0,
+          0
+        ]
+      },
+      "16": {
+        "fp32": [
+          1181,
+          0,
+          19
+        ],
+        "q8": [
+          1199,
+          0,
+          1
+        ]
+      }
+    },
+    "snn_mixte": {
+      "8": {
+        "fp32": [
+          1148,
+          21,
+          3
+        ],
+        "q8": [
+          1148,
+          21,
+          4
+        ]
+      },
+      "16": {
+        "fp32": [
+          1121,
+          24,
+          2
+        ],
+        "q8": [
+          1115,
+          21,
+          5
+        ]
+      }
+    },
+    "tanh_mixte": {
+      "8": {
+        "fp32": [
+          1198,
+          1,
+          0
+        ],
+        "q8": [
+          1198,
+          1,
+          0
+        ]
+      },
+      "16": {
+        "fp32": [
+          1200,
+          0,
+          0
+        ],
+        "q8": [
+          1200,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "export_c": {
+    "mlp": "MLP C ok : 32/32 argmax, ecart logit max=3.8147e-06",
+    "gru": "GRU C ok : 16/16 tokens, ecart logit final max=1.90735e-06"
+  },
+  "seconds_total": 51.71
+}

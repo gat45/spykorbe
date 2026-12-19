@@ -1,0 +1,44 @@
+{
+  "tokens": 65184,
+  "layers": [
+    {
+      "layer_index_in_moe_order": 0,
+      "counts": [
+        16509,
+        13207,
+        18295,
+        17173
+      ],
+      "entropy_bits": 1.9899141093204695,
+      "adjacent_same_in_window": 0.32034775998859805,
+      "cache": [
+        {
+          "slots": 1,
+          "hits": 20691,
+          "misses": 44493,
+          "hit_rate": 0.3174245213549337
+        },
+        {
+          "slots": 2,
+          "hits": 36783,
+          "misses": 28401,
+          "hit_rate": 0.5642949189985272
+        },
+        {
+          "slots": 3,
+          "hits": 52059,
+          "misses": 13125,
+          "hit_rate": 0.7986469072164949
+        },
+        {
+          "slots": 4,
+          "hits": 65180,
+          "misses": 4,
+          "hit_rate": 0.9999386352479136
+        }
+      ]
+    }
+  ],
+  "corpus_sha256": "743722d08f1ccad03282cb9b0f9fef3809437a4b45b19bff18ad8b9d86fc2a71",
+  "note": "persistent LRU across windows; no shared-weight/cache/IO cost; teacher-forced; no hardware"
+}

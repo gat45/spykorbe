@@ -1,0 +1,25 @@
+I (54306) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (54307) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 47 ms, last session offered
+E (54370) link.noise_ctrl: upgrade rejected: status 502
+W (54372) link.ble: plaintext status suppressed: ws_refresh_needed
+W (54373) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+I (54378) link.noise_ctrl: reconnect in 8059 ms (last session 112 ms)
+I (54378) link.app: refreshing VM credentials and reconnecting
+I (55166) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+I (55167) link.vm_api: 1 VMs found
+I (55168) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (55170) link.noise_ctrl: stopping existing session before reconnect
+I (55385) link.stack: noise_ctrl stack high water mark: 7304 bytes free
+I (55446) link.app: connecting to VM 97d7408f-ec56-4779-8801-b612dfe67ee0
+I (55447) link.stack: vm_auth_rfsh stack high water mark: 3464 bytes free
+I (55495) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (55496) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 49 ms, last session offered
+E (55561) link.noise_ctrl: upgrade rejected: status 502
+I (55565) link.noise_ctrl: reconnect in 2476 ms (last session 119 ms)
+I (55566) link.stack: noise_ctrl stack high water mark: 7400 bytes free
+I (57081) link.heartbeat: hb t=56s setup=done wifi=up ws=down raw=down ble=off int=57K/22K min=20K dma=49K/22K psram=3406K tun rx+0/0B tx+0/0B drop+0
+I (57105) hwj: 56248 57 22 20 49 3406 1 -78 -1 7 0 0 0 0 1 52
+I (58107) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+I (58108) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=97d7408f-ec56-4779-8801-b612dfe67ee0) in 63 ms, last session offered
+E (58172) link.noise_ctrl: upgrade rejected: status 502
+I (58174) link.noise_ctrl: reconnect in 4532 ms (last session 129 ms)

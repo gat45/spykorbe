@@ -1,0 +1,476 @@
+
+=== port open 10:40:51
+I (289) esp_image: segment 1: paddr=000af8e4 vaddr=3ffbdb60 size=00734h (  1844) load
+
+I (290) esp_image: segment 2: paddr=000b0020 vaddr=400d0020 size=20029ch (2097820) map
+
+I (922) esp_image: segment 3: paddr=002b02c4 vaddr=3ffbe294 size=066ech ( 26348) load
+
+I (931) esp_image: segment 4: paddr=002b69b8 vaddr=40080000 size=1e550h (124240) load
+
+I (975) esp_image: segment 5: paddr=002d4f10 vaddr=50000484 size=0008ch (   140) load
+
+I (975) esp_image: segment 6: paddr=002d4fa4 vaddr=00000000 size=0b02ch ( 45100) 
+
+I (1008) boot: Loaded app from partition at offset 0x20000
+
+I (1008) boot: Disabling RNG early entropy source...
+
+I (1019) quad_psram: This chip is ESP32-PICO-V3-02
+
+I (1019) esp_psram: Found 2MB PSRAM device
+
+I (1019) esp_psram: Speed: 80MHz
+
+I (1020) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.
+
+I (1027) cpu_start: Multicore app
+
+I (1048) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+
+I (1048) cpu_start: Pro cpu start user code
+
+I (1048) cpu_start: cpu freq: 240000000 Hz
+
+I (1051) app_init: Application information:
+
+I (1054) app_init: Project name:     muse-gadget
+
+I (1059) app_init: App version:      1.0.0+nogit
+
+I (1063) app_init: Compile time:     Dec 17 2026 10:38:12
+
+I (1068) app_init: ELF file SHA256:  7279e7997...
+
+I (1073) app_init: ESP-IDF:          v6.0.3
+
+I (1077) efuse_init: Min chip rev:     v3.0
+
+I (1081) efuse_init: Max chip rev:     v3.99 
+
+I (1085) efuse_init: Chip rev:         v3.1
+
+I (1089) heap_init: Initializing. RAM available for dynamic allocation:
+
+I (1095) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM
+
+I (1100) heap_init: At 3FFB6BF8 len 00001408 (5 KiB): DRAM
+
+I (1105) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM
+
+I (1111) heap_init: At 3FFCB128 len 00014ED8 (83 KiB): DRAM
+
+I (1116) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+
+I (1121) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+
+I (1127) heap_init: At 4009E550 len 00001AB0 (6 KiB): IRAM
+
+I (1133) esp_psram: Adding pool of 1900K of PSRAM memory to heap allocator
+
+I (1140) spi_flash: detected chip: generic
+
+I (1143) spi_flash: flash io: dio
+
+I (1153) coexist: coex firmware version: a830d28
+
+I (1154) main_task: Started on CPU0
+
+I (1154) esp_psram: Reserving pool of 64K of internal memory for DMA/internal allocations
+
+I (1161) main_task: Calling app_main()
+
+I (1165) link.main: Muse Gadget starting
+
+I (1168) link.main: boot: power-on; raw 0x01/0x0e
+
+I (1173) link.config: NVS encryption not compiled in
+
+I (1177) link.config: NVS mode: plaintext
+
+I (1197) link.identity: node_id=gadget-1721a4 ble_name=MuseGadget-1721A4
+
+I (1198) link.app: ====== Muse Gadget ======
+
+I (1198) link.app:   Node:     gadget-1721a4
+
+I (1201) link.app:   Version:  1.0.0+nogit
+
+I (1202) muse: board: M5Stack StickC Plus2
+
+I (1204) link.app:   Serial:   00000000000000
+
+I (1211) muse_settings: vol 100 (speaker off), mic 30 dB, bright 100, sleep 120s, wifi on (network saved by Link), ble off, muse no token
+
+I (1212) link.app:   Colour:   WHITE
+
+@power.saved {"boot":"power on","uptime":3601,"battery_boots":28,"started":true,"running":true,"secs":3600,"battery_pct":[100,100],"battery_mv":[4244,4252],"screen_off":96.6,"resting":0.0,"slept":null,"sleeps":0,"busy":null,"heap":{"free":30539,"largest":20480,"min":26364,"resting_min":null,"cpu_pd":false}}
+
+I (1228) link.app:   Region:   USA
+
+I (1255) muse_ui: avatar accents aren't the standard ones: the turn dot shows over the face too
+
+I (1258) link.app:   Verify:   NO FUSE DRIVER
+
+I (1270) link.app:   SDK token:  48 chars, sha256 44840880
+
+I (1276) link.app: ========================
+
+I (1279) link.pairing: community pairing: no manufacturer attestation
+
+I (1286) link.led: LED status ready: Muse display
+
+I (1290) link.app: HEAP after config+id       int=  189K/  108K  dma=  183K/  108K  psram= 1862K
+
+I (1302) wifi:wifi driver task: 3ffd20d4, prio:23, stack:6656, core=1
+
+I (1306) wifi:wifi firmware version: da143fa
+
+I (1309) wifi:wifi certification version: v7.0
+
+I (1313) wifi:config NVS flash: disabled
+
+I (1316) wifi:config nano formatting: disabled
+
+I (1321) wifi:Init data frame dynamic rx buffer num: 32
+
+I (1326) wifi:Init static rx mgmt buffer num: 5
+
+I (1330) wifi:Init management short buffer num: 32
+
+I (1334) wifi:Init static tx buffer num: 8
+
+I (1339) wifi:Init tx cache buffer num: 32
+
+I (1342) wifi:Init static rx buffer size: 1600
+
+I (1346) wifi:Init static rx buffer num: 8
+
+I (1350) wifi:Init dynamic rx buffer num: 32
+
+I (1355) wifi_init: rx ba win: 16
+
+I (1357) wifi_init: accept mbox: 6
+
+I (1360) wifi_init: tcpip mbox: 64
+
+I (1363) wifi_init: udp mbox: 64
+
+I (1366) wifi_init: tcp mbox: 64
+
+I (1369) wifi_init: tcp tx win: 16384
+
+I (1372) wifi_init: tcp rx win: 16384
+
+I (1376) wifi_init: tcp mss: 1200
+
+I (1379) wifi_init: WiFi/LWIP prefer SPIRAM
+
+I (1383) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+
+I (1454) wifi:mode : sta (MAC)
+
+I (1455) wifi:enable tsf
+
+I (1456) wifi:Set ps type: 0, coexist: 0
+
+
+
+I (1457) link.wifi: WIFI STA MAC: MAC
+
+I (1458) link.app: HEAP after wifi_mgr_init   int=  133K/  108K  dma=  126K/  108K  psram= 1798K
+
+I (1458) esp_lvgl:adapter: LVGL adapter initialized successfully
+
+I (1478) esp_lvgl:adapter: LVGL task started successfully
+
+I (1487) link.app: HEAP after noise_ctrl_init  int=   94K/   80K  dma=   88K/   80K  psram= 1791K
+
+I (1499) link.app: saved wifi channel available; skipping boot scan
+
+I (1499) link.app: HEAP boot scan skipped     int=   90K/   80K  dma=   84K/   80K  psram= 1791K
+
+[Warn]	(0.043, +43)	 lv_obj_remove_flag: I (1503) link.app: BLE setup disabled; long-press reset to pair again
+
+Deprecated: use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). lv_obj.c:447
+
+I (1513) BTDM_INIT: BT controller compile version [4a0f94d]
+
+I (1528) BTDM_INIT: Using main XTAL as clock source
+
+[Warn]	(0.070, +27)	 lv_obj_add_flag: Deprecated: use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). lv_obj.c:395
+
+I (1533) BTDM_INIT: Bluetooth MAC: MAC
+
+[Warn]	(0.087, +17)	 l_obj_has_flag: Deprecated: use the dedicated lv_obj_is_<flag>() getters instead, e.g. lv_obj_is_hidden(obj). lv_obj.c:861
+
+I (1555) wifi:Coexist!!! Wi-Fi station would only keep waked when available
+
+
+
+[Warn]	(0.096, +9)	 lv_obj_set_flag: Deprecated: use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, en). lv_obj.c:495
+
+I (1636) muse_ui: UI up: 135x240, 128 px Muse, 40 ms frames
+
+I (1636) muse: UI built: free internal 73791
+
+I (1639) muse_battery: on battery at 100% (4248 mV): measuring
+
+I (1642) board: local audio disabled: no PDM, buzzer low
+
+I (1646) Adev_Codec: Open codec device OK
+
+I (1650) Adev_Codec: Open codec device OK
+
+I (1654) muse_audio: speaker speech chain on
+
+I (1667) muse_audio: audio ready: 16000 Hz, 2 ch, vol 100, mic gain 30 dB
+
+I (1710) muse_call: orb_call ready=1 psram=1231732 largest=1212416
+
+I (1720) muse: ready: free heap 58359 internal, 1182576 psram
+
+I (1723) link.stack: muse_boot stack high water mark: 5972 bytes free
+
+I (1775) spykorbe: memory restored n=100
+
+I (1778) spykorbe: world restored
+
+I (1781) spykorbe: world phase=1 next=1 evidence=4067 used=0 ram=51931 dma=51200 ext=1183396 block=1179648 cost=1808
+
+I (1882) muse_ui: top row: muted icon on
+
+I (2019) bt_core: controller dual mode (phone setup)
+
+I (2025) link.stack: nimble_host stack high water mark: 4660 bytes free
+
+I (2034) nimble_compat: GATT table up: 2 services, 4 characteristics
+
+I (2039) link.ble: controller LL version 0x08
+
+I (2042) link.app: HEAP after ble_start       int=   40K/   32K  dma=   34K/   32K  psram= 1149K
+
+I (2045) link.app: found provisioned creds in NVS, reconnecting (first: Freebox)
+
+I (2067) link.wifi: starting wifi scan (ch=6)...
+
+I (2272) link.wifi: scan complete, 2 APs found
+
+I (2276) link.wifi: scan: 2 records -> 2 unique SSIDs
+
+I (2277) link.app: joining saved network Freebox
+
+I (2277) link.wifi: using cached BSSID SSID ch6 (rssi -64)
+
+I (2472) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+
+I (2474) wifi:state: init -> auth (0xb0)
+
+I (2642) wifi:state: auth -> assoc (0x0)
+
+I (2653) wifi:state: assoc -> run (0x10)
+
+I (2677) wifi:connected with SSID, aid = 4, channel 6, BW20, bssid = MAC
+
+I (2679) wifi:security: WPA2-PSK, phy: bgn, rssi: -64, cipher(pairwise:0x3, group:0x3), pmf:0
+
+I (2692) wifi:pm start, type: 0
+
+
+
+I (2693) wifi:dp: 1, bi: 122880, li: 8, scale listen interval from 1024000 us to 983040 us
+
+I (2766) wifi:AP's beacon interval = 122880 us, DTIM period = 2
+
+I (3305) wifi:<ba-add>idx:0 (ifx:0, MAC), tid:0, ssn:0, winSize:64
+
+I (3401) muse_audio: self-test @ 30 dB: mic L -100.0 dBFS (peak 0, dc 0), R -100.0 dBFS (peak 0, dc 0), corr 0.00
+
+I (3403) muse_audio: self-test: capture 11569 Hz, playback 15968 Hz (expected 16000)
+
+I (3416) wifi:Set ps type: 1, coexist: 0
+
+
+
+I (5602) esp_netif_handlers: sta ip: IP, mask: IP, gw: IP
+
+I (5604) link.wifi: got IP IP
+
+I (5608) link.app: found device credentials in NVS, fetching leased VM
+
+I (6735) link.vm_api: HTTP 200, 1528 bytes (attempt 1)
+
+I (6739) link.vm_api: 1 VMs found
+
+I (6741) link.app: connecting to VM <m>
+
+I (6766) link.app: connecting to VM <m>
+
+I (6793) link.stack: muse_keep stack high water mark: 4408 bytes free
+
+W (6792) link.app: device token maintenance blocked; another setup operation is active
+
+I (6800) link.heartbeat: hb t=5s setup=done wifi=up ws=down raw=down ble=off int=27K/20K min=26K dma=21K/20K psram=1129K tun rx+0/0B tx+0/0B drop+0
+
+I (6828) link.stack: main stack high water mark: 3496 bytes free
+
+W (6830) link.app: device token maintenance blocked; another setup operation is active
+
+I (6844) link.heartbeat: hb t=5s setup=done wifi=up ws=down raw=down ble=off int=26K/20K min=26K dma=20K/20K psram=1056K tun rx+0/0B tx+0/0B drop+0
+
+I (7802) link.stack: muse_keep stack high water mark: 4328 bytes free
+
+I (8206) link.noise_ctrl: TLS session kept for resumption: 180 B of internal RAM
+
+I (8207) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 1444 ms
+
+I (8940) link.vm_api: HTTP 200, 1528 bytes (attempt 1)
+
+I (8943) link.vm_api: 1 VMs found
+
+I (8946) muse_chat_session: VM <m> (<m>) via device account, keyless
+
+I (8949) link.stack: muse_vm stack high water mark: 3712 bytes free
+
+I (9027) link.noise_ctrl: WebSocket upgraded to /v1/noise
+
+I (9153) link.noise_ctrl: handshake msg1 sent (32 bytes)
+
+I (9409) link.noise_ctrl: handshake msg2 received (132 bytes)
+
+I (9561) link.noise_ctrl: handshake msg3 sent (64 bytes), session established
+
+I (9573) link.noise_ctrl: opened POST /api/gadget/control stream
+
+W (9589) link.ble: plaintext status suppressed: ws_connected
+
+I (9590) link.app: control WebSocket connected
+
+I (9596) link.tun: NAPT enabled on tunnel netif
+
+I (9597) link.tun: tunnel netif up: ip=IP mtu=1280 idx=2
+
+I (9618) link.noise_ctrl: sent link.register (2817 bytes)
+
+I (9621) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (9910) link.noise_ctrl: got response status=200 on stream 1
+
+I (9922) link.noise_ctrl: link.register acked; tunnel may open
+
+I (9930) link.noise_ctrl: sent link.heartbeat (27 bytes)
+
+I (9938) link.noise_tun: tunnel stream open (stream 2)
+
+I (10164) link.noise_ctrl: got response status=200 on stream 2
+
+I (10437) muse_chat_session: TLS in 1476 ms
+
+I (10532) link.app: OTA image validated (control WS up)
+
+I (10534) link.stack: ota_verify stack high water mark: 2812 bytes free
+
+I (11814) muse_chat_session: stream 1: POST /chat/subscribe
+
+I (11816) muse_chat_session: connected to VM <m> in 2854 ms (tls 1477, upgrade 697, noise 670, subscribe 8)
+
+I (11854) link.heartbeat: hb t=10s setup=done wifi=up ws=up raw=up ble=off int=36K/20K min=25K dma=30K/20K psram=131K tun rx+0/0B tx+0/0B drop+0
+
+I (16173) link.main: boot: power-on; raw 0x01/0x0e
+
+I (16864) link.heartbeat: hb t=15s setup=done wifi=up ws=up raw=up ble=off int=36K/20K min=25K dma=30K/20K psram=136K tun rx+0/0B tx+0/0B drop+0
+
+I (17450) spykorbe: ram=30783 min=19748 block=20480 psram=139828 stack=1816
+
+I (17452) spykorbe: n=100 peak_us=55976 pulse=0
+
+I (17568) spykorbe: next_us=3772 next_ram=30815 next_psram=140179
+
+I (17569) spykorbe: channel=0 mse_e12=12493596672 hold_e12=12319894528
+
+I (17570) spykorbe: channel=1 mse_e12=14237042 hold_e12=13605015
+
+I (17582) spykorbe: channel=2 mse_e12=574292928 hold_e12=566441024
+
+I (18547) spykorbe: world phase=1 next=1 evidence=2147 used=16 ram=30783 dma=20480 ext=139828 block=102400 cost=13982
+
+I (18549) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (18561) spykorbe: world metric=0 mae=1652 hold=1474
+
+I (18562) spykorbe: world metric=1 mae=1401 hold=1192
+
+I (18563) spykorbe: world metric=2 mae=83393 hold=74321
+
+I (18575) spykorbe: world metric=3 mae=80608 hold=71712
+
+I (18576) spykorbe: world metric=4 mae=7614 hold=11334
+
+I (21238) headset: stage=0 link=0 audio=0 pcm=0 dropped=0 free=26475 block=20480 psram=139828
+
+I (21242) headset: stage=0 link=0 audio=0 pcm=0 dropped=0 free=25543 block=20480 psram=139800
+
+I (21245) headset: autopilot: waiting for the radio
+
+W (21261) BT_BTC: A2DP Enable without AVRC
+
+I (21277) headset: 0 stored [0731]
+
+I (21280) headset: ready=1 | b stored | s scan | 0-9 connect | h headset mic | p A2DP | x disconnect | m memory
+
+W (21286) BT_APPL: reset flags
+
+I (21303) headset: link=1
+
+I (21870) link.heartbeat: hb t=20s setup=done wifi=up ws=up raw=up ble=off int=28K/20K min=25K dma=22K/20K psram=132K tun rx+0/0B tx+0/0B drop+0
+
+W (26415) BT_SDP: SDP - Rcvd conn cnf with error: 0x4  CID 0x40
+
+
+
+W (26417) BT_HCI: hcif conn complete: hdl 0xfff, st 0x4
+
+W (26419) BT_BTC: BTA_AV_OPEN_EVT::FAILED status: 2
+
+
+
+I (26440) headset: link=0
+
+I (26440) headset: disconnect reason=0
+
+I (26886) link.heartbeat: hb t=25s setup=done wifi=up ws=up raw=up ble=off int=29K/20K min=25K dma=23K/20K psram=133K tun rx+0/0B tx+0/0B drop+0
+
+I (31826) spykorbe: memory commit=ESP_OK
+
+I (31835) spykorbe: world save=ESP_OK
+
+I (31899) link.heartbeat: hb t=30s setup=done wifi=up ws=up raw=up ble=off int=29K/20K min=25K dma=23K/20K psram=133K tun rx+0/0B tx+0/0B drop+0
+
+I (33171) spykorbe: ram=23871 min=19748 block=20480 psram=136848 stack=1752
+
+I (33173) spykorbe: n=100 peak_us=24461 pulse=0
+
+I (33282) spykorbe: next_us=19472 next_ram=23882 next_psram=137911
+
+I (33283) spykorbe: channel=0 mse_e12=4017038336 hold_e12=4427863040
+
+I (33284) spykorbe: channel=1 mse_e12=1142045 hold_e12=1088002
+
+I (33296) spykorbe: channel=2 mse_e12=347128 hold_e12=28629
+
+I (34267) spykorbe: world phase=1 next=1 evidence=2275 used=16 ram=23871 dma=20480 ext=136848 block=102400 cost=7733
+
+I (34269) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (34281) spykorbe: world metric=0 mae=544 hold=544
+
+I (34281) spykorbe: world metric=1 mae=0 hold=0
+
+I (34282) spykorbe: world metric=2 mae=373 hold=373
+
+I (34294) spykorbe: world metric=3 mae=0 hold=0
+
+I (34295) spykorbe: world metric=4 mae=4601 hold=5755
+
+I (36907) link.heartbeat: hb t=35s setup=done wifi=up ws=up raw=up ble=off int=29K/20K min=25K dma=23K/20K psram=133K tun rx+0/0B tx+0/0B drop+0
+

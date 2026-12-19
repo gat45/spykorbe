@@ -1,0 +1,41 @@
+{
+  "16": {
+    "params": 325264,
+    "packed_bytes": 192256,
+    "heldout": {
+      "bpt": 6.490889471054145,
+      "bpb": 2.3169586677757277,
+      "top1": 0.1566948944526264,
+      "tokens": 65184,
+      "bytes": 182611,
+      "eval_tokens_s": 39068.69518367567
+    },
+    "c": {
+      "bits": 4,
+      "kv_fp16": true,
+      "params": 325264,
+      "packed_bytes": 192256,
+      "context_bytes": 41764,
+      "logits_bytes": 4096,
+      "tokens": 160,
+      "top1_matches": 160,
+      "route_matches": 160,
+      "max_abs_error": 6.946176290512085e-05,
+      "host_median_us": 449.124,
+      "host_p95_us": 801.1550499999995,
+      "host_tokens_s": 1958.2501316709029
+    }
+  },
+  "32": {
+    "params": 343696,
+    "packed_bytes": 202624,
+    "heldout": {
+      "bpt": 6.487689517780059,
+      "bpb": 2.3158164268690022,
+      "top1": 0.15720115365733922,
+      "tokens": 65184,
+      "bytes": 182611,
+      "eval_tokens_s": 40915.97130712319
+    }
+  }
+}

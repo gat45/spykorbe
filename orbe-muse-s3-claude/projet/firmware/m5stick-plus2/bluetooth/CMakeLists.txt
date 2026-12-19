@@ -1,0 +1,38 @@
+cmake_minimum_required(VERSION 3.22)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+set(COMPONENTS main)
+project(plus2_a2dp)
+if(NOT IDF_TARGET STREQUAL "esp32" OR NOT IDF_VERSION_MAJOR EQUAL 6 OR
+   NOT IDF_VERSION_MINOR EQUAL 0 OR NOT IDF_VERSION_PATCH EQUAL 3)
+    message(FATAL_ERROR "The SBC format reader targets ESP32 / ESP-IDF 6.0.3 only")
+endif()
+# Compile against the exact private BT headers of this build. Leave IDF untouched.
+idf_component_get_property(bt_lib bt COMPONENT_LIB)
+target_sources(${bt_lib} PRIVATE "${CMAKE_CURRENT_LIST_DIR}/sbc_format.c")
+
+# Backport Espressif 3ed036d2ba4dec5c463e9419e8557d6c196a34f4 locally.
+# Never modify the installed SDK or the other firmware profiles.
+get_target_property(bt_src ${bt_lib} SOURCES)
+set(found 0)
+foreach(item IN LISTS bt_src)
+    if(item MATCHES "/btc_a2dp_source[.]c$")
+        math(EXPR found "${found} + 1")
+        get_filename_component(original "${item}" ABSOLUTE BASE_DIR "$ENV{IDF_PATH}/components/bt")
+        file(SHA256 "${original}" digest)
+        if(NOT digest STREQUAL "8e4280d8dfffefd84e49ee62368ba99b1031a8da131592ed4e396127ba116495")
+            message(FATAL_ERROR "Unexpected IDF SBC source. Review the backport.")
+        endif()
+        file(READ "${original}" code)
+        string(REPLACE "static UINT8 btc_get_num_aa_frame(void)\n{\n    UINT8 result = 0;"
+                       "static UINT8 btc_get_num_aa_frame(void)\n{\n    UINT32 result = 0;" patched "${code}")
+        if(patched STREQUAL code)
+            message(FATAL_ERROR "SBC backport not applied")
+        endif()
+        list(REMOVE_ITEM bt_src "${item}")
+        file(WRITE "${CMAKE_BINARY_DIR}/plus2_sbc.c" "${patched}")
+    endif()
+endforeach()
+if(NOT found EQUAL 1)
+    message(FATAL_ERROR "Expected one Bluedroid SBC source")
+endif()
+set_property(TARGET ${bt_lib} PROPERTY SOURCES "${bt_src};${CMAKE_BINARY_DIR}/plus2_sbc.c")

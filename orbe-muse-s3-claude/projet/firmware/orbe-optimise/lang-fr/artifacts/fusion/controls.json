@@ -1,0 +1,76 @@
+{
+  "dense_corrected_q4": {
+    "bpt": 6.642760587913044,
+    "bpb": 2.37116989755559,
+    "top1": 0.14632425135002455,
+    "tokens": 65184,
+    "bytes": 182611,
+    "eval_tokens_s": 52801.226617598084,
+    "params": 325152,
+    "packed_weights_bytes": 191808
+  },
+  "dense_corrected_q4_qat": {
+    "bpt": 6.49888129157112,
+    "bpb": 2.3198113920288037,
+    "top1": 0.15848981345115365,
+    "tokens": 65184,
+    "bytes": 182611,
+    "eval_tokens_s": 52423.58578367989,
+    "packed_weights_bytes": 191808
+  },
+  "fusion_no_snn_q4_qat": {
+    "bpt": 6.469280244920734,
+    "bpb": 2.309245135752573,
+    "top1": 0.15878129602356406,
+    "tokens": 65184,
+    "bytes": 182611,
+    "eval_tokens_s": 44645.43954414606,
+    "packed_weights_bytes": 223360
+  },
+  "structured_probe": [
+    {
+      "rank": 16,
+      "factor_coefficients_saved": 55296,
+      "reconstruction_relative_error_mean": 0.7509579062461853,
+      "bpt": 6.490262081045543,
+      "bpb": 2.3167347174642967,
+      "top1": 0.1568022827687776,
+      "tokens": 65184,
+      "bytes": 182611,
+      "eval_tokens_s": 50149.37036584713
+    },
+    {
+      "rank": 32,
+      "factor_coefficients_saved": 36864,
+      "reconstruction_relative_error_mean": 0.577422559261322,
+      "bpt": 6.487176500540172,
+      "bpb": 2.3156333025459066,
+      "top1": 0.15735456553755522,
+      "tokens": 65184,
+      "bytes": 182611,
+      "eval_tokens_s": 48933.68832048929
+    },
+    {
+      "rank": 48,
+      "factor_coefficients_saved": 18432,
+      "reconstruction_relative_error_mean": 0.4257524535059929,
+      "bpt": 6.485915764536646,
+      "bpb": 2.3151832759009956,
+      "top1": 0.1568176239567992,
+      "tokens": 65184,
+      "bytes": 182611,
+      "eval_tokens_s": 50092.259969592786
+    },
+    {
+      "rank": 64,
+      "factor_coefficients_saved": 0,
+      "reconstruction_relative_error_mean": 0.28901509940624237,
+      "bpt": 6.48316458517262,
+      "bpb": 2.314201227307731,
+      "top1": 0.15749263622974963,
+      "tokens": 65184,
+      "bytes": 182611,
+      "eval_tokens_s": 49529.78255367751
+    }
+  ]
+}

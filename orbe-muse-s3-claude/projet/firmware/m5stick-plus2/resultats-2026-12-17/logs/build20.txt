@@ -1,0 +1,3 @@
+plus2_m6: 5 s note backlog from the unused MP3 buffer, upload-rate log
+test_recovery ok
+<m>  Muse-Plus2-M5-toutenun-M6.bin

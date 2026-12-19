@@ -1,0 +1,504 @@
+
+=== port open 20:36:32
+I (11197) link.vm_api: HTTP 200, 837 bytes (attempt 1)
+
+I (11200) link.vm_api: device token refreshed via refresh token
+
+I (11209) link.app: device token refresh stored (method=2)
+
+I (13170) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+
+I (13173) link.vm_api: 1 VMs found
+
+I (13175) link.app: connecting to VM <m>
+
+I (13200) link.app: connecting to VM <m>
+
+I (13232) link.stack: muse_keep stack high water mark: 4416 bytes free
+
+W (13264) link.app: device token maintenance blocked; another setup operation is active
+
+I (13290) link.heartbeat: hb t=12s setup=done wifi=up ws=down raw=down ble=off int=26K/20K min=26K dma=20K/20K psram=1040K tun rx+0/0B tx+0/0B drop+0
+
+I (13465) link.stack: main stack high water mark: 3400 bytes free
+
+W (13472) link.app: device token maintenance blocked; another setup operation is active
+
+I (13482) link.heartbeat: hb t=12s setup=done wifi=up ws=down raw=down ble=off int=25K/19K min=25K dma=19K/19K psram=1036K tun rx+0/0B tx+0/0B drop+0
+
+I (14588) link.noise_ctrl: TLS session kept for resumption: 184 B of internal RAM
+
+I (14589) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 1393 ms
+
+E (14669) link.noise_ctrl: upgrade rejected: status 502
+
+I (14677) link.noise_ctrl: reconnect in 2428 ms (last session 1481 ms)
+
+I (14679) link.stack: noise_ctrl stack high water mark: 7272 bytes free
+
+I (15014) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+
+I (15018) link.vm_api: 1 VMs found
+
+I (15021) link.stack: muse_vm stack high water mark: 3716 bytes free
+
+I (15020) muse_chat_session: VM <m> (<m>) via device account, keyless
+
+I (16174) link.main: boot: power-on; raw 0x01/0x0e
+
+I (17098) spykorbe: ram=32431 min=19732 block=20480 psram=1119068 stack=1820
+
+I (17099) spykorbe: n=100 peak_us=98701 pulse=0
+
+I (17121) muse_chat_session: TLS in 2081 ms
+
+I (17216) spykorbe: next_us=3000 next_ram=32374 next_psram=1111772
+
+I (17217) spykorbe: channel=0 mse_e12=18383730688 hold_e12=17551624192
+
+I (17218) spykorbe: channel=1 mse_e12=22132944 hold_e12=20811412
+
+I (17230) spykorbe: channel=2 mse_e12=31251464 hold_e12=28366214
+
+W (17576) muse_chat_session: upgrade rejected: HTTP 502
+
+I (17578) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+
+I (17590) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+
+I (17592) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 484 ms, last session offered
+
+W (17593) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+
+E (17725) link.noise_ctrl: upgrade rejected: status 502
+
+I (17732) link.noise_ctrl: reconnect in 4610 ms (last session 624 ms)
+
+I (18183) spykorbe: world phase=1 next=1 evidence=2342 used=0 ram=32991 dma=21504 ext=1159996 block=1146880 cost=3504
+
+I (18187) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (18199) spykorbe: world metric=0 mae=1579 hold=1579
+
+I (18200) spykorbe: world metric=1 mae=1288 hold=1288
+
+I (18212) spykorbe: world metric=2 mae=13487 hold=12776
+
+I (18214) spykorbe: world metric=3 mae=12157 hold=12032
+
+I (18214) spykorbe: world metric=4 mae=16876 hold=15973
+
+I (18501) link.heartbeat: hb t=17s setup=done wifi=up ws=down raw=down ble=off int=38K/21K min=25K dma=32K/21K psram=1132K tun rx+0/0B tx+0/0B drop+0
+
+I (21191) headset: stage=0 link=0 audio=0 pcm=0 dropped=0 under=0 free=28695 block=21504 psram=1159996
+
+I (21193) headset: stage=0 link=0 audio=0 pcm=0 dropped=0 under=0 free=27763 block=21504 psram=1159996
+
+I (21195) headset: autopilot: waiting for the radio
+
+W (21217) BT_BTC: A2DP Enable without AVRC
+
+I (21227) headset: 0 stored [0731]
+
+I (21229) headset: ready=1 | b stored | s scan | 0-9 connect | h headset mic | p A2DP | x disconnect | m memory
+
+W (21238) BT_APPL: reset flags
+
+I (21252) headset: link=1
+
+I (22888) muse_chat_session: TLS in 234 ms, last session offered
+
+W (23131) muse_chat_session: upgrade rejected: HTTP 502
+
+I (23133) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+
+W (23147) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+
+I (23513) link.heartbeat: hb t=22s setup=done wifi=up ws=down raw=down ble=off int=29K/21K min=25K dma=23K/21K psram=1088K tun rx+0/0B tx+0/0B drop+0
+
+I (23609) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+
+I (23611) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 1267 ms, last session offered
+
+E (23992) link.noise_ctrl: upgrade rejected: status 502
+
+W (24001) link.ble: plaintext status suppressed: ws_refresh_needed
+
+W (24003) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+
+I (24005) link.noise_ctrl: reconnect in 8179 ms (last session 1656 ms)
+
+I (24006) link.app: refreshing VM credentials and reconnecting
+
+I (25015) link.stack: muse_keep stack high water mark: 4304 bytes free
+
+W (25524) BT_HCI: hcif conn complete: hdl 0x80, st 0x0
+
+I (25648) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+
+I (25653) link.vm_api: 1 VMs found
+
+I (25656) link.app: connecting to VM <m>
+
+I (25658) link.noise_ctrl: stopping existing session before reconnect
+
+I (25768) link.stack: noise_ctrl stack high water mark: 7272 bytes free
+
+I (25791) link.app: connecting to VM <m>
+
+I (25798) link.stack: vm_auth_rfsh stack high water mark: 3608 bytes free
+
+I (25883) link.noise_ctrl: TLS session kept for resumption: 16 B of internal RAM
+
+I (25885) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 94 ms, last session offered
+
+E (25981) link.noise_ctrl: upgrade rejected: status 502
+
+I (25989) link.noise_ctrl: reconnect in 2203 ms (last session 198 ms)
+
+I (25992) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (28322) link.noise_ctrl: TLS session kept for resumption: -16 B of internal RAM
+
+I (28325) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 125 ms, last session offered
+
+E (28447) link.noise_ctrl: upgrade rejected: status 502
+
+I (28455) link.noise_ctrl: reconnect in 4813 ms (last session 256 ms)
+
+I (28538) link.heartbeat: hb t=27s setup=done wifi=up ws=down raw=down ble=off int=30K/21K min=18K dma=24K/21K psram=1127K tun rx+0/0B tx+0/0B drop+0
+
+I (31910) spykorbe: memory commit=ESP_OK
+
+I (31920) spykorbe: world save=ESP_OK
+
+I (32055) spykorbe: ram=24871 min=12140 block=21504 psram=1155052 stack=1724
+
+I (32056) spykorbe: n=100 peak_us=62254 pulse=0
+
+I (32150) spykorbe: next_us=2817 next_ram=24874 next_psram=1155248
+
+I (32152) spykorbe: channel=0 mse_e12=12919389184 hold_e12=13564237824
+
+I (32153) spykorbe: channel=1 mse_e12=7001564 hold_e12=6682552
+
+I (32165) spykorbe: channel=2 mse_e12=41725560 hold_e12=37981604
+
+I (33095) spykorbe: world phase=1 next=1 evidence=2470 used=16 ram=24871 dma=21504 ext=1155052 block=1081344 cost=25669
+
+I (33097) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (33109) spykorbe: world metric=0 mae=1696 hold=1470
+
+I (33110) spykorbe: world metric=1 mae=612 hold=612
+
+I (33111) spykorbe: world metric=2 mae=11034 hold=10180
+
+I (33123) spykorbe: world metric=3 mae=7168 hold=7168
+
+I (33124) spykorbe: world metric=4 mae=10612 hold=12749
+
+I (33464) muse_chat_session: TLS in 238 ms, last session offered
+
+I (33572) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+
+I (33574) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 301 ms, last session offered
+
+I (33596) link.heartbeat: hb t=32s setup=done wifi=up ws=down raw=down ble=off int=29K/21K min=18K dma=23K/21K psram=1043K tun rx+0/0B tx+0/0B drop+0
+
+W (33709) muse_chat_session: upgrade rejected: HTTP 502
+
+I (33711) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+
+W (33729) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+
+E (33730) link.noise_ctrl: upgrade rejected: status 502
+
+W (33740) link.ble: plaintext status suppressed: ws_refresh_needed
+
+W (33742) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+
+I (33746) link.noise_ctrl: reconnect in 8417 ms (last session 466 ms)
+
+I (33746) link.app: refreshing VM credentials and reconnecting
+
+I (34917) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+
+I (34926) link.vm_api: 1 VMs found
+
+I (34929) link.app: connecting to VM <m>
+
+I (34931) link.noise_ctrl: stopping existing session before reconnect
+
+I (35009) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (35072) link.app: connecting to VM <m>
+
+I (35074) link.stack: vm_auth_rfsh stack high water mark: 3672 bytes free
+
+I (35284) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+
+I (35287) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 221 ms, last session offered
+
+E (35463) link.noise_ctrl: upgrade rejected: status 502
+
+I (35475) link.noise_ctrl: reconnect in 2287 ms (last session 410 ms)
+
+I (35479) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (37929) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+
+I (37930) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 162 ms, last session offered
+
+E (38135) link.noise_ctrl: upgrade rejected: status 502
+
+I (38148) link.noise_ctrl: reconnect in 4576 ms (last session 380 ms)
+
+I (38621) link.heartbeat: hb t=37s setup=done wifi=up ws=down raw=down ble=off int=30K/21K min=17K dma=24K/21K psram=1127K tun rx+0/0B tx+0/0B drop+0
+
+W (41235) headset: media or connection timeout
+
+W (41236) BT_BTC: btc_av_state_opening_handler : unhandled event:BTC_AV_DISCONNECT_REQ_EVT
+
+
+
+I (43028) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+
+I (43030) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 302 ms, last session offered
+
+E (43260) link.noise_ctrl: upgrade rejected: status 502
+
+W (43267) link.ble: plaintext status suppressed: ws_refresh_needed
+
+W (43270) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+
+I (43276) link.noise_ctrl: reconnect in 9616 ms (last session 538 ms)
+
+I (43280) link.app: refreshing VM credentials and reconnecting
+
+W (43712) link.app: device token maintenance blocked; another setup operation is active
+
+I (43715) link.heartbeat: hb t=42s setup=done wifi=up ws=down raw=down ble=off int=19K/12K min=17K dma=12K/12K psram=1078K tun rx+0/0B tx+0/0B drop+0
+
+I (44756) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+
+I (44760) link.vm_api: 1 VMs found
+
+I (44762) link.app: connecting to VM <m>
+
+I (44764) link.noise_ctrl: stopping existing session before reconnect
+
+I (44779) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (44852) link.app: connecting to VM <m>
+
+I (44861) link.stack: vm_auth_rfsh stack high water mark: 3656 bytes free
+
+I (45124) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+
+I (45128) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 276 ms, last session offered
+
+E (45259) link.noise_ctrl: upgrade rejected: status 502
+
+I (45266) link.noise_ctrl: reconnect in 2411 ms (last session 414 ms)
+
+I (45269) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (47335) spykorbe: ram=24859 min=11852 block=21504 psram=1155052 stack=1724
+
+I (47337) spykorbe: n=100 peak_us=62007 pulse=0
+
+I (47453) spykorbe: next_us=18558 next_ram=24865 next_psram=1155321
+
+I (47456) spykorbe: channel=0 mse_e12=15567563776 hold_e12=15125123072
+
+I (47457) spykorbe: channel=1 mse_e12=17371228 hold_e12=16567104
+
+I (47469) spykorbe: channel=2 mse_e12=46300764 hold_e12=42321124
+
+I (47759) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+
+I (47761) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 79 ms, last session offered
+
+E (47857) link.noise_ctrl: upgrade rejected: status 502
+
+I (47866) link.noise_ctrl: reconnect in 4738 ms (last session 185 ms)
+
+I (48368) spykorbe: world phase=1 next=1 evidence=2598 used=16 ram=24859 dma=21504 ext=1155040 block=1081344 cost=19179
+
+I (48370) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (48382) spykorbe: world metric=0 mae=1780 hold=1780
+
+I (48384) spykorbe: world metric=1 mae=1228 hold=1228
+
+I (48385) spykorbe: world metric=2 mae=17284 hold=17284
+
+I (48397) spykorbe: world metric=3 mae=2304 hold=2304
+
+I (48397) spykorbe: world metric=4 mae=13665 hold=16072
+
+I (48741) link.heartbeat: hb t=47s setup=done wifi=up ws=down raw=down ble=off int=30K/21K min=17K dma=24K/21K psram=1127K tun rx+0/0B tx+0/0B drop+0
+
+I (52860) link.noise_ctrl: TLS session kept for resumption: 4 B of internal RAM
+
+I (52863) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 255 ms, last session offered
+
+E (53018) link.noise_ctrl: upgrade rejected: status 502
+
+W (53033) link.ble: plaintext status suppressed: ws_refresh_needed
+
+W (53036) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+
+I (53040) link.noise_ctrl: reconnect in 8775 ms (last session 426 ms)
+
+I (53041) link.app: refreshing VM credentials and reconnecting
+
+W (53783) link.app: device token maintenance blocked; another setup operation is active
+
+I (53788) link.heartbeat: hb t=52s setup=done wifi=up ws=down raw=down ble=off int=19K/12K min=17K dma=12K/12K psram=1077K tun rx+0/0B tx+0/0B drop+0
+
+I (54191) muse_chat_session: TLS in 280 ms, last session offered
+
+I (54361) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+
+I (54367) link.vm_api: 1 VMs found
+
+I (54369) link.app: connecting to VM <m>
+
+I (54371) link.noise_ctrl: stopping existing session before reconnect
+
+W (54458) muse_chat_session: upgrade rejected: HTTP 502
+
+I (54460) muse_chat_session: disconnect: VM connect failed (HTTP 502)
+
+W (54470) muse_chat_session: connect failed: VM connect failed (HTTP 502)
+
+I (54543) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (54605) link.app: connecting to VM <m>
+
+I (54609) link.stack: vm_auth_rfsh stack high water mark: 3656 bytes free
+
+I (54815) link.noise_ctrl: TLS session kept for resumption: -4 B of internal RAM
+
+I (54817) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 211 ms, last session offered
+
+E (54951) link.noise_ctrl: upgrade rejected: status 502
+
+I (54959) link.noise_ctrl: reconnect in 2322 ms (last session 354 ms)
+
+I (54962) link.stack: noise_ctrl stack high water mark: 7512 bytes free
+
+W (57377) BT_BTC: BTA_AV_OPEN_EVT::FAILED status: 2
+
+
+
+I (57385) headset: link=0
+
+I (57386) headset: disconnect reason=0
+
+I (57405) link.noise_ctrl: TLS session kept for resumption: 12 B of internal RAM
+
+I (57407) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 122 ms, last session offered
+
+W (57408) BT_BTM: <m> (status 0x02) for handle 128
+
+
+
+W (57426) BT_HCI: opcode=0x040f, status= 02: No Connection
+
+E (57516) link.noise_ctrl: upgrade rejected: status 502
+
+I (57524) link.noise_ctrl: reconnect in 4386 ms (last session 239 ms)
+
+I (57527) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+W (57540) BT_SDP: SDP - Rcvd L2CAP disc cfm, unknown CID: 0x40
+
+
+
+W (57542) BT_HCI: hcif disc complete: hdl 0x80, rsn 0x22 dev_find 1
+
+W (57543) BT_BTM: Deleting unpaired device MAC
+
+I (58806) link.heartbeat: hb t=57s setup=done wifi=up ws=down raw=down ble=off int=31K/12K min=17K dma=25K/12K psram=1129K tun rx+0/0B tx+0/0B drop+0
+
+I (61991) link.noise_ctrl: TLS session kept for resumption: -12 B of internal RAM
+
+I (61992) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 78 ms, last session offered
+
+E (62076) link.noise_ctrl: upgrade rejected: status 502
+
+W (62083) link.ble: plaintext status suppressed: ws_refresh_needed
+
+W (62085) link.app: control WebSocket needs fresh VM credentials: ws_refresh_needed
+
+I (62088) link.noise_ctrl: reconnect in 9653 ms (last session 168 ms)
+
+I (62089) link.app: refreshing VM credentials and reconnecting
+
+I (62458) spykorbe: ram=14307 min=11852 block=12800 psram=1105580 stack=1724
+
+I (62460) spykorbe: n=100 peak_us=52474 pulse=0
+
+I (62579) spykorbe: next_us=3793 next_ram=13555 next_psram=1101800
+
+I (62581) spykorbe: channel=0 mse_e12=12860639232 hold_e12=13697456128
+
+I (62582) spykorbe: channel=1 mse_e12=8588047 hold_e12=8087261
+
+I (62594) spykorbe: channel=2 mse_e12=52029516 hold_e12=47719244
+
+I (63195) link.vm_api: HTTP 200, 1534 bytes (attempt 1)
+
+I (63201) link.vm_api: 1 VMs found
+
+I (63203) link.app: connecting to VM <m>
+
+I (63206) link.noise_ctrl: stopping existing session before reconnect
+
+I (63351) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (63396) link.app: connecting to VM <m>
+
+I (63398) link.stack: vm_auth_rfsh stack high water mark: 3672 bytes free
+
+I (63539) spykorbe: world phase=1 next=1 evidence=2726 used=16 ram=25311 dma=12800 ext=1116040 block=1081344 cost=25888
+
+I (63541) spykorbe: world scored=128 hits=128 hold=128 gaps=0 deferred=0
+
+I (63553) spykorbe: world metric=0 mae=1911 hold=1911
+
+I (63554) spykorbe: world metric=1 mae=724 hold=724
+
+I (63555) spykorbe: world metric=2 mae=16550 hold=16168
+
+I (63567) spykorbe: world metric=3 mae=2304 hold=2304
+
+I (63568) spykorbe: world metric=4 mae=16575 hold=15344
+
+I (63675) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+
+I (63676) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 287 ms, last session offered
+
+E (63794) link.noise_ctrl: upgrade rejected: status 502
+
+I (63800) link.noise_ctrl: reconnect in 2323 ms (last session 410 ms)
+
+I (63803) link.stack: noise_ctrl stack high water mark: 7448 bytes free
+
+I (63813) link.heartbeat: hb t=62s setup=done wifi=up ws=down raw=down ble=off int=31K/12K min=17K dma=25K/12K psram=1129K tun rx+0/0B tx+0/0B drop+0
+
+I (66216) link.noise_ctrl: TLS session kept for resumption: 0 B of internal RAM
+
+I (66217) link.noise_ctrl: TLS connected to hatch.metaaivm.com:443 (vm_id=<m>) in 89 ms, last session offered
+
+E (66305) link.noise_ctrl: upgrade rejected: status 502
+
+I (66315) link.noise_ctrl: reconnect in 4410 ms (last session 187 ms)
+
+I (66317) link.stack: noise_ctrl stack high water mark: 7368 bytes free
+
+I (68831) link.heartbeat: hb t=67s setup=done wifi=up ws=down raw=down ble=off int=31K/12K min=17K dma=25K/12K psram=1129K tun rx+0/0B tx+0/0B drop+0
+

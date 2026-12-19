@@ -1,0 +1,73 @@
+Activating ESP-IDF 6.0
+Setting IDF_PATH to '/home/videl/spykorbe-s3/idf'.
+* Checking python version ... 3.14.4
+* Checking python dependencies ... OK
+* Deactivating the current ESP-IDF environment (if any) ... OK
+* Establishing a new ESP-IDF environment ... OK
+* Identifying shell ... bash
+* Detecting outdated tools in system ... OK - no outdated tools found
+* Shell completion ... Autocompletion code generated
+ESP-IDF v6.0.3
+Workspace /dev/shm/aio.grAyc6 (reused)
+Bootloader binary size 0x66c0 bytes. 0x8940 bytes (57%) free.
+muse-gadget.bin binary size 0x2c1000 bytes. Smallest app partition is 0x3e0000 bytes. 0x11f000 bytes (29%) free.
+Project build complete. To flash, run:
+ok BTDM_CTRL_MODE_BTDM
+ok BT_BLE_ENABLED
+ok BT_CLASSIC_ENABLED
+ok BT_A2DP_ENABLE
+ok BT_HFP_AG_ENABLE
+ok BT_GATTS_ENABLE
+ok BT_BLE_SMP_ENABLE
+ok MUSE_REALTIME_VOICE
+ok HOMEHUB_OTA_ENABLED
+CONFIG_BT_SMP_MAX_BONDS=3
+CONFIG_BTDM_CTRL_BLE_MAX_CONN=1
+CONFIG_BTDM_CTRL_BR_EDR_MAX_SYNC_CONN=1
+In file included from <stdin>:5:
+<stdin>: In function ‘command’:
+<stdin>:233:23: error: ‘a_in’ undeclared (first use in this function)
+<stdin>:233:23: note: each undeclared identifier is reported only once for each function it appears in
+<stdin>:233:9: error: ‘__atomic_store_ptr’ undeclared (first use in this function); did you mean ‘__atomic_store_n’?
+<stdin>:233:9: error: argument 1 of ‘__atomic_store’ must be a non-void pointer type
+<stdin>:233:46: error: ‘a_nz’ undeclared (first use in this function)
+<stdin>:233:32: error: argument 1 of ‘__atomic_store’ must be a non-void pointer type
+<stdin>:233:69: error: ‘a_peak’ undeclared (first use in this function)
+<stdin>:233:55: error: argument 1 of ‘__atomic_store’ must be a non-void pointer type
+Traceback (most recent call last):
+  File "/mnt/h/memllm/muse-spyke-orbe-claude/firmware/m5stick-plus2/bluetooth/test_recovery.py", line 81, in <module>
+    subprocess.run(['gcc','-O2','-fsanitize=undefined','-fno-sanitize-recover=all',
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    '-I',m,'-x','c','-','-o',exe],input=src,text=True,check=True)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['gcc', '-O2', '-fsanitize=undefined', '-fno-sanitize-recover=all', '-I', PosixPath('components/muse'), '-x', 'c', '-', '-o', PosixPath('/tmp/tmpgcj7xk77/recovery')]' returned non-zero exit status 1.
+test_recovery FAILED
+                             Memory Type Usage Summary                              
+┏━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Memory Type/Section   ┃ Used [bytes] ┃ Used [%] ┃ Remain [bytes] ┃ Total [bytes] ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ Flash Code            │      2097376 │          │                │               │
+│    .text              │      2097376 │          │                │               │
+│ Flash Data            │       587900 │          │                │               │
+│    .rodata            │       587564 │          │                │               │
+│    .appdesc           │          320 │          │                │               │
+│    .tdata             │           16 │          │                │               │
+│ SPI DRAM              │       150988 │          │                │               │
+│    .bss               │       150988 │          │                │               │
+│ IRAM                  │       124239 │    94.79 │           6833 │        131072 │
+│    .text              │       123211 │     94.0 │                │               │
+│    .vectors           │         1028 │     0.78 │                │               │
+│ DRAM                  │        54719 │    43.92 │          69861 │        124580 │
+│    .data              │        28191 │    22.63 │                │               │
+│    .bss               │        26528 │    21.29 │                │               │
+│ RTC SLOW              │         1320 │    16.11 │           6872 │          8192 │
+│    .rtc_noinit        │         1156 │    14.11 │                │               │
+│    .force_slow        │          140 │     1.71 │                │               │
+│    .rtc_slow_reserved │           24 │     0.29 │                │               │
+└───────────────────────┴──────────────┴──────────┴────────────────┴───────────────┘
+Total image size: 2837846 bytes (.bin may be padded larger)
+654531d99c943ddca2652f8ed5a4bcbd533f1ba6a674f3c9482629b074d2aacf  Muse-Plus2-M5-toutenun-M6.bin
+Workspace kept: /dev/shm/aio.grAyc6

@@ -1,0 +1,26 @@
+ESP-IDF v6.0.3
+SDK /dev/shm/s318.9vpn4S
+s3_18: Orbe memory, forecast and stats on, PSRAM scale 8 MB, view in PSRAM, 5 Hz while busy
+s3_18: world model (8 channels) + governor (gov.h), Orbe pauses under the Muse avatar, >orb.* console tools
+s3_18: hardware JEPA probe (hwj lines, 10 Hz), LWIP_STATS on
+brain=7296 growth=3 decrease=2 precision_mask=15 hits=28707
+ORB_GRAPHICS_PASS pixels=2322125
+idle radians per 1Parsing binary partition input...
+Verifying table...
+00 --before default-reset --after hard-reset write-flash --flash-mode dio --flash-size keep --flash-freq 80m 0x0 build-muse-waveshare-s3-18/bootloader/bootloader.bin 0x10000 build-muse-waveshare-s3-18/partition_table/partition-table.bin 0x1d000 build-muse-waveshare-s3-18/ota_data_initial.bin 0x20000 build-muse-waveshare-s3-18/muse-gadget.bin
+or from the "/dev/shm/s318.9vpn4S/esp32/build-muse-waveshare-s3-18" directory
+ python -m esptool --chip esp32s3 -b 460800 --before default-reset --after hard-reset write-flash "@flash_args"
+orb_worker present
+3ae028d2037660f4ff282a9cac9b77865e82658c2d93dd30621f8d3c03e1e090  muse-gadget.bin
+ce112ce7e40c737e97a8e21a3adb359800904fa7b44c65c294e1e1b0ac0c2cb0  bootloader/bootloader.bin
+4294c3a9a4ee2882eeb99ef3a01bed674130eb8fdacac390ef4c5e4576a3afe7  partition_table/partition-table.bin
+nvs,data,nvs,0x11000,48K,
+otadata,data,ota,0x1d000,8K,
+phy_init,data,phy,0x1f000,4K,
+ota_0,app,ota_0,0x20000,4M,
+ota_1,app,ota_1,0x420000,4M,
+prod_data,data,64,0x820000,4K,
+prod_bak,data,65,0x821000,4K,
+apps,data,littlefs,0x830000,2M,
+files,data,littlefs,0xa30000,4M,
+mg_queue,data,77,0xe30000,1856K,

@@ -1,0 +1,154 @@
+{
+ "n_train": 377,
+ "n_test": 109,
+ "train_logs": [
+  "s22.txt",
+  "s23boot.txt",
+  "s23b.txt",
+  "s24boot.txt",
+  "m6ptt3.log",
+  "m6boot.log",
+  "m6call.log",
+  "m6call2.log",
+  "m6nb.log",
+  "m6ptt.log",
+  "m6talk2.log",
+  "pair2.log"
+ ],
+ "test_logs": [
+  "s21soir.txt",
+  "test-soir.txt"
+ ],
+ "int": {
+  "B0_persistence": {
+   "mae": 0.018348623853211003,
+   "skill": 0.0,
+   "mae_stable": 0.0,
+   "mae_transition": 0.9999999999999998
+  },
+  "B1_extrapolation": {
+   "mae": 0.04587155963302751,
+   "skill": -2.5,
+   "mae_stable": 0.018691588785046724,
+   "mae_transition": 1.4999999999999996
+  },
+  "B2_nlms_online": {
+   "mae": 0.03535677794904599,
+   "skill": -0.08788856476935414,
+   "mae_stable": 0.017326063395625146,
+   "mae_transition": 1.000000006557061
+  },
+  "B3_nlinear": {
+   "mae": 0.39111665995238737,
+   "skill": -10.392407786986688,
+   "mae_stable": 0.3859591673423388,
+   "mae_transition": 0.6670425145899836
+  },
+  "B3_nlinear_gated": {
+   "mae": 0.018348623853211003,
+   "skill": 0.0,
+   "mae_stable": 0.0,
+   "mae_transition": 0.9999999999999998
+  },
+  "B4_ann_residual": {
+   "mae": 0.3658198633636195,
+   "skill": -8.727448288493296,
+   "mae_stable": 0.3585005263874503,
+   "mae_transition": 0.7574043915886752
+  },
+  "B4_ann_residual_gated": {
+   "mae": 0.018348623853211003,
+   "skill": 0.0,
+   "mae_stable": 0.0,
+   "mae_transition": 0.9999999999999998
+  },
+  "ridge_raw_absolute (jepa.py)": {
+   "mae": 0.6566949183982007,
+   "skill": -28.592146309588962,
+   "mae_stable": 0.652416887050395,
+   "mae_transition": 0.885569595505813
+  },
+  "_gates": {
+   "B3": [
+    0.0,
+    -3.9534598525048814
+   ],
+   "B4": [
+    0.0,
+    -0.6566829231152418
+   ]
+  },
+  "_samples": {
+   "stable": 107,
+   "transition": 2,
+   "train_level_mean": 28.193633952254643,
+   "test_level_mean": 25.24770642201835
+  }
+ },
+ "blk": {
+  "B0_persistence": {
+   "mae": 0.01834862385321101,
+   "skill": 0.0,
+   "mae_stable": 0.0,
+   "mae_transition": 1.0
+  },
+  "B1_extrapolation": {
+   "mae": 0.02752293577981652,
+   "skill": -0.4999999999999998,
+   "mae_stable": 0.009345794392523364,
+   "mae_transition": 1.0
+  },
+  "B2_nlms_online": {
+   "mae": 0.06772990407686784,
+   "skill": -1.3509812741126148,
+   "mae_stable": 0.05215358348729055,
+   "mae_transition": 0.9010630556192528
+  },
+  "B3_nlinear": {
+   "mae": 0.19985246023632142,
+   "skill": -3.140259546194213,
+   "mae_stable": 0.18751504793490026,
+   "mae_transition": 0.859904018362354
+  },
+  "B3_nlinear_gated": {
+   "mae": 0.01834862385321101,
+   "skill": 0.0,
+   "mae_stable": 0.0,
+   "mae_transition": 1.0
+  },
+  "B4_ann_residual": {
+   "mae": 0.24362012422896032,
+   "skill": -3.343556732228567,
+   "mae_stable": 0.23376197213265118,
+   "mae_transition": 0.7710312613814999
+  },
+  "B4_ann_residual_gated": {
+   "mae": 0.01834862385321101,
+   "skill": 0.0,
+   "mae_stable": 0.0,
+   "mae_transition": 1.0
+  },
+  "ridge_raw_absolute (jepa.py)": {
+   "mae": 0.5680331952059513,
+   "skill": -17.665188564208353,
+   "mae_stable": 0.57040855179826,
+   "mae_transition": 0.4409516175174374
+  },
+  "_gates": {
+   "B3": [
+    0.0,
+    -13.074922200677301
+   ],
+   "B4": [
+    0.0,
+    -1.618793171709572
+   ]
+  },
+  "_samples": {
+   "stable": 107,
+   "transition": 2,
+   "train_level_mean": 19.477453580901855,
+   "test_level_mean": 18.743119266055047
+  }
+ }
+}

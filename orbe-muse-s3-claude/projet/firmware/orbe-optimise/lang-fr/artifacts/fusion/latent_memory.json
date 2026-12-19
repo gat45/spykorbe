@@ -1,0 +1,31 @@
+{
+  "model_sha256": "027c7362c6b48bb01872fe7fecb55c703d6e8ccffa5f7080cca7fb84c4d26b09",
+  "corpus_sha256": "743722d08f1ccad03282cb9b0f9fef3809437a4b45b19bff18ad8b9d86fc2a71",
+  "steps": 1000,
+  "seed": 0,
+  "train_tokens": 51200,
+  "train_s_host": 1.3019942569990235,
+  "params": 67169,
+  "q4_bytes": 37786,
+  "base": {
+    "bpb": 2.3169586706689325,
+    "top1": 0.1566948944526264,
+    "tokens": 65184,
+    "bytes": 182611
+  },
+  "learned_fp32": {
+    "bpb": 2.253059984433004,
+    "top1": 0.180013500245459,
+    "tokens": 65184,
+    "bytes": 182611
+  },
+  "learned_q4": {
+    "bpb": 2.254056562209819,
+    "top1": 0.1793691703485518,
+    "tokens": 65184,
+    "bytes": 182611
+  },
+  "test_status": "reused diagnostic, not independent",
+  "hash_buckets": 4096,
+  "embedding_dim": 16
+}

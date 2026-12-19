@@ -1,0 +1,41 @@
+{
+ "W": 8,
+ "H": 2,
+ "D": 16,
+ "seed": 0,
+ "train_logs": [
+  "s22.txt",
+  "s23boot.txt",
+  "s23b.txt",
+  "s24boot.txt",
+  "m6ptt3.log",
+  "m6boot.log",
+  "m6call.log",
+  "m6call2.log",
+  "m6nb.log",
+  "m6ptt.log",
+  "m6talk2.log",
+  "pair2.log"
+ ],
+ "test_logs": [
+  "s21soir.txt",
+  "test-soir.txt"
+ ],
+ "n_train": 377,
+ "n_test": 109,
+ "latent_mse_pred": 0.06582491099834442,
+ "latent_mse_identity": 0.12458930909633636,
+ "embed_std_min": 0.3095027804374695,
+ "probe_int_mae": {
+  "persistence": 0.018348626792430878,
+  "ridge_raw": 0.6566949131969262,
+  "jepa_latent": 0.44949914075959785,
+  "jepa_latent+last": 0.7636893248605198
+ },
+ "probe_blk_mae": {
+  "persistence": 0.01834862306714058,
+  "ridge_raw": 0.5680332502939626,
+  "jepa_latent": 0.5937267494796699,
+  "jepa_latent+last": 0.6143534525755484
+ }
+}

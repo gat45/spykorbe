@@ -1,0 +1,76 @@
+{
+  "corpus_sha256": "743722d08f1ccad03282cb9b0f9fef3809437a4b45b19bff18ad8b9d86fc2a71",
+  "tokens": 65184,
+  "bytes": 182611,
+  "base_bpb": 2.3169586658477783,
+  "base_top1": 0.1566948944526264,
+  "eligible_entries": 18902,
+  "tables": [
+    {
+      "entries": 4096,
+      "packed_bytes": 32768,
+      "lookup_coverage": 0.4114813451153657,
+      "draft_target_accuracy_on_hit": 0.5297516963686526,
+      "draft_agreement_with_greedy_on_hit": 0.3663037804787115,
+      "python_lookup_us_per_token": 4.521709238474782,
+      "c_parity_matches": 65184,
+      "c_host_ctypes_us_per_token": 4.712111346342626,
+      "mix": [
+        {
+          "alpha": 0.25,
+          "bpb": 2.0968704223632812,
+          "top1": 0.2710481099656357
+        },
+        {
+          "alpha": 0.5,
+          "bpb": 2.0588295459747314,
+          "top1": 0.27818176239567993
+        }
+      ]
+    },
+    {
+      "entries": 8192,
+      "packed_bytes": 65536,
+      "lookup_coverage": 0.4832013991163476,
+      "draft_target_accuracy_on_hit": 0.5340508619868559,
+      "draft_agreement_with_greedy_on_hit": 0.33403181255357656,
+      "python_lookup_us_per_token": 3.198920425270509,
+      "c_parity_matches": 65184,
+      "c_host_ctypes_us_per_token": 3.2275526816360602,
+      "mix": [
+        {
+          "alpha": 0.25,
+          "bpb": 2.0357730388641357,
+          "top1": 0.3002884143348061
+        },
+        {
+          "alpha": 0.5,
+          "bpb": 1.9878556728363037,
+          "top1": 0.3090328915071183
+        }
+      ]
+    },
+    {
+      "entries": 16384,
+      "packed_bytes": 131072,
+      "lookup_coverage": 0.5374785223367697,
+      "draft_target_accuracy_on_hit": 0.5395747110032825,
+      "draft_agreement_with_greedy_on_hit": 0.31211645497359786,
+      "python_lookup_us_per_token": 3.338436732950851,
+      "c_parity_matches": 65184,
+      "c_host_ctypes_us_per_token": 3.4941751810408697,
+      "mix": [
+        {
+          "alpha": 0.25,
+          "bpb": 1.983022689819336,
+          "top1": 0.3245121502209131
+        },
+        {
+          "alpha": 0.5,
+          "bpb": 1.9272456169128418,
+          "top1": 0.33460665193912614
+        }
+      ]
+    }
+  ]
+}

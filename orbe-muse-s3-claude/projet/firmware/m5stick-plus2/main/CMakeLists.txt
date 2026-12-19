@@ -1,0 +1,8 @@
+idf_component_register(SRCS "main.c" "orbe_v2_runtime.c" INCLUDE_DIRS "../../esp32s3/avatar" PRIV_REQUIRES esp_driver_spi esp_driver_gpio esp_lcd esp_timer esp_psram)
+if(NOT EXISTS "${MUSE_HEADERS}/muse_pixel.h")
+    message(FATAL_ERROR "Set MUSE_HEADERS to esp32/components/muse in the Muse SDK")
+endif()
+target_include_directories(${COMPONENT_LIB} PRIVATE "${MUSE_HEADERS}")
+if(ORB_EMULATOR)
+    target_compile_definitions(${COMPONENT_LIB} PRIVATE ORB_EMULATOR=1)
+endif()

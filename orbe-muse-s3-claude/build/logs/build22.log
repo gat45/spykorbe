@@ -1,0 +1,7 @@
+﻿plus2_m6: A2DP ring 500 ms, 250 ms head start, underrun count, -6 dB
+[33/2490] Building C object esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_error_capture.c.obj
+[692/2490] Building C object esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/error.c.obj
+[1146/2490] Building C object esp-idf/espressif__libpng/libpng/CMakeFiles/png_static.dir/pngerror.c.obj
+[2450/2490] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/error_report.c.obj
+test_recovery ok
+ff0030981bd34b3f46e78ef23fd13383a62d54599a9a5b91aa31de589985e4f0  Muse-Plus2-M5-toutenun-M6.bin

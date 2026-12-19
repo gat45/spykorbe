@@ -1,0 +1,5 @@
+idf_component_register(SRCS "sim.c" INCLUDE_DIRS "../../avatar" PRIV_REQUIRES esp_timer esp_psram)
+if(MUSE_HEADERS)
+    target_include_directories(${COMPONENT_LIB} PRIVATE "${MUSE_HEADERS}")
+    target_compile_definitions(${COMPONENT_LIB} PRIVATE SIM_MUSE=1)
+endif()

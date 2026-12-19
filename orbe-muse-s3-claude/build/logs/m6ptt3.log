@@ -1,0 +1,79 @@
+
+=== port open 20:18:22
+I (110270) wifi:Set ps type: 1, coexist: 1
+
+I (110954) link.heartbeat: hb t=109s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=194K tun rx+0/0B tx+0/0B drop+0
+W (114205) BT_HCI: hci cmd send: sniff: hdl 0x80, intv(400 800)
+W (114214) BT_HCI: hcif mode change: hdl 0x80, mode 0, intv 0, status 0x24
+E (114216) BT_APPL: bta_dm_pm_btm_status hci_status=36
+I (115999) link.heartbeat: hb t=114s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=194K tun rx+0/0B tx+0/0B drop+0
+I (118396) orbe_hfp: diag speaker calls=4255 pushed=1350392 not_in_call=0 no_sco=9216 muted=0 in_peak=29205
+I (118400) orbe_hfp: controls volume=5 answer=0 hangup=1 assistant=1 dial=0
+I (118413) orbe_hfp: out_nonzero=2848 out_above256=1940 out_peak=7301
+W (118400) BT_HCI: hci cmd send: disconnect: hdl 0x180, rsn:0x13
+I (118414) orbe_hfp: armed=1 slc=1 call=0 Hz=16000 packets=4905 mic=289880 active=80 tx=103344 lost=298720/1245448 short=4520/545256
+W (118430) BT_APPL: BTA_AG_SCO_CLOSING_ST: Ignoring event 5
+W (118449) BT_HCI: hcif disc complete: hdl 0x180, rsn 0x16 dev_find 1
+I (118453) orbe_hfp: audio=0 Hz=0
+I (120339) spykorbe: next_us=10769 next_ram=19928 next_psram=201137
+I (120340) spykorbe: channel=0 mse_e12=42238935040 hold_e12=45257867264
+I (120341) spykorbe: channel=1 mse_e12=399 hold_e12=230
+I (120354) spykorbe: channel=2 mse_e12=1159328 hold_e12=1032281
+I (121010) link.heartbeat: hb t=119s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+W (125653) BT_HCI: hci cmd send: sniff: hdl 0x80, intv(400 800)
+W (125666) BT_HCI: hcif mode change: hdl 0x80, mode 2, intv 800, status 0x0
+I (126017) link.heartbeat: hb t=124s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (131024) link.heartbeat: hb t=129s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (136032) link.heartbeat: hb t=134s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (141040) link.heartbeat: hb t=139s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (143446) spykorbe: next_us=14790 next_ram=19921 next_psram=201113
+I (143447) spykorbe: channel=0 mse_e12=16220196864 hold_e12=29890865152
+I (143449) spykorbe: channel=1 mse_e12=25 hold_e12=0
+I (143461) spykorbe: channel=2 mse_e12=620 hold_e12=6
+I (146047) link.heartbeat: hb t=144s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (151053) link.heartbeat: hb t=149s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (156060) link.heartbeat: hb t=154s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=195K tun rx+0/0B tx+0/0B drop+0
+I (161068) link.heartbeat: hb t=159s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (166075) link.heartbeat: hb t=164s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (167040) spykorbe: next_us=17672 next_ram=19929 next_psram=201000
+I (167041) spykorbe: channel=0 mse_e12=1697350272 hold_e12=16553186304
+I (167042) spykorbe: channel=1 mse_e12=26 hold_e12=0
+I (167054) spykorbe: channel=2 mse_e12=6809 hold_e12=6352
+I (171082) link.heartbeat: hb t=169s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (176089) link.heartbeat: hb t=174s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (181096) link.heartbeat: hb t=179s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (186104) link.heartbeat: hb t=184s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (190514) spykorbe: next_us=15367 next_ram=19924 next_psram=201090
+I (190515) spykorbe: channel=0 mse_e12=6342354944 hold_e12=19481829376
+I (190516) spykorbe: channel=1 mse_e12=24 hold_e12=0
+I (190529) spykorbe: channel=2 mse_e12=13219 hold_e12=11624
+I (191121) link.heartbeat: hb t=189s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (196129) link.heartbeat: hb t=194s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (201140) link.heartbeat: hb t=200s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (206153) link.heartbeat: hb t=205s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (211160) link.heartbeat: hb t=210s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (214088) spykorbe: next_us=14480 next_ram=19929 next_psram=201016
+I (214089) spykorbe: channel=0 mse_e12=2241067776 hold_e12=16112011264
+I (214090) spykorbe: channel=1 mse_e12=24 hold_e12=0
+I (214102) spykorbe: channel=2 mse_e12=7607 hold_e12=6344
+I (216178) link.heartbeat: hb t=215s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (221184) link.heartbeat: hb t=220s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (226201) link.heartbeat: hb t=225s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (230309) muse_input: sleeping (auto-sleep)
+I (230329) muse_voice: resting: codecs off, Wi-Fi modem sleep
+I (230331) wifi:Set ps type: 2, coexist: 1
+
+I (231211) link.heartbeat: hb t=230s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (236219) link.heartbeat: hb t=235s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (236573) spykorbe: next_us=1964 next_ram=19906 next_psram=201030
+I (236574) spykorbe: channel=0 mse_e12=6120430592 hold_e12=15184288768
+I (236575) spykorbe: channel=1 mse_e12=30 hold_e12=11
+I (236587) spykorbe: channel=2 mse_e12=295 hold_e12=2
+I (241225) link.heartbeat: hb t=240s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (246231) link.heartbeat: hb t=245s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (251239) link.heartbeat: hb t=250s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (256247) link.heartbeat: hb t=255s setup=done wifi=up ws=up raw=up ble=off int=25K/19K min=25K dma=19K/19K psram=196K tun rx+0/0B tx+0/0B drop+0
+I (257054) spykorbe: next_us=1647 next_ram=19903 next_psram=201080
+I (257055) spykorbe: channel=0 mse_e12=7465108 hold_e12=6952211
+I (257056) spykorbe: channel=1 mse_e12=23 hold_e12=0
+I (257068) spykorbe: channel=2 mse_e12=8967 hold_e12=7766
