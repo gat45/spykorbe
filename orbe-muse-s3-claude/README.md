@@ -38,9 +38,14 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 | out-s318-faces2 | 71a92a89820b696f | rendu priorité 1 (mesuré pire), score des faces corrigé |
 | out-s318-axis | 1d142f1f19a50b7b | axe de rotation choisi par les neurones, spikes sur les faces, lean 10 fps |
 | out-s318-tstat | d72a4ecee1bd900a | chronomètre des tâches FreeRTOS |
+| out-s318-prio5 | 8054766cdecf0410 | worker des neurones en priorité 5 (correctif des pics de retard), pas encore testé sur la carte |
 
 ## Résultats mesurés sur la carte (pas sur P4)
 
+- Chronomètre (`mesures/cap-tstat.txt`) : en mode fluide orbr 62 %, dessin LVGL 43 % + 36 %, lvgl 20 %,
+  écran 17 %, temps libre 3–5 % par cœur ; le worker des neurones « orbe » est en priorité 1 et attend
+  176–214 ms, d'où le passage en lean toutes les ~20 s. En conversation : muse_chat 43–46 %, orbr 44–47 %,
+  5–9 fps affichés. Correctif : worker en priorité 5 (build prio5, à mesurer).
 - Rendu : 245 images dessinées / 10 s (≈25 fps, 22–30 ms) ; affiché 4,5 à 10 fps selon le mode du gouverneur.
 - Le gouverneur passe en « lean » sur des pics de retard du worker des neurones (160–610 ms) ; baisser la
   priorité du rendu ne les supprime pas (résultat négatif, gardé) : cause hors Orbe, à identifier.

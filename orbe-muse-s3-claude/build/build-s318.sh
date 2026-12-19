@@ -2,7 +2,7 @@
 # Muse 5e011153 + SpykOrbe avatar for Waveshare ESP32-S3-Touch-AMOLED-1.8 (board.sh s3-18). Build only.
 set -euo pipefail
 here=/mnt/h/memllm/muse-spyke-orbe-claude/firmware/esp32s3
-out=/mnt/h/memllm/.wsl-tmp/out-s318-tstat
+out=/mnt/h/memllm/.wsl-tmp/out-s318-prio5
 . /home/videl/spykorbe-s3/idf/export.sh >/dev/null
 idf.py --version | grep -F 'v6.0.3'
 dest=$(mktemp -d /dev/shm/s318.XXXXXX); echo "SDK $dest"

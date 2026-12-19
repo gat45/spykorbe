@@ -1563,3 +1563,10 @@ print('s3_18: the shell turns about an axis chosen by the activity of the faces;
 # 19/12 h: FreeRTOS run time stats for the task stopwatch (gov.h tstat_*): build options only.
 dev.write_text(dev.read_text() + '\n# s3_18.py 19/12 h: task stopwatch\nCONFIG_FREERTOS_USE_TRACE_FACILITY=y\nCONFIG_FREERTOS_GENERATE_RUN_TIME_STATS=y\n')
 print('s3_18: task stopwatch (FreeRTOS run time stats)')
+
+# 19/12 i: the task stopwatch (cap-tstat) showed the cycle: in smooth mode orbr (p4) 62%, LVGL draw
+# threads (p3) 43%+36%, lvgl (p5) 20%, lcd (p6) 17%, idle 3-5%; the neuron worker "orbe" runs at
+# priority 1 under all of them, waits 176-214 ms, the governor goes lean, idle comes back, normal, again.
+# Neuron time first: the worker (~3% CPU) goes to priority 5, above the render (4) and LVGL drawing (3).
+edit(px, 'xTaskCreate(orb_worker,"orbe",4096,NULL,1,NULL)', 'xTaskCreate(orb_worker,"orbe",4096,NULL,5,NULL)')
+print('s3_18: neuron worker at priority 5 (stopwatch 19/12)')
