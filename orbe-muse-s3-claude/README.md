@@ -50,6 +50,8 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 | out-s318-hrow | 656ae1ee17f5aa31 | tampons de ligne du zoom en RAM interne : aucun gain (résultat négatif, annulé) |
 | out-s318-zoomq | c8346fd647f7c15b | **sur la carte** : zoom par moyennes au quart de pixel, 2 pixels par mot |
 | out-s318-zoomtest | bda609973fe97b42 | TEST de mesure seulement (Orbe noir, zoom supprimé) : ne pas flasher |
+| out-s318-lvmeter | 9b5c3ef6f3da97f8 | compteur LVGL : rafraîchissements, pixels invalidés et envoyés |
+| out-s318-inval | 463afd5281151911 | **sur la carte, non mesurée** : Orbe redessiné seulement sur nouvelle image ; déformation des faces relative (0–0,20) |
 
 ## Résultats mesurés sur la carte (pas sur P4)
 
@@ -69,6 +71,13 @@ Le SDK Muse lui-même n'est pas inclus (tiers). Flash de l'application seule :
 - Part du zoom (cap-zoomtest, zoom remplacé par des lignes noires) : dessin LVGL 44 % + 25 % à 13 fps, soit
   ~53 ms de CPU par image sans zoom contre ~87 ms avec : le zoom pèse ~40 %, la composition LVGL ~60 %.
   Rendre directement en 352 px ne supprimerait que la part du zoom (et triplerait le coût du rendu).
+- Compteur LVGL (cap-lvmeter) : 158 rafraîchissements / 10 s pour 94 nouvelles images ; chacun redessine les
+  124 kpx de l'Orbe en 62 ms. 40 % des redessins refaisaient une image identique (muse_ui invalidait à chaque tick).
+  Correctif dans le build inval, pas encore mesuré.
+- minGRU figé + tête NLMS contre le NLMS des faces actuel (`resultats/mingru-faces/`, SNN de l'Orbe sur PC,
+  entrées de bench.c, graines réservées 18341-18343) : moins bon sur 4 types d'entrées sur 5 (muse_proxy +0,386
+  contre +0,422 brut). Meilleur seulement sur le motif répété, où des traits aléatoires sans récurrence font
+  encore mieux : la récurrence n'apporte rien. Résultat négatif, NLMS gardé. Données synthétiques, pas la carte.
 - Fragmentation (4 captures) : lien websocket de Muse connecté → plus grand bloc interne 25,6 Ko, pas de
   lean ; lien coupé → 12–17 Ko (8–11 Ko vus par le gouverneur), lean jusqu'à 25 neurones. Tâche fautive pas
   encore nommée (le traceur n'a vu qu'un démarrage connecté).

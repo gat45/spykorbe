@@ -1,0 +1,6 @@
+tache        | NLMS appareil (actuel) | minGRU fige 16 + NLMS | minGRU fige 32 + NLMS | controle: 16 traits aleatoires sans recurrence   (skill brut / avec porte de confiance, moyenne 3 graines x 3 tirages)
+muse_proxy   | +0.422 / +0.283 | +0.386 / +0.231 | +0.350 / +0.196 | +0.385 / +0.231   (11 faces mobiles)
+smooth       | +0.405 / +0.280 | +0.399 / +0.258 | +0.360 / +0.215 | +0.398 / +0.259   (11 faces mobiles)
+switch       | +0.423 / +0.293 | +0.400 / +0.255 | +0.375 / +0.226 | +0.398 / +0.253   (11 faces mobiles)
+repeat       | +0.623 / +0.537 | +0.710 / +0.623 | +0.684 / +0.588 | +0.774 / +0.711   (11 faces mobiles)
+noise        | +0.491 / +0.365 | +0.463 / +0.319 | +0.443 / +0.292 | +0.456 / +0.312   (11 faces mobiles)

@@ -1453,6 +1453,7 @@ _rep = [
  ("static void facet(const OrbPoint *v,int f,int front) {\n",
   "static float face_r[11], face_s[11];   /* s3_18.py 19/12 e: the faces' rates on the predicted path, and surprise */\n"
   "static int64_t face_t; static float face_a=1;   /* 19/12 k: per-frame smoothing of the measured path */\n"
+  "static float face_m;   /* 19/12 r: mean sqrt rate of the faces */\n"
   "static void facet(const OrbPoint *v,int f,int front) {\n"),
  ("    float strength=sqrtf(view.rates[f]);\n", "    float strength=sqrtf(face_r[f]);\n"),
  ("        ray(v[p[j]],v[p[(j+1)%count]],c,front?184+100*strength:66);\n",
@@ -1469,7 +1470,10 @@ _rep = [
   "                face_t=nw; face_a=d>=1 ? 1 : 1-expf(-d/.15f);\n"
   "            }\n"
   "            face_r[f]+=(r-face_r[f])*face_a; face_s[f]+=(view.surprise[f]-face_s[f])*face_a;\n"
-  "            drift[f]=.14f*sqrtf(face_r[f]);\n"
+  "            /* 19/12 r: relative to the mean face (uniform activity used to swell the shell, not deform it), with\n"
+  "               the surprise, held in 0..0.20 (geo11.py: convex up to 0.20). 0.14*sqrt(rate) gave 0.02-0.04: invisible. */\n"
+  "            if(!f) { face_m=0; for(int g=0;g<11;g++) face_m+=sqrtf(face_r[g])*(1.f/11); }\n"
+  "            { float dv=.08f+.5f*(sqrtf(face_r[f])-face_m)+.06f*face_s[f]; drift[f]=dv<0 ? 0 : dv>.2f ? .2f : dv; }\n"
   "        }\n"),
 ]
 for _a, _b in _rep:
@@ -1658,3 +1662,74 @@ for _a, _b in _rep:
     _p = _p.replace(_a, _b)
 px.write_text(_p)
 print('s3_18: enlargement by quarter-pixel RGB565 averages, two pixels per word')
+
+# 19/12 q: where LVGL's drawing goes. Without the enlargement LVGL still takes ~53 ms of CPU a frame (cap-zoomtest).
+# The display counts what it is asked to redraw (invalidated areas, after the even rounding), what goes to the
+# panel (flushes), and how long each refresh and its rendering take; one log line every 10 s.
+edit(b18, '/* The SH8601 and CO5300 need even-aligned update windows. */\nstatic void round_area(lv_event_t *e)\n{\n    lv_area_t *a = lv_event_get_param(e);\n    a->x1 &= ~1;\n    a->y1 &= ~1;\n    a->x2 |= 1;\n    a->y2 |= 1;\n}\n',
+'''/* The SH8601 and CO5300 need even-aligned update windows. */
+static volatile uint32_t m_inv_px, m_inv_n, m_inv_big, m_flush_px, m_flush_n, m_refr_n, m_render_n;
+static volatile uint64_t m_refr_us, m_render_us;
+static int64_t m_refr_t0, m_render_t0, m_log_at;
+static void round_area(lv_event_t *e)
+{
+    lv_area_t *a = lv_event_get_param(e);
+    a->x1 &= ~1;
+    a->y1 &= ~1;
+    a->x2 |= 1;
+    a->y2 |= 1;
+    uint32_t s = (uint32_t)lv_area_get_size(a);   /* s3_18.py 19/12 q */
+    m_inv_px += s; m_inv_n++; if (s > 100000) m_inv_big++;
+}
+static void meter_ev(lv_event_t *e)   /* s3_18.py 19/12 q: LVGL's refresh, measured */
+{
+    lv_event_code_t c = lv_event_get_code(e);
+    int64_t t = esp_timer_get_time();
+    if (c == LV_EVENT_REFR_START) m_refr_t0 = t;
+    else if (c == LV_EVENT_RENDER_START) m_render_t0 = t;
+    else if (c == LV_EVENT_RENDER_READY) { if (m_render_t0) { m_render_us += t - m_render_t0; m_render_n++; } m_render_t0 = 0; }
+    else if (c == LV_EVENT_FLUSH_START) { const lv_area_t *a = lv_event_get_param(e); if (a) { m_flush_px += lv_area_get_size(a); m_flush_n++; } }
+    else if (c == LV_EVENT_REFR_READY) {
+        if (m_refr_t0) { m_refr_us += t - m_refr_t0; m_refr_n++; }
+        if (!m_log_at) m_log_at = t + 10000000LL;
+        if (t >= m_log_at) {
+            ESP_LOGI("spykorbe", "lvgl 10s: refr=%u avg=%uus render=%u avg=%uus | invalidated %u areas %u kpx (%u > 100k px) | flushed %u bands %u kpx",
+                     (unsigned)m_refr_n, m_refr_n ? (unsigned)(m_refr_us / m_refr_n) : 0, (unsigned)m_render_n,
+                     m_render_n ? (unsigned)(m_render_us / m_render_n) : 0, (unsigned)m_inv_n, (unsigned)(m_inv_px / 1000),
+                     (unsigned)m_inv_big, (unsigned)m_flush_n, (unsigned)(m_flush_px / 1000));
+            m_inv_px = m_inv_n = m_inv_big = m_flush_px = m_flush_n = m_refr_n = m_render_n = 0;
+            m_refr_us = m_render_us = 0;
+            m_log_at = t + 10000000LL;
+        }
+    }
+}
+''')
+edit(b18, '    lv_display_add_event_cb(disp, round_area, LV_EVENT_INVALIDATE_AREA, NULL);\n',
+'''    lv_display_add_event_cb(disp, round_area, LV_EVENT_INVALIDATE_AREA, NULL);
+    lv_display_add_event_cb(disp, meter_ev, LV_EVENT_REFR_START, NULL);   /* s3_18.py 19/12 q */
+    lv_display_add_event_cb(disp, meter_ev, LV_EVENT_REFR_READY, NULL);
+    lv_display_add_event_cb(disp, meter_ev, LV_EVENT_RENDER_START, NULL);
+    lv_display_add_event_cb(disp, meter_ev, LV_EVENT_RENDER_READY, NULL);
+    lv_display_add_event_cb(disp, meter_ev, LV_EVENT_FLUSH_START, NULL);
+''')
+edit(b18, '#include "esp_log.h"\n', '#include "esp_log.h"\n#include "esp_timer.h"   /* s3_18.py 19/12 q */\n')
+print('s3_18: LVGL refresh meter (invalidated, flushed, refresh and render times)')
+
+# 19/12 s: redraw only a new frame. The lvgl meter (cap-lvmeter): 158 refreshes per 10 s, each the whole 352x352
+# Orbe (124 kpx, 62 ms), for 94 new frames: muse_ui invalidated the canvas at every UI tick and the revision moved
+# at every tick. The revision now moves with a new frame shown, a sleep/wake or a pause, and the UI invalidates
+# the Orbe only when it moved (Muse's own face, revision 0, is invalidated as before).
+edit(px, '    dirty=0;\n    off=sleeping;\n    revision++;\n',
+         '    if(dirty || sleeping!=off) revision++;   /* s3_18.py 19/12 s: a new frame moves it too (below) */\n    dirty=0;\n    off=sleeping;\n')
+edit(px, '    if(shown>=0) { orb_front=grid_mem[shown]; core_front=shown; frames++; }   /* grid and centres together */\n',
+         '    if(shown>=0) { orb_front=grid_mem[shown]; core_front=shown; frames++; revision++; }   /* grid and centres together; 19/12 s */\n')
+edit(px, '    } else orb_draw_frame();   /* as before: drawn here */\n',
+         '    } else { orb_draw_frame(); revision++; }   /* as before: drawn here (19/12 s: a new frame) */\n')
+edit(ui, '    if (render_builtin && (!muse_board->epaper || mode != s_last_epaper_pose)) {\n'
+         '        muse_pixel_render(&pose);\n        invalidate_muse();\n',
+         '    if (render_builtin && (!muse_board->epaper || mode != s_last_epaper_pose)) {\n'
+         '        extern unsigned orb_revision(void);   /* s3_18.py 19/12 s: the Orbe redraws a new frame only */\n'
+         '        unsigned orb_r0 = orb_revision();\n'
+         '        muse_pixel_render(&pose);\n'
+         '        if (!orb_revision() || orb_revision() != orb_r0) invalidate_muse();\n')
+print('s3_18: the Orbe is redrawn only when a new frame is shown')
